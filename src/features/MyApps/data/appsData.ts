@@ -16,6 +16,7 @@ import { copMonedaColombianaApp } from "./apps/cop-moneda-colombiana";
 import { playerRadarApp } from "./apps/player-radar";
 import { agendaPilatesApp } from "./apps/agenda-pilates";
 import { presidenteSimulatorApp } from "./apps/presidente-simulator";
+import { lingovidaApp } from "./apps/lingovida";
 
 // Una app = un archivo en apps/<slug>.ts (datos base, tiendas y legales).
 // Aquí solo se fija el orden en que salen en el hub.
@@ -40,4 +41,5 @@ export const appsData: App[] = [
   playerRadarApp,
   agendaPilatesApp,
   presidenteSimulatorApp,
+  lingovidaApp,
 ];
