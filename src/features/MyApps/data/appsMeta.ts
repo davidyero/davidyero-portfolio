@@ -137,4 +137,13 @@ export const appsMeta: Record<string, AppMeta> = {
     tech: ['React', 'TypeScript', 'Vite', 'Zustand'],
     version: '0.2.0',
   },
+  lingovida: {
+    // En desarrollo: aún sin tiendas ni web publicada. Se da de alta para servir
+    // su política de privacidad y la página de borrado de cuenta.
+    platforms: ['android', 'ios', 'web'],
+    status: 'soon',
+    category: 'productivity',
+    tech: ['React Native', 'React', 'TypeScript', 'Node'],
+    version: '0.3.2',
+  },
 };
