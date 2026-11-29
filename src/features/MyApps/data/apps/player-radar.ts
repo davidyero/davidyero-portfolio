@@ -1,5 +1,6 @@
 import { type App } from "../../Screens/MyAppsScreen/MyAppsScreen.types";
 import { appIcon } from "./appIcon";
+import { SIGNUP_COUNTRY } from "./signupCountry";
 
 export const playerRadarApp: App = {
   id: "17",
@@ -149,7 +150,8 @@ export const playerRadarApp: App = {
         {
           title: "3. Cuenta e Inicio de Sesión",
           content:
-            "<p>Puedes usar la Aplicación como invitado; en ese caso usamos un identificador anónimo que no te identifica como persona. Si creas una cuenta con correo o inicias sesión con Google o Apple, guardamos en nuestro backend tu correo, nombre y foto de perfil para identificarte y guardar tus preferencias. El restablecimiento de contraseña se realiza mediante un código enviado a tu correo.</p><p><strong>País aproximado:</strong> al crear tu cuenta deducimos el país desde el que te registras a partir de la dirección IP de esa conexión, con una base de datos que está en nuestro propio servidor (no se consulta a terceros). Solo guardamos el país (por ejemplo, «Colombia»); la dirección IP no se guarda. Es un dato orientativo que usamos para estadísticas internas y nunca para decidir precios ni permisos.</p>",
+            "<p>Puedes usar la Aplicación como invitado; en ese caso usamos un identificador anónimo que no te identifica como persona. Si creas una cuenta con correo o inicias sesión con Google o Apple, guardamos en nuestro backend tu correo, nombre y foto de perfil para identificarte y guardar tus preferencias. El restablecimiento de contraseña se realiza mediante un código enviado a tu correo.</p>" +
+            SIGNUP_COUNTRY.es,
         },
         {
           title: "4. Sincronización en la Nube (plan Pro)",
@@ -229,7 +231,8 @@ export const playerRadarApp: App = {
         {
           title: "3. Account and Sign-In",
           content:
-            "<p>You can use the Application as a guest; in that case we use an anonymous identifier that does not identify you as a person. If you create an account with email or sign in with Google or Apple, we store on our backend your email, name, and profile picture to identify you and save your preferences. Password reset is done via a code sent to your email.</p><p><strong>Approximate country:</strong> when you create your account we infer the country you sign up from using the IP address of that connection, with a database hosted on our own server (no third party is queried). We only store the country (for example, \"Colombia\"); the IP address is not stored. It is an approximate figure used for internal statistics and never to decide prices or permissions.</p>",
+            "<p>You can use the Application as a guest; in that case we use an anonymous identifier that does not identify you as a person. If you create an account with email or sign in with Google or Apple, we store on our backend your email, name, and profile picture to identify you and save your preferences. Password reset is done via a code sent to your email.</p>" +
+            SIGNUP_COUNTRY.en,
         },
         {
           title: "4. Cloud Sync (Pro plan)",

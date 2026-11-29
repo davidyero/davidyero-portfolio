@@ -1,5 +1,6 @@
 import { type App } from "../../Screens/MyAppsScreen/MyAppsScreen.types";
 import { appIcon } from "./appIcon";
+import { SIGNUP_COUNTRY } from "./signupCountry";
 
 export const splitioApp: App = {
   id: "12",
@@ -184,7 +185,7 @@ export const splitioApp: App = {
   },
   privacyPolicy: {
     es: {
-      lastUpdated: "28 de noviembre de 2026",
+      lastUpdated: "29 de noviembre de 2026",
       sections: [
         {
           title: "1. Responsable",
@@ -194,17 +195,18 @@ export const splitioApp: App = {
         {
           title: "2. Qué datos guardamos",
           content:
-            "<p>De tu cuenta: nombre, correo electrónico, color de avatar y tu contraseña cifrada (nunca se guarda tal cual la escribes).</p><ul><li>De lo que registras: grupos (nombre, icono, color y moneda), miembros, ingresos del mes, gastos (descripción, monto, fecha, categoría, quién pagó y entre quiénes se reparte), pagos de deuda e invitaciones enviadas</li><li>De tus solicitudes: el tipo y el mensaje que envías desde la sección Solicitudes</li><li>Técnicos mínimos: registros del servidor con la fecha y el tipo de petición</li></ul><p>No usamos rastreadores ni herramientas de analítica.</p><p><strong>País aproximado:</strong> al crear tu cuenta deducimos el país desde el que te registras a partir de la dirección IP de esa conexión, con una base de datos que está en nuestro propio servidor (no se consulta a terceros). Solo guardamos el país (por ejemplo, «Colombia»); la dirección IP no se guarda. Es un dato orientativo que usamos para estadísticas internas y nunca para decidir precios ni permisos.</p>",
+            "<p>De tu cuenta: nombre, correo electrónico, color de avatar y tu contraseña cifrada (nunca se guarda tal cual la escribes).</p><ul><li>De lo que registras: grupos (nombre, icono, color y moneda), miembros, ingresos del mes, gastos (descripción, monto, fecha, categoría, quién pagó y entre quiénes se reparte), pagos de deuda e invitaciones enviadas</li><li>De tus solicitudes: el tipo y el mensaje que envías desde la sección Solicitudes</li><li>Técnicos: registros del servidor con la fecha y el tipo de petición</li><li>Informes de errores: cuando algo falla enviamos qué falló, la versión y el tipo de dispositivo o navegador, sin tu nombre ni tu correo (Sentry en la web, Firebase Crashlytics en la app móvil)</li><li>Uso de la app: Google Analytics registra las pantallas que visitas, el tipo de dispositivo o navegador y el país aproximado; en la web solo si aceptas el aviso de analítica, y en la app móvil sin identificadores publicitarios. Nunca le enviamos tu nombre, tu correo ni tu identificador de cuenta</li><li>Notificaciones: si las activas en la app, el identificador de notificaciones de tu dispositivo</li></ul>" +
+            SIGNUP_COUNTRY.es,
         },
         {
           title: "3. Para qué los usamos",
           content:
-            "<p>Únicamente para prestar el servicio: crear tu cuenta, calcular los saldos del grupo, enviar las invitaciones y los correos de recuperación de contraseña, y atender tus solicitudes. No vendemos tus datos ni los usamos para perfilarte.</p>",
+            "<p>Para prestar el servicio: crear tu cuenta, calcular los saldos del grupo, enviar las invitaciones, las notificaciones y los correos de recuperación de contraseña, y atender tus solicitudes. Además, para mejorarlo: estadísticas internas y agregadas (por ejemplo, cuántas cuentas se crean en cada país o qué pantallas se usan) y la corrección de errores. No vendemos tus datos ni los usamos para perfilarte.</p>",
         },
         {
           title: "4. Quién ve tu información",
           content:
-            "<p><strong>Los miembros de un grupo ven tu nombre, tu avatar y todo lo que registras en ese grupo</strong>: tus ingresos del mes, los gastos que pagas y los saldos. Comparte un grupo solo con personas de confianza.</p><p>Proveedores que hacen funcionar el servicio: Render (servidores y base de datos), AWS Amplify (alojamiento de la web), Resend (envío de correos) y Google Fonts (tipografías de la web). Cada uno trata los datos solo para esa función.</p>",
+            "<p><strong>Los miembros de un grupo ven tu nombre, tu avatar y todo lo que registras en ese grupo</strong>: tus ingresos del mes, los gastos que pagas y los saldos. Comparte un grupo solo con personas de confianza.</p><p>Proveedores que hacen funcionar el servicio: Render (servidores y base de datos), AWS Amplify (alojamiento de la web), Resend (envío de correos), Sentry (informes de errores de la web) y Google, con Firebase Crashlytics (informes de errores de la app), Firebase Cloud Messaging (notificaciones) y Google Analytics (uso agregado). Cada uno trata los datos solo para esa función.</p>",
         },
         {
           title: "5. Publicidad en la aplicación móvil",
@@ -214,7 +216,7 @@ export const splitioApp: App = {
         {
           title: "6. Datos guardados en tu dispositivo",
           content:
-            "<p>Guardamos en tu navegador o teléfono tu sesión, el idioma, el tema claro u oscuro y el grupo activo. Son datos propios y necesarios para que la app funcione: no hay cookies de rastreo ni publicidad en la web.</p>",
+            "<p>Guardamos en tu navegador o teléfono tu sesión, el idioma, el tema claro u oscuro, el grupo activo y tu respuesta al aviso de analítica. Son datos propios y necesarios para que la app funcione. En la web no hay publicidad; Google Analytics solo se carga, y solo deja sus cookies, si aceptas el aviso, y puedes rechazarlo.</p>",
         },
         {
           title: "7. Cuánto tiempo los conservamos",
@@ -239,7 +241,7 @@ export const splitioApp: App = {
       ],
     },
     en: {
-      lastUpdated: "November 28, 2026",
+      lastUpdated: "November 29, 2026",
       sections: [
         {
           title: "1. Controller",
@@ -249,17 +251,18 @@ export const splitioApp: App = {
         {
           title: "2. What we store",
           content:
-            "<p>About your account: name, email address, avatar colour and your encrypted password (it is never stored as you typed it).</p><ul><li>About what you record: groups (name, icon, colour and currency), members, monthly incomes, expenses (description, amount, date, category, who paid and how it is split), debt payments and invitations sent</li><li>About your requests: the type and message you send from the Requests section</li><li>Minimal technical data: server logs with the date and type of request</li></ul><p>We use no trackers and no analytics tools.</p><p><strong>Approximate country:</strong> when you create your account we infer the country you sign up from using the IP address of that connection, with a database hosted on our own server (no third party is queried). We only store the country (for example, \"Colombia\"); the IP address is not stored. It is an approximate figure used for internal statistics and never to decide prices or permissions.</p>",
+            "<p>About your account: name, email address, avatar colour and your encrypted password (it is never stored as you typed it).</p><ul><li>About what you record: groups (name, icon, colour and currency), members, monthly incomes, expenses (description, amount, date, category, who paid and how it is split), debt payments and invitations sent</li><li>About your requests: the type and message you send from the Requests section</li><li>Technical data: server logs with the date and type of request</li><li>Error reports: when something fails we send what failed, the version and the device or browser type, without your name or email (Sentry on the website, Firebase Crashlytics in the mobile app)</li><li>App usage: Google Analytics records the screens you visit, the device or browser type and the approximate country; on the website only if you accept the analytics notice, and in the mobile app without advertising identifiers. We never send it your name, email or account identifier</li><li>Notifications: if you turn them on in the app, your device's notification identifier</li></ul>" +
+            SIGNUP_COUNTRY.en,
         },
         {
           title: "3. What we use it for",
           content:
-            "<p>Only to run the service: create your account, calculate group balances, send invitations and password-reset emails, and answer your requests. We do not sell your data and we do not profile you.</p>",
+            "<p>To run the service: create your account, calculate group balances, send invitations, notifications and password-reset emails, and answer your requests. Also to improve it: internal, aggregated statistics (for example, how many accounts are created in each country or which screens are used) and fixing errors. We do not sell your data and we do not profile you.</p>",
         },
         {
           title: "4. Who sees your information",
           content:
-            "<p><strong>The members of a group see your name, your avatar and everything you record in that group</strong>: your monthly income, the expenses you pay and the balances. Only share a group with people you trust.</p><p>Providers that keep the service running: Render (servers and database), AWS Amplify (web hosting), Resend (email delivery) and Google Fonts (web typefaces). Each one handles the data only for that purpose.</p>",
+            "<p><strong>The members of a group see your name, your avatar and everything you record in that group</strong>: your monthly income, the expenses you pay and the balances. Only share a group with people you trust.</p><p>Providers that keep the service running: Render (servers and database), AWS Amplify (web hosting), Resend (email delivery), Sentry (website error reports) and Google, with Firebase Crashlytics (app error reports), Firebase Cloud Messaging (notifications) and Google Analytics (aggregated usage). Each one handles the data only for that purpose.</p>",
         },
         {
           title: "5. Advertising in the mobile app",
@@ -269,7 +272,7 @@ export const splitioApp: App = {
         {
           title: "6. Data stored on your device",
           content:
-            "<p>We store your session, language, light or dark theme and active group in your browser or phone. They are our own data and necessary for the app to work: there are no tracking or advertising cookies on the website.</p>",
+            "<p>We store your session, language, light or dark theme, active group and your answer to the analytics notice in your browser or phone. They are our own data and necessary for the app to work. The website has no advertising; Google Analytics only loads, and only sets its cookies, if you accept the notice, and you can decline it.</p>",
         },
         {
           title: "7. How long we keep it",

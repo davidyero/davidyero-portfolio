@@ -1,5 +1,6 @@
 import { type App } from "../../Screens/MyAppsScreen/MyAppsScreen.types";
 import { appIcon } from "./appIcon";
+import { SIGNUP_COUNTRY } from "./signupCountry";
 
 export const footballCupSimulatorApp: App = {
   id: "8",
@@ -218,7 +219,7 @@ export const footballCupSimulatorApp: App = {
   },
   privacyPolicy: {
     es: {
-      lastUpdated: "28 de noviembre de 2026",
+      lastUpdated: "29 de noviembre de 2026",
       sections: [
         {
           title: "1. Introduccion",
@@ -228,7 +229,7 @@ export const footballCupSimulatorApp: App = {
         {
           title: "2. Datos que Recopilamos",
           content:
-            "<p>Podemos tratar los siguientes datos:</p><ul><li><strong>Cuenta (opcional):</strong> tu nombre, tu nombre de usuario y tu correo electronico, junto con una version cifrada de tu contrasena. Si cambias de correo, guardamos el nuevo de forma temporal hasta que confirmes el codigo que te enviamos.</li><li><strong>Tus predicciones y torneos:</strong> se copian a nuestros servidores unicamente si tienes cuenta, para que no se pierdan al cambiar de telefono.</li><li><strong>Tu podio:</strong> las tres posiciones que eliges en una competencia, para poder mostrar las estadisticas agregadas de lo que elige la gente.</li><li><strong>Peticiones que nos envias:</strong> el contenido del formulario cuando nos pides que anadamos una competencia.</li><li><strong>Historial de compras:</strong> gestionado a traves de RevenueCat, para reconocer tu plan.</li><li><strong>Identificador de instalacion y token de notificaciones:</strong> necesarios para poder enviarte avisos. Se guardan junto a la plataforma, el idioma de la aplicacion y tu plan.</li><li><strong>Identificador de publicidad:</strong> lo recoge Google AdMob para servir anuncios.</li><li><strong>Uso de la aplicacion:</strong> Google Firebase Analytics registra por que pantallas pasas, de forma agregada.</li></ul><p>No pedimos ni recogemos tu ubicacion, tus contactos, tus fotos, tu microfono ni tu agenda. La aplicacion no solicita ninguno de esos permisos.</p>",
+            "<p>Podemos tratar los siguientes datos:</p><ul><li><strong>Cuenta (opcional):</strong> tu nombre, tu nombre de usuario y tu correo electronico, junto con una version cifrada de tu contrasena. Si cambias de correo, guardamos el nuevo de forma temporal hasta que confirmes el codigo que te enviamos.</li><li><strong>Tus predicciones y torneos:</strong> se copian a nuestros servidores unicamente si tienes cuenta, para que no se pierdan al cambiar de telefono.</li><li><strong>Tu podio:</strong> las tres posiciones que eliges en una competencia, para poder mostrar las estadisticas agregadas de lo que elige la gente.</li><li><strong>Peticiones que nos envias:</strong> el contenido del formulario cuando nos pides que anadamos una competencia.</li><li><strong>Historial de compras:</strong> gestionado a traves de RevenueCat, para reconocer tu plan.</li><li><strong>Identificador de instalacion y token de notificaciones:</strong> necesarios para poder enviarte avisos. Se guardan junto a la plataforma, el idioma de la aplicacion y tu plan.</li><li><strong>Identificador de publicidad:</strong> lo recoge Google AdMob para servir anuncios.</li><li><strong>Uso de la aplicacion:</strong> Google Firebase Analytics registra por que pantallas pasas, de forma agregada.</li></ul><p>La aplicacion no pide acceso a la ubicacion de tu telefono, tus contactos, tus fotos, tu microfono ni tu agenda, ni solicita ninguno de esos permisos. Lo unico que sabemos de donde estas es el pais aproximado de registro, explicado mas abajo.</p>",
         },
         {
           title: "3. Como Usamos tus Datos",
@@ -238,7 +239,8 @@ export const footballCupSimulatorApp: App = {
         {
           title: "4. La Cuenta es Opcional, y que Cambia si la Creas",
           content:
-            "<p><strong>Sin cuenta:</strong> tus torneos y predicciones se guardan solo en tu telefono y nunca llegan a nuestros servidores. Lo unico que sale del dispositivo es el token de notificaciones, si has aceptado los avisos, y el identificador de publicidad si ves anuncios.</p><p><strong>Con cuenta:</strong> tus predicciones, torneos y podios se copian a nuestros servidores para que puedas recuperarlos, y quedan asociados a tu cuenta.</p><p><strong>País aproximado:</strong> al crear tu cuenta deducimos el país desde el que te registras a partir de la dirección IP de esa conexión, con una base de datos que está en nuestro propio servidor (no se consulta a terceros). Solo guardamos el país (por ejemplo, «Colombia»); la dirección IP no se guarda. Es un dato orientativo que usamos para estadísticas internas y nunca para decidir precios ni permisos.</p>",
+            "<p><strong>Sin cuenta:</strong> tus torneos y predicciones se guardan solo en tu telefono y nunca llegan a nuestros servidores. Lo unico que sale del dispositivo es el token de notificaciones, si has aceptado los avisos, y el identificador de publicidad si ves anuncios.</p><p><strong>Con cuenta:</strong> tus predicciones, torneos y podios se copian a nuestros servidores para que puedas recuperarlos, y quedan asociados a tu cuenta.</p>" +
+            SIGNUP_COUNTRY.es,
         },
         {
           title: "5. Notificaciones Push",
@@ -283,7 +285,7 @@ export const footballCupSimulatorApp: App = {
       ],
     },
     en: {
-      lastUpdated: "November 28, 2026",
+      lastUpdated: "November 29, 2026",
       sections: [
         {
           title: "1. Introduction",
@@ -293,7 +295,7 @@ export const footballCupSimulatorApp: App = {
         {
           title: "2. Data We Collect",
           content:
-            "<p>We may handle the following data:</p><ul><li><strong>Account (optional):</strong> your name, your username and your email address, along with an encrypted version of your password. If you change your email, we store the new one temporarily until you confirm the code we send you.</li><li><strong>Your predictions and tournaments:</strong> copied to our servers only if you have an account, so they are not lost when you change phone.</li><li><strong>Your podium:</strong> the top three you pick for a competition, so we can show aggregated stats of what people choose.</li><li><strong>Requests you send us:</strong> the content of the form when you ask us to add a competition.</li><li><strong>Purchase history:</strong> handled through RevenueCat, to recognise your plan.</li><li><strong>Installation identifier and notification token:</strong> needed to send you alerts. Stored together with the platform, the app language and your plan.</li><li><strong>Advertising identifier:</strong> collected by Google AdMob to serve ads.</li><li><strong>App usage:</strong> Google Firebase Analytics records which screens you visit, in aggregate.</li></ul><p>We do not ask for or collect your location, your contacts, your photos, your microphone or your calendar. The app requests none of those permissions.</p>",
+            "<p>We may handle the following data:</p><ul><li><strong>Account (optional):</strong> your name, your username and your email address, along with an encrypted version of your password. If you change your email, we store the new one temporarily until you confirm the code we send you.</li><li><strong>Your predictions and tournaments:</strong> copied to our servers only if you have an account, so they are not lost when you change phone.</li><li><strong>Your podium:</strong> the top three you pick for a competition, so we can show aggregated stats of what people choose.</li><li><strong>Requests you send us:</strong> the content of the form when you ask us to add a competition.</li><li><strong>Purchase history:</strong> handled through RevenueCat, to recognise your plan.</li><li><strong>Installation identifier and notification token:</strong> needed to send you alerts. Stored together with the platform, the app language and your plan.</li><li><strong>Advertising identifier:</strong> collected by Google AdMob to serve ads.</li><li><strong>App usage:</strong> Google Firebase Analytics records which screens you visit, in aggregate.</li></ul><p>The app does not ask for access to your phone's location, contacts, photos, microphone or calendar, and requests none of those permissions. The only thing we know about where you are is the approximate sign-up country, explained below.</p>",
         },
         {
           title: "3. How We Use Your Data",
@@ -304,7 +306,8 @@ export const footballCupSimulatorApp: App = {
           title:
             "4. The Account is Optional, and What Changes if You Create One",
           content:
-            "<p><strong>Without an account:</strong> your tournaments and predictions are stored only on your phone and never reach our servers. The only things that leave the device are the notification token, if you accepted alerts, and the advertising identifier if you see ads.</p><p><strong>With an account:</strong> your predictions, tournaments and podiums are copied to our servers so you can recover them, and they are associated with your account.</p><p><strong>Approximate country:</strong> when you create your account we infer the country you sign up from using the IP address of that connection, with a database hosted on our own server (no third party is queried). We only store the country (for example, \"Colombia\"); the IP address is not stored. It is an approximate figure used for internal statistics and never to decide prices or permissions.</p>",
+            "<p><strong>Without an account:</strong> your tournaments and predictions are stored only on your phone and never reach our servers. The only things that leave the device are the notification token, if you accepted alerts, and the advertising identifier if you see ads.</p><p><strong>With an account:</strong> your predictions, tournaments and podiums are copied to our servers so you can recover them, and they are associated with your account.</p>" +
+            SIGNUP_COUNTRY.en,
         },
         {
           title: "5. Push Notifications",
