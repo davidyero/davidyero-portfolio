@@ -218,7 +218,7 @@ export const gazellaApp: App = {
   },
   privacyPolicy: {
     es: {
-      lastUpdated: "20 de noviembre de 2026",
+      lastUpdated: "28 de noviembre de 2026",
       sections: [
         {
           title: "1. Introducción y responsable",
@@ -228,7 +228,7 @@ export const gazellaApp: App = {
         {
           title: "2. Cuenta e inicio de sesión",
           content:
-            "<p>Al crear una cuenta guardamos tu <strong>nombre, nombre de usuario y correo electrónico</strong>, y tu contraseña solo como <strong>hash</strong> (nunca tal cual la escribiste). Si entras con <strong>Google</strong> o con <strong>Apple</strong>, recibimos de ellos tu correo, tu nombre y un identificador de cuenta; con Apple puedes ocultar tu correo real.</p><p>También guardamos lo que configuras en tu perfil (país, deportes favoritos, idioma y si tu perfil es público), la plataforma desde la que te registraste (iOS, Android o web), la fecha en que aceptaste los términos y las fechas de tu último acceso.</p>",
+            "<p>Al crear una cuenta guardamos tu <strong>nombre, nombre de usuario y correo electrónico</strong>, y tu contraseña solo como <strong>hash</strong> (nunca tal cual la escribiste). Si entras con <strong>Google</strong> o con <strong>Apple</strong>, recibimos de ellos tu correo, tu nombre y un identificador de cuenta; con Apple puedes ocultar tu correo real.</p><p>También guardamos lo que configuras en tu perfil (país, deportes favoritos, idioma y si tu perfil es público), la plataforma desde la que te registraste (iOS, Android o web), la fecha en que aceptaste los términos y las fechas de tu último acceso.</p><p><strong>País aproximado:</strong> al crear tu cuenta deducimos el país desde el que te registras a partir de la dirección IP de esa conexión, con una base de datos que está en nuestro propio servidor (no se consulta a terceros). Solo guardamos el país (por ejemplo, «Colombia»); la dirección IP no se guarda. Es un dato orientativo que usamos para estadísticas internas y nunca para decidir precios ni permisos.</p>",
         },
         {
           title: "3. Fotos que subes",
@@ -318,7 +318,7 @@ export const gazellaApp: App = {
       ],
     },
     en: {
-      lastUpdated: "November 20, 2026",
+      lastUpdated: "November 28, 2026",
       sections: [
         {
           title: "1. Introduction and controller",
@@ -328,7 +328,7 @@ export const gazellaApp: App = {
         {
           title: "2. Account and sign-in",
           content:
-            "<p>When you create an account we store your <strong>name, username and email address</strong>, and your password only as a <strong>hash</strong> (never as you typed it). If you sign in with <strong>Google</strong> or <strong>Apple</strong>, we receive your email, your name and an account identifier from them; with Apple you can hide your real email.</p><p>We also store what you set in your profile (country, favorite sports, language and whether your profile is public), the platform you signed up on (iOS, Android or web), the date you accepted the terms and the dates of your last access.</p>",
+            "<p>When you create an account we store your <strong>name, username and email address</strong>, and your password only as a <strong>hash</strong> (never as you typed it). If you sign in with <strong>Google</strong> or <strong>Apple</strong>, we receive your email, your name and an account identifier from them; with Apple you can hide your real email.</p><p>We also store what you set in your profile (country, favorite sports, language and whether your profile is public), the platform you signed up on (iOS, Android or web), the date you accepted the terms and the dates of your last access.</p><p><strong>Approximate country:</strong> when you create your account we infer the country you sign up from using the IP address of that connection, with a database hosted on our own server (no third party is queried). We only store the country (for example, \"Colombia\"); the IP address is not stored. It is an approximate figure used for internal statistics and never to decide prices or permissions.</p>",
         },
         {
           title: "3. Photos you upload",
