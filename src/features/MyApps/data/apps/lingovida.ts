@@ -1,5 +1,6 @@
 import { type App } from "../../Screens/MyAppsScreen/MyAppsScreen.types";
 import { appIcon } from "./appIcon";
+import { SIGNUP_COUNTRY } from "./signupCountry";
 
 // LingoVida aún no está en las tiendas: sin enlaces de App Store ni Google Play.
 // Los legales sí van ya, porque la app y la web los enlazan desde el registro.
@@ -22,7 +23,8 @@ export const lingovidaApp: App = {
         {
           title: "2. Su cuenta",
           content:
-            "<p>Para usar LingoVida necesita una cuenta. Puede crearla con correo y contraseña, o entrar con Google o con Apple (en iPhone).</p><ul><li><strong>Datos de la cuenta:</strong> nombre, nombre de usuario, correo electrónico y su contraseña cifrada (nunca guardamos la contraseña tal como la escribe). Si entra con Google o Apple, recibimos de ellos su correo, su nombre y un identificador de su cuenta en ese servicio.</li><li><strong>Datos de funcionamiento:</strong> idioma, zona horaria, la fecha en que aceptó los términos, la fecha de alta, el último acceso y la última actividad, y desde qué plataforma se registró (iOS, Android o web).</li><li><strong>Códigos de verificación:</strong> para confirmar su correo o recuperar su contraseña le enviamos un código de 6 dígitos que caduca a los 15 minutos.</li><li><strong>País aproximado:</strong> al crear su cuenta deducimos el país desde el que se registra a partir de la dirección IP de esa conexión, con una base de datos que está en nuestro propio servidor (no se consulta a terceros). Solo guardamos el país (por ejemplo, «Colombia»); la dirección IP no se guarda. Es un dato orientativo que usamos para estadísticas internas y nunca para decidir precios ni permisos.</li></ul>",
+            "<p>Para usar LingoVida necesita una cuenta. Puede crearla con correo y contraseña, o entrar con Google o con Apple (en iPhone).</p><ul><li><strong>Datos de la cuenta:</strong> nombre, nombre de usuario, correo electrónico y su contraseña cifrada (nunca guardamos la contraseña tal como la escribe). Si entra con Google o Apple, recibimos de ellos su correo, su nombre y un identificador de su cuenta en ese servicio.</li><li><strong>Datos de funcionamiento:</strong> idioma, zona horaria, la fecha en que aceptó los términos, la fecha de alta, el último acceso y la última actividad, y desde qué plataforma se registró (iOS, Android o web).</li><li><strong>Códigos de verificación:</strong> para confirmar su correo o recuperar su contraseña le enviamos un código de 6 dígitos que caduca a los 15 minutos.</li></ul>" +
+            SIGNUP_COUNTRY.es,
         },
         {
           title: "3. Su aprendizaje",
@@ -82,7 +84,7 @@ export const lingovidaApp: App = {
         {
           title: "14. Sus derechos y cómo eliminar su cuenta",
           content:
-            "<p>Conforme a la Ley 1581 de 2012 de Colombia y a las normas que le apliquen, puede conocer, actualizar, rectificar y pedir que eliminemos sus datos, y revocar su autorización. Puede corregir su nombre y sus preferencias en la app, y escribirnos a <strong>support@davidyero.com</strong> para cualquier otra petición; responderemos en los plazos que fija la ley.</p><p>Para eliminar su cuenta: abra <strong>Perfil</strong> → <strong>Eliminar mi cuenta</strong> y escriba <strong>ELIMINAR</strong> para confirmar (en la app o en la web). También puede seguir los pasos de <a href=\"https://davidyero.com/app/lingovida/delete-account\">davidyero.com/app/lingovida/delete-account</a>. Eliminar la cuenta <strong>no cancela</strong> una suscripción: cancélela también en App Store o Google Play.</p>",
+            '<p>Conforme a la Ley 1581 de 2012 de Colombia y a las normas que le apliquen, puede conocer, actualizar, rectificar y pedir que eliminemos sus datos, y revocar su autorización. Puede corregir su nombre y sus preferencias en la app, y escribirnos a <strong>support@davidyero.com</strong> para cualquier otra petición; responderemos en los plazos que fija la ley.</p><p>Para eliminar su cuenta: abra <strong>Perfil</strong> → <strong>Eliminar mi cuenta</strong> y escriba <strong>ELIMINAR</strong> para confirmar (en la app o en la web). También puede seguir los pasos de <a href="https://davidyero.com/app/lingovida/delete-account">davidyero.com/app/lingovida/delete-account</a>. Eliminar la cuenta <strong>no cancela</strong> una suscripción: cancélela también en App Store o Google Play.</p>',
         },
         {
           title: "15. Seguridad",
@@ -112,12 +114,13 @@ export const lingovidaApp: App = {
         {
           title: "2. Your account",
           content:
-            "<p>You need an account to use LingoVida. You can create one with email and password, or sign in with Google or with Apple (on iPhone).</p><ul><li><strong>Account data:</strong> name, username, email address and your hashed password (we never store the password as you type it). If you sign in with Google or Apple, we receive your email, your name and an identifier of your account with that service.</li><li><strong>Operational data:</strong> language, time zone, the date you accepted the terms, sign-up date, last sign-in and last activity, and the platform you signed up from (iOS, Android or web).</li><li><strong>Verification codes:</strong> to confirm your email or reset your password we send you a 6-digit code that expires after 15 minutes.</li><li><strong>Approximate country:</strong> when you create your account we infer the country you sign up from using the IP address of that connection, with a database hosted on our own server (no third party is queried). We only store the country (for example, \"Colombia\"); the IP address is not stored. It is an approximate figure used for internal statistics and never to decide prices or permissions.</li></ul>",
+            "<p>You need an account to use LingoVida. You can create one with email and password, or sign in with Google or with Apple (on iPhone).</p><ul><li><strong>Account data:</strong> name, username, email address and your hashed password (we never store the password as you type it). If you sign in with Google or Apple, we receive your email, your name and an identifier of your account with that service.</li><li><strong>Operational data:</strong> language, time zone, the date you accepted the terms, sign-up date, last sign-in and last activity, and the platform you signed up from (iOS, Android or web).</li><li><strong>Verification codes:</strong> to confirm your email or reset your password we send you a 6-digit code that expires after 15 minutes.</li></ul>" +
+            SIGNUP_COUNTRY.en,
         },
         {
           title: "3. Your learning",
           content:
-            "<p>So your lessons pick up where you left off, on any of your devices, we store on our server:</p><ul><li><strong>Your preferences:</strong> text size, audio speed, subtitles, light or dark theme, goals (travel, family, everyday life…), the English level you start with, daily minutes and the reminder time if you turn it on.</li><li><strong>Your progress:</strong> lessons started and completed, the words you review with your right and wrong answers, the days you practise and for how many minutes, and a log of your study activity (for example, \"answered an exercise\").</li></ul><p>The app also keeps a copy on your phone or browser so it works offline. We use this data only to provide the service; we do not use it for advertising.</p>",
+            '<p>So your lessons pick up where you left off, on any of your devices, we store on our server:</p><ul><li><strong>Your preferences:</strong> text size, audio speed, subtitles, light or dark theme, goals (travel, family, everyday life…), the English level you start with, daily minutes and the reminder time if you turn it on.</li><li><strong>Your progress:</strong> lessons started and completed, the words you review with your right and wrong answers, the days you practise and for how many minutes, and a log of your study activity (for example, "answered an exercise").</li></ul><p>The app also keeps a copy on your phone or browser so it works offline. We use this data only to provide the service; we do not use it for advertising.</p>',
         },
         {
           title: "4. Suggestions",
@@ -172,7 +175,7 @@ export const lingovidaApp: App = {
         {
           title: "14. Your rights and how to delete your account",
           content:
-            "<p>Under Colombia's Law 1581 of 2012 and any rules that apply to you, you can access, update, correct and ask us to delete your data, and withdraw your authorisation. You can edit your name and preferences in the app, and email us at <strong>support@davidyero.com</strong> for any other request; we will reply within the legal deadlines.</p><p>To delete your account: open <strong>Profile</strong> → <strong>Delete my account</strong> and type the confirmation word shown (in the app or on the web). You can also follow the steps at <a href=\"https://davidyero.com/app/lingovida/delete-account\">davidyero.com/app/lingovida/delete-account</a>. Deleting the account <strong>does not cancel</strong> a subscription: cancel it in the App Store or Google Play too.</p>",
+            '<p>Under Colombia\'s Law 1581 of 2012 and any rules that apply to you, you can access, update, correct and ask us to delete your data, and withdraw your authorisation. You can edit your name and preferences in the app, and email us at <strong>support@davidyero.com</strong> for any other request; we will reply within the legal deadlines.</p><p>To delete your account: open <strong>Profile</strong> → <strong>Delete my account</strong> and type the confirmation word shown (in the app or on the web). You can also follow the steps at <a href="https://davidyero.com/app/lingovida/delete-account">davidyero.com/app/lingovida/delete-account</a>. Deleting the account <strong>does not cancel</strong> a subscription: cancel it in the App Store or Google Play too.</p>',
         },
         {
           title: "15. Security",
@@ -239,7 +242,7 @@ export const lingovidaApp: App = {
         {
           title: "3. If you can't get into the app",
           content:
-            "<p>Email us at <strong>support@davidyero.com</strong> from your account's email with the subject \"Delete my LingoVida account\". We will delete it and confirm by email.</p>",
+            '<p>Email us at <strong>support@davidyero.com</strong> from your account\'s email with the subject "Delete my LingoVida account". We will delete it and confirm by email.</p>',
         },
         {
           title: "4. What is erased and what is kept",
