@@ -1,5 +1,6 @@
 import { type App } from "../../Screens/MyAppsScreen/MyAppsScreen.types";
 import { appIcon } from "./appIcon";
+import { SIGNUP_COUNTRY } from "./signupCountry";
 
 export const agendaPilatesApp: App = {
   id: "18",
@@ -133,8 +134,7 @@ export const agendaPilatesApp: App = {
         },
         {
           title: "12. Contact",
-          content:
-            "<p>Questions about these Terms: support@davidyero.com</p>",
+          content: "<p>Questions about these Terms: support@davidyero.com</p>",
         },
       ],
     },
@@ -151,7 +151,8 @@ export const agendaPilatesApp: App = {
         {
           title: "2. Datos que recopilamos",
           content:
-            "<p><strong>Los que tú nos das:</strong> nombre, apellido, correo, documento de identidad, celular y fecha de nacimiento (opcionales estos dos últimos), contraseña cifrada, idioma y tema.</p><p><strong>Los que genera tu uso:</strong> reservas, cancelaciones, asistencia, créditos de tu plan, congelamientos, mensajes que envías al buzón de tu estudio y avisos recibidos.</p><p><strong>Técnicos:</strong> token de notificaciones push del dispositivo y datos mínimos de la sesión.</p><p><strong>País aproximado:</strong> al crear tu cuenta deducimos el país desde el que te registras a partir de la dirección IP de esa conexión, con una base de datos que está en nuestro propio servidor (no se consulta a terceros). Solo guardamos el país (por ejemplo, «Colombia»); la dirección IP no se guarda. Es un dato orientativo que usamos para estadísticas internas y nunca para decidir precios ni permisos.</p>",
+            "<p><strong>Los que tú nos das:</strong> nombre, apellido, correo, documento de identidad, celular y fecha de nacimiento (opcionales estos dos últimos), contraseña cifrada, idioma y tema.</p><p><strong>Los que genera tu uso:</strong> reservas, cancelaciones, asistencia, créditos de tu plan, congelamientos, mensajes que envías al buzón de tu estudio y avisos recibidos.</p><p><strong>Técnicos:</strong> token de notificaciones push del dispositivo y datos mínimos de la sesión.</p>" +
+            SIGNUP_COUNTRY.es,
         },
         {
           title: "3. Para qué los usamos",
@@ -206,7 +207,8 @@ export const agendaPilatesApp: App = {
         {
           title: "2. Data we collect",
           content:
-            "<p><strong>What you give us:</strong> first and last name, email, ID document, phone and date of birth (the last two optional), encrypted password, language and theme.</p><p><strong>What your use generates:</strong> bookings, cancellations, attendance, plan credits, freezes, messages you send to your studio's inbox and notices received.</p><p><strong>Technical:</strong> your device's push notification token and minimal session data.</p><p><strong>Approximate country:</strong> when you create your account we infer the country you sign up from using the IP address of that connection, with a database hosted on our own server (no third party is queried). We only store the country (for example, \"Colombia\"); the IP address is not stored. It is an approximate figure used for internal statistics and never to decide prices or permissions.</p>",
+            "<p><strong>What you give us:</strong> first and last name, email, ID document, phone and date of birth (the last two optional), encrypted password, language and theme.</p><p><strong>What your use generates:</strong> bookings, cancellations, attendance, plan credits, freezes, messages you send to your studio's inbox and notices received.</p><p><strong>Technical:</strong> your device's push notification token and minimal session data.</p>" +
+            SIGNUP_COUNTRY.en,
         },
         {
           title: "3. How we use it",

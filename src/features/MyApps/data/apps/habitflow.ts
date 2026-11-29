@@ -1,5 +1,6 @@
 import { type App } from "../../Screens/MyAppsScreen/MyAppsScreen.types";
 import { appIcon } from "./appIcon";
+import { SIGNUP_COUNTRY } from "./signupCountry";
 
 export const habitflowApp: App = {
   id: "14",
@@ -144,7 +145,8 @@ export const habitflowApp: App = {
         {
           title: "2. Datos que Recopilamos",
           content:
-            "<p>Podemos tratar los siguientes datos:</p><ul><li><strong>Cuenta:</strong> tu nombre y correo electrónico, junto con una versión cifrada de tu contraseña, almacenados en nuestro backend.</li><li><strong>Contenido de hábitos:</strong> tus hábitos, check-ins y estados de ánimo. Solo se sincronizan en nuestros servidores en los planes Lite y Pro; en el plan gratuito permanecen 100% en tu dispositivo.</li><li><strong>Historial de compras:</strong> gestionado a través de RevenueCat para validar tu suscripción.</li><li><strong>Identificadores de publicidad:</strong> recopilados por Google AdMob (con tu consentimiento) para mostrar anuncios.</li><li><strong>Fotos:</strong> la foto opcional que adjuntes a un check-in se guarda únicamente en tu dispositivo.</li></ul><p><strong>País aproximado:</strong> al crear tu cuenta deducimos el país desde el que te registras a partir de la dirección IP de esa conexión, con una base de datos que está en nuestro propio servidor (no se consulta a terceros). Solo guardamos el país (por ejemplo, «Colombia»); la dirección IP no se guarda. Es un dato orientativo que usamos para estadísticas internas y nunca para decidir precios ni permisos.</p>",
+            "<p>Podemos tratar los siguientes datos:</p><ul><li><strong>Cuenta:</strong> tu nombre y correo electrónico, junto con una versión cifrada de tu contraseña, almacenados en nuestro backend.</li><li><strong>Contenido de hábitos:</strong> tus hábitos, check-ins y estados de ánimo. Solo se sincronizan en nuestros servidores en los planes Lite y Pro; en el plan gratuito permanecen 100% en tu dispositivo.</li><li><strong>Historial de compras:</strong> gestionado a través de RevenueCat para validar tu suscripción.</li><li><strong>Identificadores de publicidad:</strong> recopilados por Google AdMob (con tu consentimiento) para mostrar anuncios.</li><li><strong>Fotos:</strong> la foto opcional que adjuntes a un check-in se guarda únicamente en tu dispositivo.</li></ul>" +
+            SIGNUP_COUNTRY.es,
         },
         {
           title: "3. Cómo Usamos tus Datos",
@@ -209,7 +211,8 @@ export const habitflowApp: App = {
         {
           title: "2. Data We Collect",
           content:
-            "<p>We may process the following data:</p><ul><li><strong>Account:</strong> your name and email address, along with an encrypted version of your password, stored on our backend.</li><li><strong>Habit content:</strong> your habits, check-ins, and moods. These are only synced to our servers on the Lite and Pro plans; on the free plan they stay 100% on your device.</li><li><strong>Purchase history:</strong> handled through RevenueCat to validate your subscription.</li><li><strong>Advertising identifiers:</strong> collected by Google AdMob (with your consent) to serve ads.</li><li><strong>Photos:</strong> the optional photo you attach to a check-in is stored only on your device.</li></ul><p><strong>Approximate country:</strong> when you create your account we infer the country you sign up from using the IP address of that connection, with a database hosted on our own server (no third party is queried). We only store the country (for example, \"Colombia\"); the IP address is not stored. It is an approximate figure used for internal statistics and never to decide prices or permissions.</p>",
+            "<p>We may process the following data:</p><ul><li><strong>Account:</strong> your name and email address, along with an encrypted version of your password, stored on our backend.</li><li><strong>Habit content:</strong> your habits, check-ins, and moods. These are only synced to our servers on the Lite and Pro plans; on the free plan they stay 100% on your device.</li><li><strong>Purchase history:</strong> handled through RevenueCat to validate your subscription.</li><li><strong>Advertising identifiers:</strong> collected by Google AdMob (with your consent) to serve ads.</li><li><strong>Photos:</strong> the optional photo you attach to a check-in is stored only on your device.</li></ul>" +
+            SIGNUP_COUNTRY.en,
         },
         {
           title: "3. How We Use Your Data",
