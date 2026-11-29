@@ -1,5 +1,6 @@
 import { type App } from "../../Screens/MyAppsScreen/MyAppsScreen.types";
 import { appIcon } from "./appIcon";
+import { SIGNUP_COUNTRY } from "./signupCountry";
 
 export const gazellaApp: App = {
   id: "1",
@@ -34,7 +35,7 @@ export const gazellaApp: App = {
         {
           title: "4. Qué datos se eliminan",
           content:
-            "<p>Al eliminar la cuenta se borran de forma permanente de nuestros servidores:</p><ul><li>Los datos de la cuenta: nombre, nombre de usuario, correo electrónico, la versión cifrada (hash) de la contraseña, los datos de tu perfil y el vínculo con Google o Apple si entraste con ellos. Si entraste con Apple, además revocamos el acceso de Gazella en Apple.</li><li>Tu foto de perfil y las demás imágenes que subiste a nuestro almacenamiento (Cloudflare R2), salvo las portadas de competencias ya aprobadas (ver el punto 5).</li><li>Tus favoritos, las competencias marcadas como \"Voy\", tus recordatorios y tus enlaces de invitación.</li><li>Las competencias que enviaste y <strong>no están aprobadas</strong> (pendientes, rechazadas o archivadas), con sus portadas.</li><li>Tu solicitud para el directorio de especialistas y, si se aprobó, tu perfil publicado en el directorio.</li><li>Tus planes del Coach IA, las sesiones marcadas como hechas y los datos de salud y forma física que diste para generarlos.</li><li>Las sugerencias y los reportes de planes que nos enviaste desde la app.</li><li>El estado de tu suscripción en nuestra base de datos y los códigos promocionales que canjeaste.</li></ul>",
+            '<p>Al eliminar la cuenta se borran de forma permanente de nuestros servidores:</p><ul><li>Los datos de la cuenta: nombre, nombre de usuario, correo electrónico, la versión cifrada (hash) de la contraseña, los datos de tu perfil y el vínculo con Google o Apple si entraste con ellos. Si entraste con Apple, además revocamos el acceso de Gazella en Apple.</li><li>Tu foto de perfil y las demás imágenes que subiste a nuestro almacenamiento (Cloudflare R2), salvo las portadas de competencias ya aprobadas (ver el punto 5).</li><li>Tus favoritos, las competencias marcadas como "Voy", tus recordatorios y tus enlaces de invitación.</li><li>Las competencias que enviaste y <strong>no están aprobadas</strong> (pendientes, rechazadas o archivadas), con sus portadas.</li><li>Tu solicitud para el directorio de especialistas y, si se aprobó, tu perfil publicado en el directorio.</li><li>Tus planes del Coach IA, las sesiones marcadas como hechas y los datos de salud y forma física que diste para generarlos.</li><li>Las sugerencias y los reportes de planes que nos enviaste desde la app.</li><li>El estado de tu suscripción en nuestra base de datos y los códigos promocionales que canjeaste.</li></ul>',
         },
         {
           title: "5. Qué se conserva y durante cuánto tiempo",
@@ -74,7 +75,7 @@ export const gazellaApp: App = {
         {
           title: "4. What data is deleted",
           content:
-            "<p>Deleting your account permanently erases from our servers:</p><ul><li>Your account data: name, username, email address, the hashed version of your password, your profile data and the link to Google or Apple if you signed in with them. If you signed in with Apple, we also revoke Gazella's access in Apple.</li><li>Your profile photo and the other images you uploaded to our storage (Cloudflare R2), except the covers of competitions that are already approved (see point 5).</li><li>Your favorites, the competitions you marked as \"Going\", your reminders and your invite links.</li><li>The competitions you submitted that are <strong>not approved</strong> (pending, rejected or archived), with their covers.</li><li>Your specialists directory application and, if it was approved, your published profile in the directory.</li><li>Your AI Coach plans, the sessions marked as done and the health and fitness data you provided to generate them.</li><li>The suggestions and plan reports you sent us from the app.</li><li>Your subscription status in our database and the promo codes you redeemed.</li></ul>",
+            '<p>Deleting your account permanently erases from our servers:</p><ul><li>Your account data: name, username, email address, the hashed version of your password, your profile data and the link to Google or Apple if you signed in with them. If you signed in with Apple, we also revoke Gazella\'s access in Apple.</li><li>Your profile photo and the other images you uploaded to our storage (Cloudflare R2), except the covers of competitions that are already approved (see point 5).</li><li>Your favorites, the competitions you marked as "Going", your reminders and your invite links.</li><li>The competitions you submitted that are <strong>not approved</strong> (pending, rejected or archived), with their covers.</li><li>Your specialists directory application and, if it was approved, your published profile in the directory.</li><li>Your AI Coach plans, the sessions marked as done and the health and fitness data you provided to generate them.</li><li>The suggestions and plan reports you sent us from the app.</li><li>Your subscription status in our database and the promo codes you redeemed.</li></ul>',
         },
         {
           title: "5. What is kept and for how long",
@@ -111,7 +112,7 @@ export const gazellaApp: App = {
         {
           title: "3. Tu cuenta",
           content:
-            "<p>Para usar algunas funciones necesitas una cuenta, con correo y contraseña o con Google o Apple. Te comprometes a:</p><ul><li>Tener al menos 18 años</li><li>Dar información veraz y mantener tu contraseña en secreto</li><li>No usar la Aplicación para fines ilegales ni intentar acceder a áreas restringidas</li></ul><p>Puedes eliminar tu cuenta cuando quieras: <a href=\"/app/gazella/delete-account\">cómo eliminar tu cuenta</a>.</p>",
+            '<p>Para usar algunas funciones necesitas una cuenta, con correo y contraseña o con Google o Apple. Te comprometes a:</p><ul><li>Tener al menos 18 años</li><li>Dar información veraz y mantener tu contraseña en secreto</li><li>No usar la Aplicación para fines ilegales ni intentar acceder a áreas restringidas</li></ul><p>Puedes eliminar tu cuenta cuando quieras: <a href="/app/gazella/delete-account">cómo eliminar tu cuenta</a>.</p>',
         },
         {
           title: "4. Contenido de los usuarios y moderación",
@@ -171,7 +172,7 @@ export const gazellaApp: App = {
         {
           title: "3. Your account",
           content:
-            "<p>Some features require an account, with email and password or with Google or Apple. You agree to:</p><ul><li>Be at least 18 years old</li><li>Provide accurate information and keep your password secret</li><li>Not use the Application for illegal purposes or try to access restricted areas</li></ul><p>You can delete your account at any time: <a href=\"/app/gazella/delete-account\">how to delete your account</a>.</p>",
+            '<p>Some features require an account, with email and password or with Google or Apple. You agree to:</p><ul><li>Be at least 18 years old</li><li>Provide accurate information and keep your password secret</li><li>Not use the Application for illegal purposes or try to access restricted areas</li></ul><p>You can delete your account at any time: <a href="/app/gazella/delete-account">how to delete your account</a>.</p>',
         },
         {
           title: "4. User content and moderation",
@@ -218,7 +219,7 @@ export const gazellaApp: App = {
   },
   privacyPolicy: {
     es: {
-      lastUpdated: "28 de noviembre de 2026",
+      lastUpdated: "29 de noviembre de 2026",
       sections: [
         {
           title: "1. Introducción y responsable",
@@ -228,7 +229,8 @@ export const gazellaApp: App = {
         {
           title: "2. Cuenta e inicio de sesión",
           content:
-            "<p>Al crear una cuenta guardamos tu <strong>nombre, nombre de usuario y correo electrónico</strong>, y tu contraseña solo como <strong>hash</strong> (nunca tal cual la escribiste). Si entras con <strong>Google</strong> o con <strong>Apple</strong>, recibimos de ellos tu correo, tu nombre y un identificador de cuenta; con Apple puedes ocultar tu correo real.</p><p>También guardamos lo que configuras en tu perfil (país, deportes favoritos, idioma y si tu perfil es público), la plataforma desde la que te registraste (iOS, Android o web), la fecha en que aceptaste los términos y las fechas de tu último acceso.</p><p><strong>País aproximado:</strong> al crear tu cuenta deducimos el país desde el que te registras a partir de la dirección IP de esa conexión, con una base de datos que está en nuestro propio servidor (no se consulta a terceros). Solo guardamos el país (por ejemplo, «Colombia»); la dirección IP no se guarda. Es un dato orientativo que usamos para estadísticas internas y nunca para decidir precios ni permisos.</p>",
+            "<p>Al crear una cuenta guardamos tu <strong>nombre, nombre de usuario y correo electrónico</strong>, y tu contraseña solo como <strong>hash</strong> (nunca tal cual la escribiste). Si entras con <strong>Google</strong> o con <strong>Apple</strong>, recibimos de ellos tu correo, tu nombre y un identificador de cuenta; con Apple puedes ocultar tu correo real.</p><p>También guardamos lo que configuras en tu perfil (país, deportes favoritos, idioma y si tu perfil es público), la plataforma desde la que te registraste (iOS, Android o web), la fecha en que aceptaste los términos y las fechas de tu último acceso.</p>" +
+            SIGNUP_COUNTRY.es,
         },
         {
           title: "3. Fotos que subes",
@@ -238,7 +240,7 @@ export const gazellaApp: App = {
         {
           title: "4. Ubicación",
           content:
-            "<p>Si lo permites, la app usa tu ubicación <strong>solo cuando abres la pestaña \"Cerca de mí\"</strong>, para mostrarte las competencias a menos de 150 km.</p><ul><li>En Android pedimos únicamente el permiso de <strong>ubicación aproximada</strong>. En iPhone recibimos la precisión que tú autorices en el sistema.</li><li>Antes de enviarla, la app redondea las coordenadas a <strong>4 decimales (unos 11 metros)</strong> y las manda a nuestro servidor dentro de esa búsqueda.</li><li><strong>No la guardamos</strong> en nuestra base de datos ni la asociamos a tu perfil, y no entra en nuestra analítica ni en nuestro registro de errores.</li></ul><p>Puedes negar el permiso y la app sigue funcionando.</p>",
+            '<p>Si lo permites, la app usa tu ubicación <strong>solo cuando abres la pestaña "Cerca de mí"</strong>, para mostrarte las competencias a menos de 150 km.</p><ul><li>En Android pedimos únicamente el permiso de <strong>ubicación aproximada</strong>. En iPhone recibimos la precisión que tú autorices en el sistema.</li><li>Antes de enviarla, la app redondea las coordenadas a <strong>4 decimales (unos 11 metros)</strong> y las manda a nuestro servidor dentro de esa búsqueda.</li><li><strong>No la guardamos</strong> en nuestra base de datos ni la asociamos a tu perfil, y no entra en nuestra analítica ni en nuestro registro de errores.</li></ul><p>Puedes negar el permiso y la app sigue funcionando.</p>',
         },
         {
           title: "5. Coach IA y datos de salud",
@@ -248,7 +250,7 @@ export const gazellaApp: App = {
         {
           title: "6. Lo que haces en Gazella",
           content:
-            "<p>Para darte el servicio y responderte guardamos:</p><ul><li>Tus <strong>favoritos</strong> y las competencias marcadas como <strong>\"Voy\"</strong>, con la distancia en la que vas. Si tu perfil es público, otros usuarios te ven en \"quién más va\".</li><li>Tus <strong>recordatorios</strong> de competencias.</li><li>Los <strong>enlaces de invitación</strong> que creas y quién se unió con ellos.</li><li>Las competencias que nos <strong>envías</strong>: se revisan y, si se aprueban, se publican.</li><li>Los <strong>reportes de errores</strong> que haces sobre una competencia (motivo y nota).</li><li>Las <strong>sugerencias</strong> que nos escribes y los reportes sobre un plan del Coach, junto con la plataforma y la versión de la app.</li></ul>",
+            '<p>Para darte el servicio y responderte guardamos:</p><ul><li>Tus <strong>favoritos</strong> y las competencias marcadas como <strong>"Voy"</strong>, con la distancia en la que vas. Si tu perfil es público, otros usuarios te ven en "quién más va".</li><li>Tus <strong>recordatorios</strong> de competencias.</li><li>Los <strong>enlaces de invitación</strong> que creas y quién se unió con ellos.</li><li>Las competencias que nos <strong>envías</strong>: se revisan y, si se aprueban, se publican.</li><li>Los <strong>reportes de errores</strong> que haces sobre una competencia (motivo y nota).</li><li>Las <strong>sugerencias</strong> que nos escribes y los reportes sobre un plan del Coach, junto con la plataforma y la versión de la app.</li></ul>',
         },
         {
           title: "7. Directorio de especialistas",
@@ -288,17 +290,17 @@ export const gazellaApp: App = {
         {
           title: "14. Base legal",
           content:
-            "<ul><li><strong>Ejecutar el servicio</strong> que pides: cuenta, favoritos, \"Voy\", recordatorios, invitaciones, envíos, solicitud de especialista y su publicación, suscripción y correos transaccionales.</li><li><strong>Tu consentimiento</strong>: datos de salud del Coach IA, ubicación y, en la Unión Europea, el Espacio Económico Europeo, el Reino Unido y Suiza, los anuncios personalizados y Firebase Analytics. Puedes retirarlo cuando quieras.</li><li><strong>Interés legítimo</strong>: seguridad, prevención de abuso, registro de fallos, medición de uso (PostHog y, fuera de esas regiones, Firebase Analytics) y los avisos internos para atender la app.</li><li><strong>Obligaciones legales</strong>, cuando apliquen.</li></ul>",
+            '<ul><li><strong>Ejecutar el servicio</strong> que pides: cuenta, favoritos, "Voy", recordatorios, invitaciones, envíos, solicitud de especialista y su publicación, suscripción y correos transaccionales.</li><li><strong>Tu consentimiento</strong>: datos de salud del Coach IA, ubicación y, en la Unión Europea, el Espacio Económico Europeo, el Reino Unido y Suiza, los anuncios personalizados y Firebase Analytics. Puedes retirarlo cuando quieras.</li><li><strong>Interés legítimo</strong>: seguridad, prevención de abuso, registro de fallos, medición de uso (PostHog y, fuera de esas regiones, Firebase Analytics) y los avisos internos para atender la app.</li><li><strong>Obligaciones legales</strong>, cuando apliquen.</li></ul>',
         },
         {
           title: "15. Cuánto tiempo los guardamos",
           content:
-            "<ul><li>Tus datos, mientras tengas la cuenta. Al eliminarla los borramos en ese momento; mira el detalle en <a href=\"/app/gazella/delete-account\">cómo eliminar tu cuenta de Gazella</a>.</li><li>Las competencias que enviaste y ya están aprobadas siguen publicadas, sin ningún vínculo contigo. Los reportes de errores sobre competencias también se conservan sin vínculo contigo.</li><li>Los avisos de compra de RevenueCat, 90 días desde que llegan, aunque elimines la cuenta antes.</li><li>Las copias de seguridad cifradas de la base de datos se sobrescriben en un máximo de <strong>30 días</strong>.</li><li>Los eventos de PostHog y los avisos de Telegram no se borran al eliminar la cuenta; los de PostHog no llevan tu nombre ni tu correo.</li><li>La ubicación no se guarda nunca. Los registros de compras los conservan las tiendas y RevenueCat según sus políticas.</li></ul>",
+            '<ul><li>Tus datos, mientras tengas la cuenta. Al eliminarla los borramos en ese momento; mira el detalle en <a href="/app/gazella/delete-account">cómo eliminar tu cuenta de Gazella</a>.</li><li>Las competencias que enviaste y ya están aprobadas siguen publicadas, sin ningún vínculo contigo. Los reportes de errores sobre competencias también se conservan sin vínculo contigo.</li><li>Los avisos de compra de RevenueCat, 90 días desde que llegan, aunque elimines la cuenta antes.</li><li>Las copias de seguridad cifradas de la base de datos se sobrescriben en un máximo de <strong>30 días</strong>.</li><li>Los eventos de PostHog y los avisos de Telegram no se borran al eliminar la cuenta; los de PostHog no llevan tu nombre ni tu correo.</li><li>La ubicación del teléfono no se guarda nunca; el país aproximado de registro se conserva con la cuenta. Los registros de compras los conservan las tiendas y RevenueCat según sus políticas.</li></ul>',
         },
         {
           title: "16. Tus derechos",
           content:
-            "<p>Puedes <strong>acceder</strong> a tus datos, <strong>rectificarlos</strong> desde tu perfil, <strong>borrarlos</strong>, oponerte a su tratamiento o retirar tu consentimiento. Para eliminar la cuenta y sus datos, sigue <a href=\"/app/gazella/delete-account\">cómo eliminar tu cuenta de Gazella</a>. Para el resto, escríbenos a support@davidyero.com. En Colombia te ampara la Ley 1581 de 2012 (habeas data).</p>",
+            '<p>Puedes <strong>acceder</strong> a tus datos, <strong>rectificarlos</strong> desde tu perfil, <strong>borrarlos</strong>, oponerte a su tratamiento o retirar tu consentimiento. Para eliminar la cuenta y sus datos, sigue <a href="/app/gazella/delete-account">cómo eliminar tu cuenta de Gazella</a>. Para el resto, escríbenos a support@davidyero.com. En Colombia te ampara la Ley 1581 de 2012 (habeas data).</p>',
         },
         {
           title: "17. Seguridad",
@@ -318,7 +320,7 @@ export const gazellaApp: App = {
       ],
     },
     en: {
-      lastUpdated: "November 28, 2026",
+      lastUpdated: "November 29, 2026",
       sections: [
         {
           title: "1. Introduction and controller",
@@ -328,7 +330,8 @@ export const gazellaApp: App = {
         {
           title: "2. Account and sign-in",
           content:
-            "<p>When you create an account we store your <strong>name, username and email address</strong>, and your password only as a <strong>hash</strong> (never as you typed it). If you sign in with <strong>Google</strong> or <strong>Apple</strong>, we receive your email, your name and an account identifier from them; with Apple you can hide your real email.</p><p>We also store what you set in your profile (country, favorite sports, language and whether your profile is public), the platform you signed up on (iOS, Android or web), the date you accepted the terms and the dates of your last access.</p><p><strong>Approximate country:</strong> when you create your account we infer the country you sign up from using the IP address of that connection, with a database hosted on our own server (no third party is queried). We only store the country (for example, \"Colombia\"); the IP address is not stored. It is an approximate figure used for internal statistics and never to decide prices or permissions.</p>",
+            "<p>When you create an account we store your <strong>name, username and email address</strong>, and your password only as a <strong>hash</strong> (never as you typed it). If you sign in with <strong>Google</strong> or <strong>Apple</strong>, we receive your email, your name and an account identifier from them; with Apple you can hide your real email.</p><p>We also store what you set in your profile (country, favorite sports, language and whether your profile is public), the platform you signed up on (iOS, Android or web), the date you accepted the terms and the dates of your last access.</p>" +
+            SIGNUP_COUNTRY.en,
         },
         {
           title: "3. Photos you upload",
@@ -338,7 +341,7 @@ export const gazellaApp: App = {
         {
           title: "4. Location",
           content:
-            "<p>If you allow it, the app uses your location <strong>only when you open the \"Near me\" tab</strong>, to show you competitions within 150 km.</p><ul><li>On Android we only ask for the <strong>approximate location</strong> permission. On iPhone we receive the precision you allow in the system.</li><li>Before sending it, the app rounds the coordinates to <strong>4 decimal places (about 11 meters)</strong> and sends them to our server as part of that search.</li><li>We <strong>do not store it</strong> in our database or link it to your profile, and it is not included in our analytics or error logs.</li></ul><p>You can deny the permission and the app keeps working.</p>",
+            '<p>If you allow it, the app uses your location <strong>only when you open the "Near me" tab</strong>, to show you competitions within 150 km.</p><ul><li>On Android we only ask for the <strong>approximate location</strong> permission. On iPhone we receive the precision you allow in the system.</li><li>Before sending it, the app rounds the coordinates to <strong>4 decimal places (about 11 meters)</strong> and sends them to our server as part of that search.</li><li>We <strong>do not store it</strong> in our database or link it to your profile, and it is not included in our analytics or error logs.</li></ul><p>You can deny the permission and the app keeps working.</p>',
         },
         {
           title: "5. AI Coach and health data",
@@ -348,7 +351,7 @@ export const gazellaApp: App = {
         {
           title: "6. What you do in Gazella",
           content:
-            "<p>To provide the service and reply to you, we store:</p><ul><li>Your <strong>favorites</strong> and the competitions you mark as <strong>\"Going\"</strong>, with the distance you are running. If your profile is public, other users see you in \"who else is going\".</li><li>Your competition <strong>reminders</strong>.</li><li>The <strong>invite links</strong> you create and who joined through them.</li><li>The competitions you <strong>submit</strong>: they are reviewed and, if approved, published.</li><li>The <strong>error reports</strong> you file about a competition (reason and note).</li><li>The <strong>suggestions</strong> you send us and reports about an AI Coach plan, along with the platform and app version.</li></ul>",
+            '<p>To provide the service and reply to you, we store:</p><ul><li>Your <strong>favorites</strong> and the competitions you mark as <strong>"Going"</strong>, with the distance you are running. If your profile is public, other users see you in "who else is going".</li><li>Your competition <strong>reminders</strong>.</li><li>The <strong>invite links</strong> you create and who joined through them.</li><li>The competitions you <strong>submit</strong>: they are reviewed and, if approved, published.</li><li>The <strong>error reports</strong> you file about a competition (reason and note).</li><li>The <strong>suggestions</strong> you send us and reports about an AI Coach plan, along with the platform and app version.</li></ul>',
         },
         {
           title: "7. Specialists directory",
@@ -388,17 +391,17 @@ export const gazellaApp: App = {
         {
           title: "14. Legal basis",
           content:
-            "<ul><li><strong>Providing the service</strong> you ask for: account, favorites, \"Going\", reminders, invites, submissions, specialist application and its publication, subscription and transactional emails.</li><li><strong>Your consent</strong>: AI Coach health data, location and, in the European Union, the European Economic Area, the United Kingdom and Switzerland, personalized ads and Firebase Analytics. You can withdraw it at any time.</li><li><strong>Legitimate interest</strong>: security, abuse prevention, crash reporting, usage measurement (PostHog and, outside those regions, Firebase Analytics) and the internal notices to run the app.</li><li><strong>Legal obligations</strong>, where they apply.</li></ul>",
+            '<ul><li><strong>Providing the service</strong> you ask for: account, favorites, "Going", reminders, invites, submissions, specialist application and its publication, subscription and transactional emails.</li><li><strong>Your consent</strong>: AI Coach health data, location and, in the European Union, the European Economic Area, the United Kingdom and Switzerland, personalized ads and Firebase Analytics. You can withdraw it at any time.</li><li><strong>Legitimate interest</strong>: security, abuse prevention, crash reporting, usage measurement (PostHog and, outside those regions, Firebase Analytics) and the internal notices to run the app.</li><li><strong>Legal obligations</strong>, where they apply.</li></ul>',
         },
         {
           title: "15. How long we keep it",
           content:
-            "<ul><li>Your data, for as long as you have an account. When you delete it we erase it right away; see the details in <a href=\"/app/gazella/delete-account\">how to delete your Gazella account</a>.</li><li>Competitions you submitted that are already approved stay published, with no link to you. Error reports about competitions are also kept with no link to you.</li><li>RevenueCat purchase notices, 90 days from when they arrive, even if you delete your account earlier.</li><li>Encrypted database backups are overwritten within <strong>30 days</strong> at most.</li><li>PostHog events and Telegram notices are not erased when you delete your account; PostHog events do not include your name or email.</li><li>Location is never stored. Purchase records are kept by the stores and RevenueCat under their policies.</li></ul>",
+            '<ul><li>Your data, for as long as you have an account. When you delete it we erase it right away; see the details in <a href="/app/gazella/delete-account">how to delete your Gazella account</a>.</li><li>Competitions you submitted that are already approved stay published, with no link to you. Error reports about competitions are also kept with no link to you.</li><li>RevenueCat purchase notices, 90 days from when they arrive, even if you delete your account earlier.</li><li>Encrypted database backups are overwritten within <strong>30 days</strong> at most.</li><li>PostHog events and Telegram notices are not erased when you delete your account; PostHog events do not include your name or email.</li><li>Your phone\'s location is never stored; the approximate sign-up country is kept with the account. Purchase records are kept by the stores and RevenueCat under their policies.</li></ul>',
         },
         {
           title: "16. Your rights",
           content:
-            "<p>You can <strong>access</strong> your data, <strong>correct</strong> it from your profile, <strong>erase</strong> it, object to its processing or withdraw your consent. To delete your account and its data, follow <a href=\"/app/gazella/delete-account\">how to delete your Gazella account</a>. For anything else, email support@davidyero.com. In Colombia you are protected by Law 1581 of 2012 (habeas data).</p>",
+            '<p>You can <strong>access</strong> your data, <strong>correct</strong> it from your profile, <strong>erase</strong> it, object to its processing or withdraw your consent. To delete your account and its data, follow <a href="/app/gazella/delete-account">how to delete your Gazella account</a>. For anything else, email support@davidyero.com. In Colombia you are protected by Law 1581 of 2012 (habeas data).</p>',
         },
         {
           title: "17. Security",
