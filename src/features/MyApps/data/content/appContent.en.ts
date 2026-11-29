@@ -419,4 +419,17 @@ export const appContentEn: AppContentMap = {
       },
     ],
   },
+  lingovida: {
+    tagline: 'English from scratch, at your own pace and in large print.',
+    description:
+      'LingoVida is an app for learning English from scratch designed for older Spanish-speaking adults: short lessons, audio with adjustable speed, large text and word review so what you learn sticks. Your progress is saved to your account and picks up where you left off on your phone or the web.',
+    features: [
+      'Short lessons designed to start from zero',
+      'Audio with adjustable speed and subtitles',
+      'Large text and light or dark theme',
+      'Word review so you do not forget what you learned',
+      'Optional daily reminder',
+    ],
+    changelog: [],
+  },
 };

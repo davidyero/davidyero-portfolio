@@ -419,4 +419,17 @@ export const appContentEs: AppContentMap = {
       },
     ],
   },
+  lingovida: {
+    tagline: 'Inglés desde cero, a su ritmo y con letra grande.',
+    description:
+      'LingoVida es una app para aprender inglés desde cero pensada para adultos mayores hispanohablantes: lecciones cortas, audio con velocidad ajustable, letra grande y repaso de palabras para que lo aprendido no se olvide. Su progreso se guarda en su cuenta y sigue donde lo dejó en el teléfono o en la web.',
+    features: [
+      'Lecciones cortas pensadas para empezar desde cero',
+      'Audio con velocidad ajustable y subtítulos',
+      'Letra grande y tema claro u oscuro',
+      'Repaso de palabras para no olvidar lo aprendido',
+      'Recordatorio diario opcional',
+    ],
+    changelog: [],
+  },
 };
