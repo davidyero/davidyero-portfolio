@@ -184,7 +184,7 @@ export const splitioApp: App = {
   },
   privacyPolicy: {
     es: {
-      lastUpdated: "17 de Septiembre, 2026",
+      lastUpdated: "28 de noviembre de 2026",
       sections: [
         {
           title: "1. Responsable",
@@ -194,7 +194,7 @@ export const splitioApp: App = {
         {
           title: "2. Qué datos guardamos",
           content:
-            "<p>De tu cuenta: nombre, correo electrónico, color de avatar y tu contraseña cifrada (nunca se guarda tal cual la escribes).</p><ul><li>De lo que registras: grupos (nombre, icono, color y moneda), miembros, ingresos del mes, gastos (descripción, monto, fecha, categoría, quién pagó y entre quiénes se reparte), pagos de deuda e invitaciones enviadas</li><li>De tus solicitudes: el tipo y el mensaje que envías desde la sección Solicitudes</li><li>Técnicos mínimos: registros del servidor con la fecha y el tipo de petición</li></ul><p>No usamos rastreadores ni herramientas de analítica.</p>",
+            "<p>De tu cuenta: nombre, correo electrónico, color de avatar y tu contraseña cifrada (nunca se guarda tal cual la escribes).</p><ul><li>De lo que registras: grupos (nombre, icono, color y moneda), miembros, ingresos del mes, gastos (descripción, monto, fecha, categoría, quién pagó y entre quiénes se reparte), pagos de deuda e invitaciones enviadas</li><li>De tus solicitudes: el tipo y el mensaje que envías desde la sección Solicitudes</li><li>Técnicos mínimos: registros del servidor con la fecha y el tipo de petición</li></ul><p>No usamos rastreadores ni herramientas de analítica.</p><p><strong>País aproximado:</strong> al crear tu cuenta deducimos el país desde el que te registras a partir de la dirección IP de esa conexión, con una base de datos que está en nuestro propio servidor (no se consulta a terceros). Solo guardamos el país (por ejemplo, «Colombia»); la dirección IP no se guarda. Es un dato orientativo que usamos para estadísticas internas y nunca para decidir precios ni permisos.</p>",
         },
         {
           title: "3. Para qué los usamos",
@@ -239,7 +239,7 @@ export const splitioApp: App = {
       ],
     },
     en: {
-      lastUpdated: "September 17, 2026",
+      lastUpdated: "November 28, 2026",
       sections: [
         {
           title: "1. Controller",
@@ -249,7 +249,7 @@ export const splitioApp: App = {
         {
           title: "2. What we store",
           content:
-            "<p>About your account: name, email address, avatar colour and your encrypted password (it is never stored as you typed it).</p><ul><li>About what you record: groups (name, icon, colour and currency), members, monthly incomes, expenses (description, amount, date, category, who paid and how it is split), debt payments and invitations sent</li><li>About your requests: the type and message you send from the Requests section</li><li>Minimal technical data: server logs with the date and type of request</li></ul><p>We use no trackers and no analytics tools.</p>",
+            "<p>About your account: name, email address, avatar colour and your encrypted password (it is never stored as you typed it).</p><ul><li>About what you record: groups (name, icon, colour and currency), members, monthly incomes, expenses (description, amount, date, category, who paid and how it is split), debt payments and invitations sent</li><li>About your requests: the type and message you send from the Requests section</li><li>Minimal technical data: server logs with the date and type of request</li></ul><p>We use no trackers and no analytics tools.</p><p><strong>Approximate country:</strong> when you create your account we infer the country you sign up from using the IP address of that connection, with a database hosted on our own server (no third party is queried). We only store the country (for example, \"Colombia\"); the IP address is not stored. It is an approximate figure used for internal statistics and never to decide prices or permissions.</p>",
         },
         {
           title: "3. What we use it for",

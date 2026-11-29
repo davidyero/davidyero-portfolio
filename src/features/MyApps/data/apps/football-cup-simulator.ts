@@ -218,7 +218,7 @@ export const footballCupSimulatorApp: App = {
   },
   privacyPolicy: {
     es: {
-      lastUpdated: "8 de septiembre de 2026",
+      lastUpdated: "28 de noviembre de 2026",
       sections: [
         {
           title: "1. Introduccion",
@@ -238,7 +238,7 @@ export const footballCupSimulatorApp: App = {
         {
           title: "4. La Cuenta es Opcional, y que Cambia si la Creas",
           content:
-            "<p><strong>Sin cuenta:</strong> tus torneos y predicciones se guardan solo en tu telefono y nunca llegan a nuestros servidores. Lo unico que sale del dispositivo es el token de notificaciones, si has aceptado los avisos, y el identificador de publicidad si ves anuncios.</p><p><strong>Con cuenta:</strong> tus predicciones, torneos y podios se copian a nuestros servidores para que puedas recuperarlos, y quedan asociados a tu cuenta.</p>",
+            "<p><strong>Sin cuenta:</strong> tus torneos y predicciones se guardan solo en tu telefono y nunca llegan a nuestros servidores. Lo unico que sale del dispositivo es el token de notificaciones, si has aceptado los avisos, y el identificador de publicidad si ves anuncios.</p><p><strong>Con cuenta:</strong> tus predicciones, torneos y podios se copian a nuestros servidores para que puedas recuperarlos, y quedan asociados a tu cuenta.</p><p><strong>País aproximado:</strong> al crear tu cuenta deducimos el país desde el que te registras a partir de la dirección IP de esa conexión, con una base de datos que está en nuestro propio servidor (no se consulta a terceros). Solo guardamos el país (por ejemplo, «Colombia»); la dirección IP no se guarda. Es un dato orientativo que usamos para estadísticas internas y nunca para decidir precios ni permisos.</p>",
         },
         {
           title: "5. Notificaciones Push",
@@ -283,7 +283,7 @@ export const footballCupSimulatorApp: App = {
       ],
     },
     en: {
-      lastUpdated: "September 8, 2026",
+      lastUpdated: "November 28, 2026",
       sections: [
         {
           title: "1. Introduction",
@@ -304,7 +304,7 @@ export const footballCupSimulatorApp: App = {
           title:
             "4. The Account is Optional, and What Changes if You Create One",
           content:
-            "<p><strong>Without an account:</strong> your tournaments and predictions are stored only on your phone and never reach our servers. The only things that leave the device are the notification token, if you accepted alerts, and the advertising identifier if you see ads.</p><p><strong>With an account:</strong> your predictions, tournaments and podiums are copied to our servers so you can recover them, and they are associated with your account.</p>",
+            "<p><strong>Without an account:</strong> your tournaments and predictions are stored only on your phone and never reach our servers. The only things that leave the device are the notification token, if you accepted alerts, and the advertising identifier if you see ads.</p><p><strong>With an account:</strong> your predictions, tournaments and podiums are copied to our servers so you can recover them, and they are associated with your account.</p><p><strong>Approximate country:</strong> when you create your account we infer the country you sign up from using the IP address of that connection, with a database hosted on our own server (no third party is queried). We only store the country (for example, \"Colombia\"); the IP address is not stored. It is an approximate figure used for internal statistics and never to decide prices or permissions.</p>",
         },
         {
           title: "5. Push Notifications",
