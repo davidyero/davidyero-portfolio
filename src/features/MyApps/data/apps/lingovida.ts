@@ -3,7 +3,8 @@ import { appIcon } from "./appIcon";
 import { SIGNUP_COUNTRY } from "./signupCountry";
 
 // LingoVida aún no está en las tiendas: sin enlaces de App Store ni Google Play.
-// Los legales sí van ya, porque la app y la web los enlazan desde el registro.
+// Los legales sí van ya (términos, privacidad y borrado), porque la app y la web
+// los enlazan desde el registro.
 export const lingovidaApp: App = {
   id: "20",
   name: "LingoVida",
@@ -11,6 +12,138 @@ export const lingovidaApp: App = {
   description: "Inglés desde cero para adultos mayores hispanohablantes.",
   logo: appIcon("lingovida"),
   iconBgColor: "#1F5F6B",
+  termsAndConditions: {
+    es: {
+      lastUpdated: "1 de diciembre de 2026",
+      sections: [
+        {
+          title: "1. Aceptación de los Términos",
+          content:
+            '<p>Al crear una cuenta o usar <strong>LingoVida</strong> ("la Aplicación"), en la app para iOS y Android o en su versión web, usted acepta estos Términos y Condiciones y la <a href="/app/lingovida/privacy">Política de Privacidad</a>. Si no está de acuerdo, no use la Aplicación.</p><p>LingoVida la desarrolla y publica <strong>David Yepes</strong> (@Davidyero), persona natural con domicilio en Colombia. Contacto: <strong>support@davidyero.com</strong>.</p>',
+        },
+        {
+          title: "2. Qué es LingoVida",
+          content:
+            "<p>LingoVida es una aplicación para aprender inglés desde cero, pensada para personas adultas hispanohablantes. Ofrece lecciones cortas, repaso de palabras, audio con la voz de su propio dispositivo y recordatorios opcionales. Su progreso se guarda en su cuenta para que pueda seguir en cualquiera de sus dispositivos.</p><p>LingoVida es una herramienta de práctica: no es un curso con certificado oficial ni garantiza un nivel de inglés concreto.</p>",
+        },
+        {
+          title: "3. Su cuenta",
+          content:
+            '<ul><li>Para usar LingoVida necesita una cuenta, con correo y contraseña o entrando con Google o con Apple (en iPhone).</li><li>Debe ser mayor de 13 años y dar datos verdaderos.</li><li>Usted cuida el acceso a su cuenta. Si cree que alguien más la está usando, cambie su contraseña y escríbanos.</li><li>Puede eliminar su cuenta cuando quiera desde <strong>Perfil</strong> → <strong>Eliminar mi cuenta</strong>, en la app o en la web, o siguiendo los pasos de <a href="/app/lingovida/delete-account">davidyero.com/app/lingovida/delete-account</a>.</li></ul>',
+        },
+        {
+          title: "4. Planes y suscripción autorrenovable",
+          content:
+            "<p>LingoVida tiene un plan <strong>Gratis</strong>, con parte de las lecciones y anuncios en la app móvil, y planes de pago. El plan <strong>Pro</strong> abre todas las lecciones, quita los anuncios y permite descargar las lecciones para usarlas sin internet. Lo que incluye cada plan (lecciones, anuncios y descargas) se indica en la Aplicación.</p><ul><li>Los planes de pago se compran <strong>dentro de la app móvil</strong>, a través de App Store o Google Play. La versión web no vende planes: muestra el plan que tenga su cuenta.</li><li>El precio y la duración de cada periodo se muestran en la app antes de comprar, y el pago se carga en su cuenta de Apple o de Google al confirmar la compra.</li><li><strong>La suscripción se renueva automáticamente</strong> al final de cada periodo, por el mismo precio, salvo que la cancele al menos 24 horas antes de que termine.</li><li>Puede gestionarla y cancelarla en <strong>Ajustes &gt; su nombre &gt; Suscripciones</strong> (iPhone) o en <strong>Google Play &gt; Pagos y suscripciones &gt; Suscripciones</strong> (Android). Al cancelar, conserva el plan hasta el final del periodo pagado.</li><li>Desinstalar la app o eliminar su cuenta <strong>no cancela</strong> la suscripción.</li><li>Si se ofrece una prueba gratuita, la parte no usada se pierde al comprar la suscripción.</li><li>Los reembolsos los gestionan Apple o Google según sus políticas.</li></ul>",
+        },
+        {
+          title: "5. Códigos canjeables",
+          content:
+            "<p>Un plan también puede obtenerse con un código canjeable. Cada código da el plan y la duración que se indiquen al entregarlo, se usa una sola vez y no puede cambiarse por dinero. Podemos anular un código obtenido de forma fraudulenta.</p>",
+        },
+        {
+          title: "6. Publicidad",
+          content:
+            '<p>En los planes que la incluyen, la app móvil muestra anuncios de Google AdMob, configurados para que su contenido sea apto para todo público. Cómo se tratan sus datos para la publicidad se explica en la <a href="/app/lingovida/privacy">Política de Privacidad</a>.</p>',
+        },
+        {
+          title: "7. Uso aceptable",
+          content:
+            "<p>Usted se compromete a usar LingoVida para su aprendizaje personal y a no:</p><ul><li>Copiar, vender o redistribuir las lecciones, los audios o los textos de la Aplicación.</li><li>Intentar acceder a cuentas ajenas, al servidor o a contenido de planes que no tiene.</li><li>Automatizar el uso de la Aplicación o sobrecargar el servicio.</li><li>Enviar sugerencias con contenido ofensivo, ilegal o que no sea suyo.</li></ul><p>Si alguien incumple estos Términos, podemos suspender o cerrar su cuenta.</p>",
+        },
+        {
+          title: "8. Propiedad intelectual",
+          content:
+            "<p>Las lecciones, textos, ilustraciones, el diseño y el código de LingoVida son propiedad de David Yepes o se usan con licencia. Usarlos para aprender dentro de la Aplicación no le da ningún otro derecho sobre ellos. Las sugerencias que nos envíe podemos usarlas para mejorar la Aplicación, sin obligación de pago.</p>",
+        },
+        {
+          title: "9. Disponibilidad y cambios del servicio",
+          content:
+            "<p>Trabajamos para que LingoVida funcione siempre, pero puede haber interrupciones por mantenimiento, fallos o causas ajenas. Las lecciones que haya descargado siguen disponibles sin conexión. Podemos añadir, cambiar o retirar lecciones y funciones; si retiramos algo importante de un plan de pago, se lo avisaremos en la Aplicación.</p>",
+        },
+        {
+          title: "10. Limitación de responsabilidad",
+          content:
+            '<p>LingoVida se ofrece "tal cual". En la medida en que la ley lo permita, no respondemos de:</p><ul><li>Interrupciones del servicio o la pérdida del progreso que aún no se haya sincronizado.</li><li>Errores en el contenido de las lecciones, que corregiremos cuando los conozcamos.</li><li>El resultado de su aprendizaje.</li><li>Daños indirectos derivados del uso de la Aplicación.</li></ul><p>Nada de esto limita los derechos que le reconoce la ley de protección al consumidor que le aplique.</p>',
+        },
+        {
+          title: "11. Modificaciones",
+          content:
+            "<p>Podemos modificar estos Términos. Publicaremos aquí la versión nueva con su fecha de actualización y, si el cambio es importante, se lo avisaremos en la Aplicación. Si sigue usando LingoVida después del cambio, se entiende que lo acepta.</p>",
+        },
+        {
+          title: "12. Ley aplicable y contacto",
+          content:
+            "<p>Estos Términos se rigen por las leyes de Colombia, sin perjuicio de los derechos que le reconozca la ley de su país de residencia. Para cualquier duda, queja o petición, escríbanos a <strong>support@davidyero.com</strong>.</p>",
+        },
+      ],
+    },
+    en: {
+      lastUpdated: "December 1, 2026",
+      sections: [
+        {
+          title: "1. Acceptance of Terms",
+          content:
+            '<p>By creating an account or using <strong>LingoVida</strong> ("the Application"), in the iOS and Android app or its web version, you accept these Terms and Conditions and the <a href="/app/lingovida/privacy">Privacy Policy</a>. If you do not agree, do not use the Application.</p><p>LingoVida is developed and published by <strong>David Yepes</strong> (@Davidyero), an individual based in Colombia. Contact: <strong>support@davidyero.com</strong>.</p>',
+        },
+        {
+          title: "2. What LingoVida is",
+          content:
+            "<p>LingoVida is an app for learning English from scratch, designed for Spanish-speaking adults. It offers short lessons, word review, audio using your own device's voice and optional reminders. Your progress is saved to your account so you can continue on any of your devices.</p><p>LingoVida is a practice tool: it is not a course with an official certificate and it does not guarantee a specific level of English.</p>",
+        },
+        {
+          title: "3. Your account",
+          content:
+            '<ul><li>To use LingoVida you need an account, with email and password or by signing in with Google or Apple (on iPhone).</li><li>You must be over 13 and provide truthful information.</li><li>You are responsible for access to your account. If you think someone else is using it, change your password and write to us.</li><li>You can delete your account at any time from <strong>Profile</strong> → <strong>Delete my account</strong>, in the app or on the web, or by following the steps at <a href="/app/lingovida/delete-account">davidyero.com/app/lingovida/delete-account</a>.</li></ul>',
+        },
+        {
+          title: "4. Plans and auto-renewing subscription",
+          content:
+            "<p>LingoVida has a <strong>Free</strong> plan, with some of the lessons and ads in the mobile app, and paid plans. The <strong>Pro</strong> plan unlocks every lesson, removes ads and lets you download lessons to use offline. What each plan includes (lessons, ads and downloads) is shown in the Application.</p><ul><li>Paid plans are bought <strong>inside the mobile app</strong>, through the App Store or Google Play. The web version does not sell plans: it shows the plan your account has.</li><li>The price and length of each period are shown in the app before you buy, and payment is charged to your Apple or Google account when you confirm the purchase.</li><li><strong>The subscription renews automatically</strong> at the end of each period, at the same price, unless you cancel it at least 24 hours before it ends.</li><li>You can manage and cancel it in <strong>Settings &gt; your name &gt; Subscriptions</strong> (iPhone) or in <strong>Google Play &gt; Payments &amp; subscriptions &gt; Subscriptions</strong> (Android). When you cancel, you keep the plan until the end of the paid period.</li><li>Uninstalling the app or deleting your account <strong>does not cancel</strong> the subscription.</li><li>If a free trial is offered, any unused part is forfeited when you buy the subscription.</li><li>Refunds are handled by Apple or Google under their policies.</li></ul>",
+        },
+        {
+          title: "5. Redeem codes",
+          content:
+            "<p>A plan can also be obtained with a redeem code. Each code gives the plan and duration stated when it is handed out, can be used only once and cannot be exchanged for money. We may cancel a code obtained fraudulently.</p>",
+        },
+        {
+          title: "6. Advertising",
+          content:
+            '<p>On plans that include it, the mobile app shows Google AdMob ads, configured so their content is suitable for all audiences. How your data is handled for advertising is explained in the <a href="/app/lingovida/privacy">Privacy Policy</a>.</p>',
+        },
+        {
+          title: "7. Acceptable use",
+          content:
+            "<p>You agree to use LingoVida for your personal learning and not to:</p><ul><li>Copy, sell or redistribute the Application's lessons, audio or texts.</li><li>Try to access other people's accounts, the server or content from plans you do not have.</li><li>Automate use of the Application or overload the service.</li><li>Send suggestions with offensive or illegal content, or content that is not yours.</li></ul><p>If someone breaks these Terms, we may suspend or close their account.</p>",
+        },
+        {
+          title: "8. Intellectual property",
+          content:
+            "<p>LingoVida's lessons, texts, illustrations, design and code belong to David Yepes or are used under license. Using them to learn inside the Application gives you no other rights over them. We may use the suggestions you send us to improve the Application, with no obligation to pay.</p>",
+        },
+        {
+          title: "9. Availability and changes to the service",
+          content:
+            "<p>We work to keep LingoVida running at all times, but there may be interruptions for maintenance, failures or causes beyond our control. Lessons you have downloaded remain available offline. We may add, change or remove lessons and features; if we remove something important from a paid plan, we will let you know in the Application.</p>",
+        },
+        {
+          title: "10. Limitation of liability",
+          content:
+            '<p>LingoVida is provided "as is". To the extent permitted by law, we are not liable for:</p><ul><li>Service interruptions or the loss of progress that has not yet been synced.</li><li>Errors in lesson content, which we will fix once we know about them.</li><li>The outcome of your learning.</li><li>Indirect damages arising from use of the Application.</li></ul><p>None of this limits the rights you have under the consumer protection law that applies to you.</p>',
+        },
+        {
+          title: "11. Changes",
+          content:
+            "<p>We may change these Terms. We will publish the new version here with its update date and, if the change is significant, we will let you know in the Application. If you keep using LingoVida after the change, you are deemed to accept it.</p>",
+        },
+        {
+          title: "12. Governing law and contact",
+          content:
+            "<p>These Terms are governed by the laws of Colombia, without prejudice to the rights granted to you by the law of your country of residence. For any question, complaint or request, write to us at <strong>support@davidyero.com</strong>.</p>",
+        },
+      ],
+    },
+  },
   privacyPolicy: {
     es: {
       lastUpdated: "28 de noviembre de 2026",
