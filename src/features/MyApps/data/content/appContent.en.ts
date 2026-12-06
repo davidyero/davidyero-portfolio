@@ -432,10 +432,10 @@ export const appContentEn: AppContentMap = {
     ],
     changelog: [],
   },
-  coolmail: {
+  supereaglemail: {
     tagline: 'All your email in one inbox, sorted by identity.',
     description:
-      'Coolmail brings your email accounts into a single inbox and separates what arrives by identity: banks, shopping, subscriptions, work or personal. Reply from the right alias, archive and snooze emails. It does not store the content of your messages: it reads them from your provider when you open them.',
+      'SuperEagleMail brings your email accounts into a single inbox and separates what arrives by identity: banks, shopping, subscriptions, work or personal. Reply from the right alias, archive and snooze emails. It does not store the content of your messages: it reads them from your provider when you open them.',
     features: [
       'Unified inbox for several email accounts',
       'Identities by alias: banks, shopping, subscriptions and more',

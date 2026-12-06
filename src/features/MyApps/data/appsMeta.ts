@@ -146,14 +146,15 @@ export const appsMeta: Record<string, AppMeta> = {
     tech: ['React Native', 'React', 'TypeScript', 'Node'],
     version: '0.3.2',
   },
-  coolmail: {
+  supereaglemail: {
     // En desarrollo (beta interna): sin tiendas. Se da de alta para servir sus
-    // legales. Web provisional en Cloudflare (coolmail.davidyero.dev).
+    // legales. Antes Coolmail; «EagleMail» dentro de la app.
+    // Web provisional en Cloudflare (supereaglemail.davidyero.dev).
     platforms: ['android', 'ios', 'web'],
     status: 'soon',
     category: 'productivity',
     tech: ['React Native', 'React', 'TypeScript', 'Node'],
     version: '0.1.0',
-    webUrl: 'https://coolmail.davidyero.dev',
+    webUrl: 'https://supereaglemail.davidyero.dev',
   },
 };
