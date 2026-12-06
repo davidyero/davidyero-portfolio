@@ -2,7 +2,7 @@ import { type App } from "../../Screens/MyAppsScreen/MyAppsScreen.types";
 import { appIcon } from "./appIcon";
 import { SIGNUP_COUNTRY } from "./signupCountry";
 
-// SuperEagleMail: nombre en tiendas y en el hub; dentro de la app se llama «EagleMail».
+// SuperEagleMail: el mismo nombre en tiendas, hub y dentro de la app (bundle com.davidyero.supereaglemail).
 // Antes Coolmail (repos y dominio del backend siguen con ese nombre; el slug viejo
 // redirige por `slugAliases`). Aún no está en las tiendas: sin enlaces de App Store
 // ni Google Play.
@@ -36,7 +36,7 @@ export const supereaglemailApp: App = {
         {
           title: "1. Qué es SuperEagleMail",
           content:
-            "<p>SuperEagleMail (EagleMail dentro de la app) es un gestor de correo que reúne en una sola bandeja tus cuentas de correo (Mailflare y, más adelante, Outlook y Gmail) y las ordena por identidades: Bancos, Compras, Suscripciones, Trabajo, etc. SuperEagleMail <strong>no es un proveedor de correo</strong>: tus mensajes siguen viviendo en tu proveedor, y SuperEagleMail los lee y envía en tu nombre solo cuando lo usas.</p>",
+            "<p>SuperEagleMail es un gestor de correo que reúne en una sola bandeja tus cuentas de correo (Mailflare y, más adelante, Outlook y Gmail) y las ordena por identidades: Bancos, Compras, Suscripciones, Trabajo, etc. SuperEagleMail <strong>no es un proveedor de correo</strong>: tus mensajes siguen viviendo en tu proveedor, y SuperEagleMail los lee y envía en tu nombre solo cuando lo usas.</p>",
         },
         {
           title: "2. Aceptación",
@@ -91,7 +91,7 @@ export const supereaglemailApp: App = {
         {
           title: "1. What SuperEagleMail is",
           content:
-            "<p>SuperEagleMail (EagleMail inside the app) is an email manager that brings your email accounts (Mailflare and, later, Outlook and Gmail) into a single inbox and sorts them by identities: Banks, Shopping, Subscriptions, Work and so on. SuperEagleMail <strong>is not an email provider</strong>: your messages stay with your provider, and SuperEagleMail reads and sends them on your behalf only while you use it.</p>",
+            "<p>SuperEagleMail is an email manager that brings your email accounts (Mailflare and, later, Outlook and Gmail) into a single inbox and sorts them by identities: Banks, Shopping, Subscriptions, Work and so on. SuperEagleMail <strong>is not an email provider</strong>: your messages stay with your provider, and SuperEagleMail reads and sends them on your behalf only while you use it.</p>",
         },
         {
           title: "2. Acceptance",
@@ -148,7 +148,7 @@ export const supereaglemailApp: App = {
         {
           title: "1. Responsable",
           content:
-            "<p>SuperEagleMail (EagleMail dentro de la app) es un gestor de correo multicuenta desarrollado por David Yepes (@Davidyero), que es el responsable de tus datos. Para cualquier asunto de privacidad: <strong>support@davidyero.com</strong>.</p>",
+            "<p>SuperEagleMail es un gestor de correo multicuenta desarrollado por David Yepes (@Davidyero), que es el responsable de tus datos. Para cualquier asunto de privacidad: <strong>support@davidyero.com</strong>.</p>",
         },
         {
           title: "2. Lo más importante",
@@ -229,7 +229,7 @@ export const supereaglemailApp: App = {
         {
           title: "1. Controller",
           content:
-            "<p>SuperEagleMail (EagleMail inside the app) is a multi-account email manager developed by David Yepes (@Davidyero), who is the controller of your data. For anything privacy related: <strong>support@davidyero.com</strong>.</p>",
+            "<p>SuperEagleMail is a multi-account email manager developed by David Yepes (@Davidyero), who is the controller of your data. For anything privacy related: <strong>support@davidyero.com</strong>.</p>",
         },
         {
           title: "2. The key points",
@@ -312,12 +312,12 @@ export const supereaglemailApp: App = {
         {
           title: "1. De qué aplicación hablamos",
           content:
-            "<p>Esta página explica cómo eliminar tu cuenta de <strong>SuperEagleMail</strong> (EagleMail dentro de la app), el gestor de correo multicuenta desarrollado por David Yepes (@Davidyero), disponible en <strong>supereaglemail.davidyero.dev</strong> y en su aplicación móvil, y qué datos se borran.</p>",
+            "<p>Esta página explica cómo eliminar tu cuenta de <strong>SuperEagleMail</strong>, el gestor de correo multicuenta desarrollado por David Yepes (@Davidyero), disponible en <strong>supereaglemail.davidyero.dev</strong> y en su aplicación móvil, y qué datos se borran.</p>",
         },
         {
           title: "2. Desde la app o la web",
           content:
-            "<p>Es la vía más rápida y el borrado es inmediato:</p><ol><li>Abre EagleMail e inicia sesión.</li><li>Ve a <strong>Ajustes</strong> → <strong>Cuenta</strong>.</li><li>Toca <strong>Eliminar cuenta</strong>.</li><li>Confirma con tu contraseña.</li></ol>",
+            "<p>Es la vía más rápida y el borrado es inmediato:</p><ol><li>Abre SuperEagleMail e inicia sesión.</li><li>Ve a <strong>Ajustes</strong> → <strong>Cuenta</strong>.</li><li>Toca <strong>Eliminar cuenta</strong>.</li><li>Confirma con tu contraseña.</li></ol>",
         },
         {
           title: "3. Si no puedes entrar",
@@ -352,12 +352,12 @@ export const supereaglemailApp: App = {
         {
           title: "1. Which app this is about",
           content:
-            "<p>This page explains how to delete your <strong>SuperEagleMail</strong> account (EagleMail inside the app), the multi-account email manager developed by David Yepes (@Davidyero), available at <strong>supereaglemail.davidyero.dev</strong> and in its mobile app, and what data is erased.</p>",
+            "<p>This page explains how to delete your <strong>SuperEagleMail</strong> account, the multi-account email manager developed by David Yepes (@Davidyero), available at <strong>supereaglemail.davidyero.dev</strong> and in its mobile app, and what data is erased.</p>",
         },
         {
           title: "2. From the app or the web",
           content:
-            "<p>It is the fastest way and deletion is immediate:</p><ol><li>Open EagleMail and sign in.</li><li>Go to <strong>Settings</strong> → <strong>Account</strong>.</li><li>Tap <strong>Delete account</strong>.</li><li>Confirm with your password.</li></ol>",
+            "<p>It is the fastest way and deletion is immediate:</p><ol><li>Open SuperEagleMail and sign in.</li><li>Go to <strong>Settings</strong> → <strong>Account</strong>.</li><li>Tap <strong>Delete account</strong>.</li><li>Confirm with your password.</li></ol>",
         },
         {
           title: "3. If you cannot sign in",

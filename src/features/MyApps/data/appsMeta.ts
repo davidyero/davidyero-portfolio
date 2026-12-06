@@ -148,7 +148,7 @@ export const appsMeta: Record<string, AppMeta> = {
   },
   supereaglemail: {
     // En desarrollo (beta interna): sin tiendas. Se da de alta para servir sus
-    // legales. Antes Coolmail; «EagleMail» dentro de la app.
+    // legales. Antes Coolmail.
     // Web provisional en Cloudflare (supereaglemail.davidyero.dev).
     platforms: ['android', 'ios', 'web'],
     status: 'soon',
