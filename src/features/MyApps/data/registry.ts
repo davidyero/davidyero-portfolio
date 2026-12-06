@@ -34,6 +34,7 @@ export const appsRegistry: EnrichedApp[] = appsData.map(enrich);
 const slugAliases: Record<string, string> = {
   greta: 'encuentra-tu-mascota',
   equilibra: 'splitio',
+  coolmail: 'supereaglemail',
 };
 
 export const getAppBySlug = (slug?: string): EnrichedApp | undefined => {
