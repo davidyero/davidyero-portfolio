@@ -14,7 +14,7 @@ import { SIGNUP_COUNTRY } from "./signupCountry";
 //
 // PENDIENTE de David (2026-12-06), revisar estos textos cuando se decida:
 // - Edad mínima: 16 años, propuesta sin confirmar.
-// - Planes de pago: hoy gratis; cláusula genérica sin precio.
+// - Planes de pago: NO. David decidió (2026-12-06) que es gratis.
 // - Publicidad (AdMob): hoy no hay.
 // - IA para los resúmenes de la fase 2: sin decidir; si se usa, recibe contenido de
 //   correos y necesita consentimiento aparte y un cambio de esta política.
@@ -66,7 +66,7 @@ export const supereaglemailApp: App = {
         {
           title: "7. Planes",
           content:
-            "<p>Hoy SuperEagleMail es gratuito. Si en el futuro se ofrecen planes de pago, se cobrarán a través de App Store o Google Play con sus condiciones, te avisaremos antes y nunca se cobrará nada sin que lo aceptes.</p>",
+            "<p>SuperEagleMail es gratuito: no tiene planes de pago, suscripciones ni compras dentro de la app.</p>",
         },
         {
           title: "8. Disponibilidad y responsabilidad",
@@ -121,7 +121,7 @@ export const supereaglemailApp: App = {
         {
           title: "7. Plans",
           content:
-            "<p>SuperEagleMail is free today. If paid plans are offered in the future, they will be charged through the App Store or Google Play under their terms, you will be told beforehand and nothing will ever be charged without your agreement.</p>",
+            "<p>SuperEagleMail is free: it has no paid plans, subscriptions or in-app purchases.</p>",
         },
         {
           title: "8. Availability and liability",
