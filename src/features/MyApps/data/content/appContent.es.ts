@@ -432,4 +432,17 @@ export const appContentEs: AppContentMap = {
     ],
     changelog: [],
   },
+  coolmail: {
+    tagline: 'Todo tu correo en una bandeja, ordenado por identidades.',
+    description:
+      'Coolmail reúne tus cuentas de correo en una sola bandeja y separa lo que llega por identidades: bancos, compras, suscripciones, trabajo o personal. Responde desde el alias correcto, archiva y pospón correos. No guarda el contenido de tus mensajes: los lee de tu proveedor cuando los abres.',
+    features: [
+      'Bandeja unificada para varias cuentas de correo',
+      'Identidades por alias: bancos, compras, suscripciones y más',
+      'Responder siempre desde el alias que recibió el correo',
+      'Archivar y posponer correos',
+      'Imágenes remotas bloqueadas hasta que las pidas',
+    ],
+    changelog: [],
+  },
 };

@@ -146,4 +146,14 @@ export const appsMeta: Record<string, AppMeta> = {
     tech: ['React Native', 'React', 'TypeScript', 'Node'],
     version: '0.3.2',
   },
+  coolmail: {
+    // En desarrollo (beta interna): sin tiendas. Se da de alta para servir sus
+    // legales. Web provisional en Cloudflare (coolmail.davidyero.dev).
+    platforms: ['android', 'ios', 'web'],
+    status: 'soon',
+    category: 'productivity',
+    tech: ['React Native', 'React', 'TypeScript', 'Node'],
+    version: '0.1.0',
+    webUrl: 'https://coolmail.davidyero.dev',
+  },
 };
