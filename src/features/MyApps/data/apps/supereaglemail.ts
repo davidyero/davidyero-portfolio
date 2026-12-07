@@ -25,8 +25,9 @@ import { appIcon } from "./appIcon";
 // - Gmail en modo de pruebas de Google hasta la verificación de la app.
 // - Retención de copias de Render: sin cifra hasta comprobar el plan.
 // - Sentry y Firebase (Analytics/Crashlytics): previstos, aún no integrados.
-// - «Quitar todos mis correos y datos» en Ajustes → Tus correos (web 0.5.0 y app): el
-//   endpoint existe; la pantalla tiene que existir antes de publicar estos textos.
+// Borrado: «Quitar todos mis correos y datos» en Ajustes → Tus correos existe en la web
+// 0.6.0 (en producción) y en la app móvil 0.6.0, sobre DELETE /me confirmando con la
+// dirección (#505, 2026-12-07). PostHog: plan gratis, eventos 1 año (#506).
 export const supereaglemailApp: App = {
   id: "21",
   name: "SuperEagleMail",
@@ -208,7 +209,7 @@ export const supereaglemailApp: App = {
         {
           title: "12. Cuánto tiempo los conservamos",
           content:
-            "<p>Mientras uses SuperEagleMail. Las sesiones caducan a los 30 días sin uso y el código de entrada a los 60 segundos. Los datos de un adjunto que estás enviando se borran al enviar el correo; si no lo envías, caducan a las 24 horas y se eliminan después. Si desconectas una cuenta de correo, borramos al momento sus credenciales y su configuración. Si quitas todos tus correos y datos, lo borramos todo de inmediato.</p><p>Las copias de seguridad de la base de datos que hace nuestro proveedor tienen una retención limitada y se sobrescriben solas. Los registros técnicos de Render y los eventos de PostHog se conservan según la retención de cada proveedor.</p>",
+            "<p>Mientras uses SuperEagleMail. Las sesiones caducan a los 30 días sin uso y el código de entrada a los 60 segundos. Los datos de un adjunto que estás enviando se borran al enviar el correo; si no lo envías, caducan a las 24 horas y se eliminan después. Si desconectas una cuenta de correo, borramos al momento sus credenciales y su configuración. Si quitas todos tus correos y datos, lo borramos todo de inmediato.</p><p>Las copias de seguridad de la base de datos que hace nuestro proveedor tienen una retención limitada y se sobrescriben solas. Los registros técnicos de Render se conservan según su retención, y los eventos de PostHog hasta 1 año.</p>",
         },
         {
           title: "13. Tus derechos y cómo borrar tus datos",
@@ -293,7 +294,7 @@ export const supereaglemailApp: App = {
         {
           title: "12. How long we keep it",
           content:
-            "<p>For as long as you use SuperEagleMail. Sessions expire after 30 days without use and the sign-in code after 60 seconds. The details of an attachment you are sending are deleted when the email is sent; if you don't send it, they expire after 24 hours and are removed afterwards. If you disconnect an email account, we immediately delete its credentials and settings. If you remove all your email accounts and data, we erase everything immediately.</p><p>The database backups made by our provider have limited retention and are overwritten automatically. Render's technical logs and PostHog events are kept according to each provider's retention.</p>",
+            "<p>For as long as you use SuperEagleMail. Sessions expire after 30 days without use and the sign-in code after 60 seconds. The details of an attachment you are sending are deleted when the email is sent; if you don't send it, they expire after 24 hours and are removed afterwards. If you disconnect an email account, we immediately delete its credentials and settings. If you remove all your email accounts and data, we erase everything immediately.</p><p>The database backups made by our provider have limited retention and are overwritten automatically. Render's technical logs are kept according to its retention, and PostHog events for up to 1 year.</p>",
         },
         {
           title: "13. Your rights and how to delete your data",
@@ -330,7 +331,7 @@ export const supereaglemailApp: App = {
         {
           title: "2. Desde la app o la web",
           content:
-            "<p>Es la vía más rápida y el borrado es inmediato:</p><ol><li>Abre SuperEagleMail.</li><li>Ve a <strong>Ajustes</strong> → <strong>Tus correos</strong>.</li><li>Toca <strong>Quitar todos mis correos y datos</strong>.</li><li>Confirma escribiendo tu dirección de correo.</li></ol>",
+            "<p>Es la vía más rápida y el borrado es inmediato:</p><ol><li>Abre SuperEagleMail, en la web o en la app.</li><li>Ve a <strong>Ajustes</strong> → <strong>Tus correos</strong>.</li><li>Toca <strong>Quitar todos mis correos y datos</strong>.</li><li>Confirma escribiendo tu dirección de correo.</li></ol>",
         },
         {
           title: "3. Si no puedes entrar",
@@ -345,7 +346,7 @@ export const supereaglemailApp: App = {
         {
           title: "5. Qué no se toca",
           content:
-            "<p><strong>Tus correos siguen en tu proveedor</strong> (Mailflare, Outlook o Gmail): SuperEagleMail nunca guardó su contenido, así que borrar tus datos de SuperEagleMail no borra ningún mensaje de tu buzón. Si conectaste Gmail u Outlook, también puedes retirar el acceso de SuperEagleMail desde los ajustes de seguridad de esa cuenta.</p><p>Las copias de seguridad de la base de datos que hace nuestro proveedor tienen una retención limitada y se sobrescriben solas. Los registros técnicos del servidor, que no incluyen el contenido de tus correos, se conservan según la retención del proveedor.</p>",
+            "<p><strong>Tus correos siguen en tu proveedor</strong> (Mailflare, Outlook o Gmail): SuperEagleMail nunca guardó su contenido, así que borrar tus datos de SuperEagleMail no borra ningún mensaje de tu buzón. Si conectaste Gmail u Outlook, también puedes retirar el acceso de SuperEagleMail desde los ajustes de seguridad de esa cuenta.</p><p>Las copias de seguridad de la base de datos que hace nuestro proveedor tienen una retención limitada y se sobrescriben solas. Los registros técnicos del servidor, que no incluyen el contenido de tus correos, se conservan según la retención del proveedor. Los eventos de métricas técnicas que recibe PostHog (ruta, resultado, duración, tipo de cliente y un identificador interno, nunca tu correo ni tus mensajes) no se borran al instante: se conservan hasta 1 año y después se eliminan solos.</p>",
         },
         {
           title: "6. Si prefieres borrar solo una parte",
@@ -370,7 +371,7 @@ export const supereaglemailApp: App = {
         {
           title: "2. From the app or the web",
           content:
-            "<p>It is the fastest way and deletion is immediate:</p><ol><li>Open SuperEagleMail.</li><li>Go to <strong>Settings</strong> → <strong>Your email accounts</strong>.</li><li>Tap <strong>Remove all my email accounts and data</strong>.</li><li>Confirm by typing your email address.</li></ol>",
+            "<p>It is the fastest way and deletion is immediate:</p><ol><li>Open SuperEagleMail, on the web or in the app.</li><li>Go to <strong>Settings</strong> → <strong>Your email accounts</strong>.</li><li>Tap <strong>Remove all my email accounts and data</strong>.</li><li>Confirm by typing your email address.</li></ol>",
         },
         {
           title: "3. If you cannot sign in",
@@ -385,7 +386,7 @@ export const supereaglemailApp: App = {
         {
           title: "5. What is not touched",
           content:
-            "<p><strong>Your emails stay with your provider</strong> (Mailflare, Outlook or Gmail): SuperEagleMail never stored their content, so deleting your SuperEagleMail data does not delete any message from your mailbox. If you connected Gmail or Outlook, you can also remove SuperEagleMail's access from that account's security settings.</p><p>The database backups made by our provider have limited retention and are overwritten automatically. Server technical logs, which do not include the content of your emails, are kept according to the provider's retention.</p>",
+            "<p><strong>Your emails stay with your provider</strong> (Mailflare, Outlook or Gmail): SuperEagleMail never stored their content, so deleting your SuperEagleMail data does not delete any message from your mailbox. If you connected Gmail or Outlook, you can also remove SuperEagleMail's access from that account's security settings.</p><p>The database backups made by our provider have limited retention and are overwritten automatically. Server technical logs, which do not include the content of your emails, are kept according to the provider's retention. The technical metric events PostHog receives (route, result, duration, client type and an internal identifier, never your email or your messages) are not erased immediately: they are kept for up to 1 year and then deleted automatically.</p>",
         },
         {
           title: "6. If you only want part of it gone",
