@@ -136,7 +136,7 @@ export const supereaglemailApp: App = {
         {
           title: "9. Leaving and suspension",
           content:
-            "<p>You can stop using SuperEagleMail and remove all your emails and data whenever you want (see the data deletion page). We may suspend access for anyone who breaks these terms or puts the service or other people at risk.</p>",
+            "<p>You can stop using SuperEagleMail and remove all your email accounts and data whenever you want (see the data deletion page). We may suspend access for anyone who breaks these terms or puts the service or other people at risk.</p>",
         },
         {
           title: "10. Changes, governing law and contact",
@@ -243,7 +243,7 @@ export const supereaglemailApp: App = {
         {
           title: "2. The key points",
           content:
-            "<ul><li><strong>We do not store the content of your emails.</strong> Subjects, bodies, attachments and senders are read from your provider when you open them and are not saved in our database.</li><li><strong>The credentials of your email accounts are stored encrypted</strong> (AES-256-GCM) and are never sent back to the app, written to logs or shown in error messages.</li><li><strong>There is no SuperEagleMail password:</strong> you get in with your own email.</li><li><strong>You can delete everything</strong> by removing all your emails and data: the connected email accounts with their credentials and everything else are erased immediately.</li><li>We do not sell your data, use it for advertising or profile you.</li></ul>",
+            "<ul><li><strong>We do not store the content of your emails.</strong> Subjects, bodies, attachments and senders are read from your provider when you open them and are not saved in our database.</li><li><strong>The credentials of your email accounts are stored encrypted</strong> (AES-256-GCM) and are never sent back to the app, written to logs or shown in error messages.</li><li><strong>There is no SuperEagleMail password:</strong> you get in with your own email.</li><li><strong>You can delete everything</strong> by removing all your email accounts and data: the connected email accounts with their credentials and everything else are erased immediately.</li><li>We do not sell your data, use it for advertising or profile you.</li></ul>",
         },
         {
           title: "3. What we store",
@@ -293,7 +293,7 @@ export const supereaglemailApp: App = {
         {
           title: "12. How long we keep it",
           content:
-            "<p>For as long as you use SuperEagleMail. Sessions expire after 30 days without use and the sign-in code after 60 seconds. The details of an attachment you are sending are deleted when the email is sent; if you don't send it, they expire after 24 hours and are removed afterwards. If you disconnect an email account, we immediately delete its credentials and settings. If you remove all your emails and data, we erase everything immediately.</p><p>The database backups made by our provider have limited retention and are overwritten automatically. Render's technical logs and PostHog events are kept according to each provider's retention.</p>",
+            "<p>For as long as you use SuperEagleMail. Sessions expire after 30 days without use and the sign-in code after 60 seconds. The details of an attachment you are sending are deleted when the email is sent; if you don't send it, they expire after 24 hours and are removed afterwards. If you disconnect an email account, we immediately delete its credentials and settings. If you remove all your email accounts and data, we erase everything immediately.</p><p>The database backups made by our provider have limited retention and are overwritten automatically. Render's technical logs and PostHog events are kept according to each provider's retention.</p>",
         },
         {
           title: "13. Your rights and how to delete your data",
@@ -370,7 +370,7 @@ export const supereaglemailApp: App = {
         {
           title: "2. From the app or the web",
           content:
-            "<p>It is the fastest way and deletion is immediate:</p><ol><li>Open SuperEagleMail.</li><li>Go to <strong>Settings</strong> → <strong>Your emails</strong>.</li><li>Tap <strong>Remove all my emails and data</strong>.</li><li>Confirm by typing your email address.</li></ol>",
+            "<p>It is the fastest way and deletion is immediate:</p><ol><li>Open SuperEagleMail.</li><li>Go to <strong>Settings</strong> → <strong>Your email accounts</strong>.</li><li>Tap <strong>Remove all my email accounts and data</strong>.</li><li>Confirm by typing your email address.</li></ol>",
         },
         {
           title: "3. If you cannot sign in",
@@ -390,7 +390,7 @@ export const supereaglemailApp: App = {
         {
           title: "6. If you only want part of it gone",
           content:
-            "<p>You do not need to delete everything to remove a single email account: remove it from <strong>Settings</strong> → <strong>Your emails</strong> and we immediately delete its credentials.</p>",
+            "<p>You do not need to delete everything to remove a single email account: remove it from <strong>Settings</strong> → <strong>Your email accounts</strong> and we immediately delete its credentials.</p>",
         },
         {
           title: "7. Contact",
