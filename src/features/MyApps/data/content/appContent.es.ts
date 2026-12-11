@@ -17,6 +17,15 @@ export const appContentEs: AppContentMap = {
     ],
     changelog: [
       {
+        version: '2.4.1',
+        date: '19 de noviembre de 2026',
+        type: 'new',
+        changes: [
+          'La app móvil nueva llega a App Store y Google Play.',
+          'Las mismas competencias, filtros, favoritos, Voy, invitaciones, especialistas y Coach IA (Pro) que la web.',
+        ],
+      },
+      {
         version: '2.0.0',
         date: '7 de noviembre de 2026',
         type: 'new',
@@ -36,16 +45,32 @@ export const appContentEs: AppContentMap = {
     ],
   },
   youtime: {
-    tagline: 'Comparte videos de YouTube desde el segundo exacto.',
+    tagline: 'Guarda y comparte los momentos exactos de tus videos de YouTube.',
     description:
-      'Youtime te permite compartir un video de YouTube comenzando exactamente en el segundo que eliges. Olvídate de decir «avanza al 2:15»: pega el enlace, selecciona el tiempo y comparte un enlace limpio con inicio preciso.',
+      'YouTime guarda los momentos que te importan de un video de YouTube y los comparte desde el segundo exacto. Marca varios momentos por video con título y nota, ordénalos en carpetas y etiquetas, y compártelos con un enlace o una tarjeta con imagen.',
     features: [
-      'Comparte videos desde un timestamp específico',
-      'Interfaz simple e intuitiva',
-      'Genera enlaces limpios y cortos',
-      'Sin anuncios ni distracciones',
+      'Varios momentos por video, con título y nota',
+      'Tira de fotogramas y ajuste de ±1 s y ±5 s',
+      'Clips desde–hasta y capítulos (Pro)',
+      'Biblioteca con carpetas de color e icono, etiquetas y buscador',
+      'Carpetas compartibles por enlace (Pro)',
+      'Dos columnas en tablets y plegables',
+      'Tema claro y oscuro · Español e inglés',
     ],
     changelog: [
+      {
+        version: '1.6.0',
+        date: '4 de diciembre de 2026',
+        type: 'new',
+        changes: [
+          'Rediseño completo, con tema claro y oscuro (el oscuro ahora es gratis).',
+          'Varios momentos por video con título y nota, tira de fotogramas y ajuste de ±1 s y ±5 s.',
+          'Clips desde–hasta, capítulos y carpetas compartibles por enlace (Pro).',
+          'Biblioteca con carpetas, etiquetas y buscador.',
+          'Plegables y tablets a dos columnas; el video no se corta al plegar o girar.',
+          'El reproductor se recupera solo si se congela y los momentos sin guardar no se pierden.',
+        ],
+      },
       {
         version: '1.2.0',
         date: '20 de septiembre de 2023',
@@ -76,6 +101,18 @@ export const appContentEs: AppContentMap = {
       'Calendario sincronizable',
     ],
     changelog: [
+      {
+        version: '3.1.3',
+        date: '11 de diciembre de 2026',
+        type: 'improvement',
+        changes: [
+          'Los avisos de feriados llegan a su hora sin pedir permiso de alarmas exactas.',
+          'Plurales y fechas corregidos en el detalle del día.',
+          'Android: al cambiar la letra o el idioma la app se queda en la pestaña donde estabas.',
+          'Barra de pestañas sin franja clara en el tema claro.',
+          'Lista para iOS 27.',
+        ],
+      },
       {
         version: '1.5.0',
         date: '10 de noviembre de 2023',
@@ -278,17 +315,34 @@ export const appContentEs: AppContentMap = {
       'Balance claro de quién debe cuánto a quién',
       'Arrastre de deuda pendiente de un mes al siguiente',
       'Categorías propias del grupo con emoji y color',
-      'Tema claro y oscuro · Español e inglés',
+      'Liquida solo el mes o toda la deuda, eligiendo a quién le pagas',
+      'Revierte una liquidación desde el historial del grupo',
+      'Gastos repetidos que se generan solos cada mes',
+      'Personas sin cuenta dentro del grupo',
+      'Web, iPhone y Android · Tema claro y oscuro · Español e inglés',
     ],
-    changelog: [],
+    changelog: [
+      {
+        version: '2.1.4',
+        date: '9 de diciembre de 2026',
+        type: 'new',
+        changes: [
+          'Al liquidar eliges el alcance («Solo este mes» o «Todo») y, en grupos de 3 o más, la persona.',
+          'Tarjeta de balance con una línea por persona.',
+          '«Revertir» liquidaciones desde el historial del grupo.',
+          'Barra inferior nueva: Mes, Año, Historial, Grupos y Ajustes de grupo.',
+        ],
+      },
+    ],
   },
   'mis-pagos': {
     tagline: 'Todos tus medios de cobro, en un solo link.',
     description:
-      'Mis Pagos es un "linktree" especializado en medios de pago digitales de Colombia: reúne Nequi, Daviplata, Bancolombia, PayPal, ePayco y tus redes sociales en una página pública que compartes con un único link (mispagos.co/tu-usuario). No es una pasarela: no procesa dinero, solo muestra tus datos de cobro para que te paguen sin explicarlos uno por uno.',
+      'Mis Pagos es un "linktree" especializado en medios de pago digitales de Colombia, Estados Unidos y el resto de América: reúne los de tu país (en Colombia, Nequi, Daviplata o Bancolombia), PayPal y tus redes sociales en una página pública que compartes con un único link (mispagos.co/tu-usuario). No es una pasarela: no procesa dinero, solo muestra tus datos de cobro para que te paguen sin explicarlos uno por uno.',
     features: [
       'Página pública propia en mispagos.co/tu-usuario',
       'Centraliza tus medios de cobro y tus redes sociales',
+      'Medios de pago de Colombia, Estados Unidos y el resto de América',
       'Dos estilos visuales (vibrante y minimalista) en claro y oscuro',
       'Analítica de visitas y clics en el plan Pro',
       'Colaboradores con roles para gestionar la página en equipo',
@@ -308,6 +362,18 @@ export const appContentEs: AppContentMap = {
       'Exporta, importa o elimina todos tus datos cuando quieras',
     ],
     changelog: [
+      {
+        version: '1.2.0',
+        date: '6 de diciembre de 2026',
+        type: 'new',
+        changes: [
+          'Icono nuevo.',
+          'Planes mensual, anual y de por vida, con los precios de la tienda.',
+          'Enlaces a Términos y Privacidad en la pantalla de planes.',
+          'Más contraste, letra más grande y todo en español.',
+          'Límite de 40 caracteres en el nombre de cada hábito.',
+        ],
+      },
       {
         version: '1.0.0',
         date: '8 de julio de 2026',

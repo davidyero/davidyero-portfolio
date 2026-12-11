@@ -10,7 +10,7 @@ export const trainflowAiApp: App = {
     "Convierte los planes de entrenamiento que genera la IA en una app clara y legible. Tus planes viven en tu dispositivo.",
   logo: appIcon("trainflow-ai"),
   appStoreUrl: "",
-  playStoreUrl: "",
+  playStoreUrl: "https://play.google.com/store/apps/details?id=com.davidyero.trainflowai",
   termsAndConditions: {
     es: {
       lastUpdated: "24 de octubre de 2026",

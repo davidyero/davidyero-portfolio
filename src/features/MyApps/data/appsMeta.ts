@@ -4,13 +4,12 @@ import { type AppMeta } from '../Screens/MyAppsScreen/MyAppsScreen.types';
 // Adding a new app = add its entry here + its object in appsData.ts.
 export const appsMeta: Record<string, AppMeta> = {
   gazella: {
-    // La web v2 está en vivo; la app móvil se está rehaciendo (la publicada en
-    // las tiendas apunta a un backend que ya no existe), por eso aún sin tiendas.
-    platforms: ['web'],
+    // Web v2 y app móvil v2 (2.4.1 en App Store y Google Play desde el 2026-11-19).
+    platforms: ['web', 'ios', 'android'],
     status: 'live',
     category: 'sports',
     tech: ['React', 'React Native', 'TypeScript', 'Node'],
-    version: '2.0.0',
+    version: '2.4.1',
     webUrl: 'https://gazella.run',
   },
   youtime: {
@@ -18,14 +17,15 @@ export const appsMeta: Record<string, AppMeta> = {
     status: 'live',
     category: 'utility',
     tech: ['React Native', 'TypeScript'],
-    version: '1.2.0',
+    // Play 1.6.0; App Store aún en 1.4.2 (la 1.6.0 está en revisión).
+    version: '1.6.0',
   },
   'festivos-del-mundo': {
     platforms: ['ios', 'android'],
     status: 'live',
     category: 'utility',
-    tech: ['React Native', 'Expo', 'TypeScript'],
-    version: '1.5.0',
+    tech: ['React Native', 'TypeScript'],
+    version: '3.1.3',
   },
   taskmaster: {
     platforms: ['ios', 'android'],
@@ -76,11 +76,12 @@ export const appsMeta: Record<string, AppMeta> = {
     webUrl: 'https://www.my-link-hub.com',
   },
   splitio: {
-    platforms: ['web'],
+    // Versión de la app móvil (Play 2.1.4; App Store 2.0.0). La web va aparte (0.37.x).
+    platforms: ['web', 'ios', 'android'],
     status: 'live',
     category: 'utility',
-    tech: ['React', 'TypeScript', 'Vite', 'Node'],
-    version: '0.10.2',
+    tech: ['React', 'React Native', 'TypeScript', 'Vite', 'Node'],
+    version: '2.1.4',
     webUrl: 'https://www.splitio.net/',
   },
   'mis-pagos': {
@@ -96,8 +97,9 @@ export const appsMeta: Record<string, AppMeta> = {
     platforms: ['ios', 'android'],
     status: 'live',
     category: 'productivity',
-    tech: ['React Native', 'TypeScript'],
-    version: '1.0.0',
+    tech: ['React Native', 'TypeScript', 'RevenueCat'],
+    // Play 1.2.0; en App Store aún sin publicar.
+    version: '1.2.0',
   },
   'trainflow-ai': {
     platforms: ['ios', 'android'],
@@ -121,7 +123,8 @@ export const appsMeta: Record<string, AppMeta> = {
     version: '1.0.0',
   },
   'agenda-pilates': {
-    platforms: ['web'],
+    // Web + app de miembros en Google Play.
+    platforms: ['web', 'android'],
     status: 'live',
     category: 'productivity',
     tech: ['React', 'TypeScript', 'Vite', 'React Native', 'Node'],

@@ -9,7 +9,7 @@ export const copMonedaColombianaApp: App = {
     "Tasas de cambio de todas las monedas del mundo frente al peso colombiano, actualizadas cada día. Con conversor, favoritas y detalle por moneda.",
   logo: appIcon("cop-moneda-colombiana"),
   appStoreUrl: "",
-  playStoreUrl: "",
+  playStoreUrl: "https://play.google.com/store/apps/details?id=com.davidyero.copmonedacolombiana",
   termsAndConditions: {
     es: {
       lastUpdated: "24 de octubre de 2026",

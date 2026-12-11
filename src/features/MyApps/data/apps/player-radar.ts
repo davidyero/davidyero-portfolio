@@ -10,7 +10,7 @@ export const playerRadarApp: App = {
     "Sigue a tus jugadores de fútbol favoritos: partidos de hoy, ficha completa (club, selección y carrera) y datos al instante.",
   logo: appIcon("player-radar"),
   appStoreUrl: "",
-  playStoreUrl: "",
+  playStoreUrl: "https://play.google.com/store/apps/details?id=com.davidyero.playerradar",
   termsAndConditions: {
     es: {
       lastUpdated: "24 de octubre de 2026",
