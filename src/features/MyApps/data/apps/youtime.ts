@@ -18,22 +18,22 @@ export const youtimeApp: App = {
         {
           title: "1. Aceptación de los Términos",
           content:
-            '<p>Al usar Youtime ("la Aplicación"), aceptas estos Términos y Condiciones. Si no estás de acuerdo, no uses la Aplicación.</p>',
+            '<p>Al usar YouTime ("la Aplicación"), aceptas estos Términos y Condiciones. Si no estás de acuerdo, no uses la Aplicación.</p>',
         },
         {
           title: "2. Uso del Servicio",
           content:
-            "<p>Youtime te permite compartir enlaces de YouTube con timestamps personalizados. Te comprometes a:</p><ul><li>Usar la Aplicación únicamente para compartir contenido de YouTube de forma legítima</li><li>No intentar modificar o alterar el funcionamiento de la Aplicación</li><li>Respetar los derechos de autor del contenido compartido</li></ul>",
+            "<p>YouTime te permite compartir enlaces de YouTube con timestamps personalizados. Te comprometes a:</p><ul><li>Usar la Aplicación únicamente para compartir contenido de YouTube de forma legítima</li><li>No intentar modificar o alterar el funcionamiento de la Aplicación</li><li>Respetar los derechos de autor del contenido compartido</li></ul>",
         },
         {
           title: "3. Privacidad",
           content:
-            "<p>Youtime no recopila ni almacena información personal de los usuarios. Los enlaces que generas son procesados localmente en tu dispositivo.</p>",
+            "<p>YouTime no recopila ni almacena información personal de los usuarios. Los enlaces que generas son procesados localmente en tu dispositivo.</p>",
         },
         {
           title: "4. Propiedad Intelectual",
           content:
-            "<p>Todos los derechos sobre la Aplicación son propiedad de Youtime. No puedes copiar, modificar o distribuir la Aplicación sin permiso.</p>",
+            "<p>Todos los derechos sobre la Aplicación son propiedad de YouTime. No puedes copiar, modificar o distribuir la Aplicación sin permiso.</p>",
         },
         {
           title: "5. Limitación de Responsabilidad",
@@ -53,22 +53,22 @@ export const youtimeApp: App = {
         {
           title: "1. Acceptance of Terms",
           content:
-            '<p>By using Youtime ("the Application"), you agree to these Terms and Conditions. If you do not agree, do not use the Application.</p>',
+            '<p>By using YouTime ("the Application"), you agree to these Terms and Conditions. If you do not agree, do not use the Application.</p>',
         },
         {
           title: "2. Use of Service",
           content:
-            "<p>Youtime allows you to share YouTube links with custom timestamps. You agree to:</p><ul><li>Use the Application only to share YouTube content legitimately</li><li>Not attempt to modify or alter the Application's functionality</li><li>Respect the copyright of shared content</li></ul>",
+            "<p>YouTime allows you to share YouTube links with custom timestamps. You agree to:</p><ul><li>Use the Application only to share YouTube content legitimately</li><li>Not attempt to modify or alter the Application's functionality</li><li>Respect the copyright of shared content</li></ul>",
         },
         {
           title: "3. Privacy",
           content:
-            "<p>Youtime does not collect or store personal user information. The links you generate are processed locally on your device.</p>",
+            "<p>YouTime does not collect or store personal user information. The links you generate are processed locally on your device.</p>",
         },
         {
           title: "4. Intellectual Property",
           content:
-            "<p>All rights to the Application are owned by Youtime. You may not copy, modify, or distribute the Application without permission.</p>",
+            "<p>All rights to the Application are owned by YouTime. You may not copy, modify, or distribute the Application without permission.</p>",
         },
         {
           title: "5. Limitation of Liability",
@@ -90,12 +90,12 @@ export const youtimeApp: App = {
         {
           title: "1. Introducción",
           content:
-            "<p>Esta Política de Privacidad describe cómo Youtime maneja la información cuando usas la Aplicación. Tu privacidad es importante para nosotros.</p>",
+            "<p>Esta Política de Privacidad describe cómo YouTime maneja la información cuando usas la Aplicación. Tu privacidad es importante para nosotros.</p>",
         },
         {
           title: "2. Información que NO Recopilamos",
           content:
-            "<p>Youtime no requiere registro ni cuenta. No recopilamos ni almacenamos información personal identificable como nombre, correo electrónico, dirección o ubicación.</p>",
+            "<p>YouTime no requiere registro ni cuenta. No recopilamos ni almacenamos información personal identificable como nombre, correo electrónico, dirección o ubicación.</p>",
         },
         {
           title: "3. Procesamiento Local",
@@ -130,12 +130,12 @@ export const youtimeApp: App = {
         {
           title: "1. Introduction",
           content:
-            "<p>This Privacy Policy describes how Youtime handles information when you use the Application. Your privacy is important to us.</p>",
+            "<p>This Privacy Policy describes how YouTime handles information when you use the Application. Your privacy is important to us.</p>",
         },
         {
           title: "2. Information We Do NOT Collect",
           content:
-            "<p>Youtime does not require registration or an account. We do not collect or store personally identifiable information such as name, email, address, or location.</p>",
+            "<p>YouTime does not require registration or an account. We do not collect or store personally identifiable information such as name, email, address, or location.</p>",
         },
         {
           title: "3. Local Processing",

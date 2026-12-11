@@ -85,7 +85,7 @@ export const appContentEs: AppContentMap = {
         version: '1.0.0',
         date: '5 de marzo de 2023',
         type: 'new',
-        changes: ['Lanzamiento inicial de Youtime con funcionalidad básica de timestamps.'],
+        changes: ['Lanzamiento inicial de YouTime con funcionalidad básica de timestamps.'],
       },
     ],
   },
@@ -396,6 +396,16 @@ export const appContentEs: AppContentMap = {
     ],
     changelog: [
       {
+        version: '1.0.1',
+        date: '27 de julio de 2026',
+        type: 'fix',
+        changes: [
+          'Android: el anuncio ya no queda detrás de la barra de navegación.',
+          'Sin hueco entre la barra de pestañas y el anuncio.',
+          'Instrucciones de importación en 3 pasos, en el orden real.',
+        ],
+      },
+      {
         version: '1.0.0',
         date: '19 de julio de 2026',
         type: 'new',
@@ -417,6 +427,16 @@ export const appContentEs: AppContentMap = {
       'Tema oscuro y claro · Español e inglés',
     ],
     changelog: [
+      {
+        version: '1.1.0',
+        date: '16 de noviembre de 2026',
+        type: 'improvement',
+        changes: [
+          'Icono y pantalla de inicio renovados.',
+          'Android: la barra de pestañas y el anuncio ya no quedan detrás de la barra del sistema.',
+          'Sin rastreo: se quitó el permiso de seguimiento que la app no usaba.',
+        ],
+      },
       {
         version: '0.1.0',
         date: '20 de julio de 2026',

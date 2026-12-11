@@ -106,14 +106,14 @@ export const appsMeta: Record<string, AppMeta> = {
     status: 'live',
     category: 'sports',
     tech: ['React Native', 'TypeScript', 'RevenueCat'],
-    version: '1.0.0',
+    version: '1.0.1',
   },
   'cop-moneda-colombiana': {
     platforms: ['android', 'ios'],
     status: 'live',
     category: 'utility',
     tech: ['React Native', 'TypeScript', 'AdMob'],
-    version: '0.1.0',
+    version: '1.1.0',
   },
   'player-radar': {
     platforms: ['android'],
