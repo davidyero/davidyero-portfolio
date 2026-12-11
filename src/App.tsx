@@ -7,9 +7,7 @@ import { MyAppsScreen } from './features/MyApps/Screens/MyAppsScreen/MyAppsScree
 import { AppLandingScreen } from './features/MyApps/Screens/AppLandingScreen/AppLandingScreen';
 import { AppShowcaseScreen } from './features/MyApps/Screens/AppShowcaseScreen/AppShowcaseScreen';
 import { ChangelogScreen } from './features/MyApps/Screens/ChangelogScreen/ChangelogScreen';
-import { TermsScreen } from './features/MyApps/Screens/TermsScreen/TermsScreen';
-import { PrivacyScreen } from './features/MyApps/Screens/PrivacyScreen/PrivacyScreen';
-import { DeleteAccountScreen } from './features/MyApps/Screens/DeleteAccountScreen/DeleteAccountScreen';
+import { LegalDocScreen } from './features/MyApps/Screens/LegalDocScreen/LegalDocScreen';
 import { PostListScreen } from './features/Writing/Screens/PostListScreen/PostListScreen';
 import { PostDetailScreen } from './features/Writing/Screens/PostDetailScreen/PostDetailScreen';
 import './styles/main.scss';
@@ -31,9 +29,9 @@ function App() {
         <Route path="/app/:slug" element={<AppLandingScreen />} />
         <Route path="/app/:slug/landing" element={<AppShowcaseScreen />} />
         <Route path="/app/:slug/changelog" element={<ChangelogScreen />} />
-        <Route path="/app/:slug/terms" element={<TermsScreen />} />
-        <Route path="/app/:slug/privacy" element={<PrivacyScreen />} />
-        <Route path="/app/:slug/delete-account" element={<DeleteAccountScreen />} />
+        <Route path="/app/:slug/terms" element={<LegalDocScreen kind="terms" />} />
+        <Route path="/app/:slug/privacy" element={<LegalDocScreen kind="privacy" />} />
+        <Route path="/app/:slug/delete-account" element={<LegalDocScreen kind="deleteAccount" />} />
         <Route path="/about-me" element={<AboutScreen />} />
         <Route path="/contact" element={<ContactScreen />} />
 

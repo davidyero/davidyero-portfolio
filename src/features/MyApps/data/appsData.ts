@@ -22,7 +22,7 @@ import { supereaglemailApp } from "./apps/supereaglemail";
 // Una app = un archivo en apps/<slug>.ts (datos base, tiendas y legales).
 // Aquí solo se fija el orden en que salen en el hub.
 // La descripción larga, las features y el changelog de cada app NO van aquí:
-// viven solo en content/appContent.ts (EN/ES), que es lo que pintan las vistas.
+// viven solo en content/appContent.{es,en}.ts (ES/EN), que es lo que pintan las vistas.
 
 export const appsData: App[] = [
   gazellaApp,
