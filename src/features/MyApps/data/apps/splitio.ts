@@ -13,7 +13,7 @@ export const splitioApp: App = {
   playStoreUrl: "https://play.google.com/store/apps/details?id=com.davidyero.splitio",
   accountDeletion: {
     es: {
-      lastUpdated: "18 de Septiembre, 2026",
+      lastUpdated: "11 de diciembre de 2026",
       sections: [
         {
           title: "1. De qué aplicación hablamos",
@@ -28,12 +28,12 @@ export const splitioApp: App = {
         {
           title: "3. Qué datos se eliminan",
           content:
-            "<p>Se borran de forma permanente de nuestros servidores:</p><ul><li>Los datos de tu cuenta: correo electrónico, nombre, color de avatar y la versión cifrada de tu contraseña.</li><li>Los grupos en los que eras la única persona, con todos sus ingresos, gastos, categorías y pagos.</li><li>Las invitaciones que hayas enviado y que sigan pendientes.</li><li>Las solicitudes que nos hayas escrito desde la sección Solicitudes.</li></ul>",
+            "<p>Se borran de forma permanente de nuestros servidores:</p><ul><li>Los datos de tu cuenta: correo electrónico, nombre, color de avatar y la versión cifrada de tu contraseña.</li><li>Los grupos en los que eras la única persona, con todos sus ingresos, gastos, categorías y pagos.</li><li>Las invitaciones que hayas enviado y que sigan pendientes.</li><li>Las solicitudes que nos hayas escrito desde la sección Solicitudes.</li><li>El identificador de notificaciones de tus dispositivos, con el que te enviamos los avisos de la app.</li></ul>",
         },
         {
           title: "4. Qué se conserva y por qué",
           content:
-            "<p><strong>Los gastos e ingresos que registraste en grupos compartidos permanecen en esos grupos</strong>, porque forman parte de las cuentas de las demás personas: borrarlos les cambiaría el saldo sin que ellas puedan evitarlo.</p><p>En esos grupos tu usuario deja de tener datos personales y aparece como <strong>Usuario eliminado</strong>: ni tu nombre ni tu correo siguen asociados a esos registros.</p><p><strong>Copias de seguridad.</strong> Nuestras copias cifradas de la base de datos pueden conservar una copia hasta <strong>30 días</strong> desde el borrado, tras los cuales se sobrescriben.</p>",
+            "<p><strong>Los gastos e ingresos que registraste en grupos compartidos permanecen en esos grupos</strong>, porque forman parte de las cuentas de las demás personas: borrarlos les cambiaría el saldo sin que ellas puedan evitarlo.</p><p>En esos grupos tu usuario deja de tener datos personales y aparece como <strong>Usuario eliminado</strong>: ni tu nombre ni tu correo siguen asociados a esos registros.</p><p><strong>Copias de seguridad.</strong> Nuestras copias cifradas de la base de datos pueden conservar una copia hasta <strong>30 días</strong> desde el borrado, tras los cuales se sobrescriben.</p><p><strong>Informes de errores y analítica.</strong> Los informes de errores (Sentry y Crashlytics) y los datos de Google Analytics no llevan tu nombre ni tu correo y no están ligados a tu cuenta, así que no podemos borrarlos individualmente: los conservan esos servicios durante sus plazos de retención habituales.</p>",
         },
         {
           title: "5. Si prefieres borrar solo una parte",
@@ -48,7 +48,7 @@ export const splitioApp: App = {
       ],
     },
     en: {
-      lastUpdated: "September 18, 2026",
+      lastUpdated: "December 11, 2026",
       sections: [
         {
           title: "1. Which app this is about",
@@ -63,12 +63,12 @@ export const splitioApp: App = {
         {
           title: "3. What gets deleted",
           content:
-            "<p>The following is permanently removed from our servers:</p><ul><li>Your account details: email address, name, avatar colour and the encrypted version of your password.</li><li>Groups where you were the only member, including every income, expense, category and payment in them.</li><li>Invitations you sent that are still pending.</li><li>Requests you sent us from the Requests section.</li></ul>",
+            "<p>The following is permanently removed from our servers:</p><ul><li>Your account details: email address, name, avatar colour and the encrypted version of your password.</li><li>Groups where you were the only member, including every income, expense, category and payment in them.</li><li>Invitations you sent that are still pending.</li><li>Requests you sent us from the Requests section.</li><li>The notification identifier of your devices, used to send you the app's alerts.</li></ul>",
         },
         {
           title: "4. What is kept and why",
           content:
-            "<p><strong>Expenses and incomes you recorded in shared groups stay in those groups</strong>, because they are part of other people's accounts: deleting them would change their balances with no say from them.</p><p>In those groups your user no longer holds personal data and shows as <strong>Deleted user</strong>: neither your name nor your email remains attached to those records.</p><p><strong>Backups.</strong> Our encrypted database backups may keep a copy for up to <strong>30 days</strong> after deletion, after which they are overwritten.</p>",
+            "<p><strong>Expenses and incomes you recorded in shared groups stay in those groups</strong>, because they are part of other people's accounts: deleting them would change their balances with no say from them.</p><p>In those groups your user no longer holds personal data and shows as <strong>Deleted user</strong>: neither your name nor your email remains attached to those records.</p><p><strong>Backups.</strong> Our encrypted database backups may keep a copy for up to <strong>30 days</strong> after deletion, after which they are overwritten.</p><p><strong>Error reports and analytics.</strong> Error reports (Sentry and Crashlytics) and Google Analytics data do not carry your name or email and are not linked to your account, so we cannot delete them individually: those services keep them for their usual retention periods.</p>",
         },
         {
           title: "5. If you only want part of it gone",

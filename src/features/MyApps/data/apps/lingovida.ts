@@ -146,7 +146,7 @@ export const lingovidaApp: App = {
   },
   privacyPolicy: {
     es: {
-      lastUpdated: "28 de noviembre de 2026",
+      lastUpdated: "11 de diciembre de 2026",
       sections: [
         {
           title: "1. Introducción y responsable",
@@ -172,7 +172,7 @@ export const lingovidaApp: App = {
         {
           title: "5. Audio y recordatorios",
           content:
-            "<p>La pronunciación en inglés la genera la voz de su propio teléfono o navegador: no enviamos texto ni audio a ningún servidor. LingoVida <strong>no usa el micrófono</strong> ni su ubicación.</p><p>El recordatorio diario es una notificación local que programa su propio teléfono, y solo si usted lo activa. No usamos notificaciones push ni guardamos identificadores de su dispositivo para enviarlas.</p>",
+            "<p>La pronunciación en inglés la genera la voz de su propio teléfono o navegador: no enviamos texto ni audio a ningún servidor. LingoVida <strong>no usa el micrófono</strong> y no accede a la ubicación de su teléfono; lo único que sabemos de dónde está es el país aproximado del registro (sección 2).</p><p>El recordatorio diario es una notificación local que programa su propio teléfono, y solo si usted lo activa. No usamos notificaciones push ni guardamos identificadores de su dispositivo para enviarlas.</p>",
         },
         {
           title: "6. Compras (RevenueCat, App Store y Google Play)",
@@ -187,7 +187,7 @@ export const lingovidaApp: App = {
         {
           title: "8. Errores y estadísticas técnicas",
           content:
-            "<p>Para detectar y corregir fallos usamos <strong>Sentry</strong>, en la app y en el servidor. Los informes de error llevan datos técnicos (qué pantalla o petición falló, el tipo de error y el dispositivo) y <strong>no incluyen su nombre, su correo ni su dirección IP</strong>.</p><p>Nuestro servidor registra en <strong>PostHog</strong> métricas anónimas de cada petición (qué función se usó, si respondió bien y cuánto tardó, y si venía de iOS, Android o la web), sin el contenido de lo que envía y sin su IP. La app y la web no llevan herramientas de analítica ni rastreadores.</p>",
+            "<p>Para detectar y corregir fallos usamos <strong>Sentry</strong>, en la app y en el servidor. Los informes de error llevan datos técnicos (qué pantalla o petición falló, el tipo de error y el dispositivo) y <strong>no incluyen su nombre, su correo ni su dirección IP</strong>.</p><p>Nuestro servidor registra en <strong>PostHog</strong> métricas anónimas de cada petición (qué función se usó, si respondió bien y cuánto tardó, y si venía de iOS, Android o la web), sin el contenido de lo que envía y sin su IP. No usamos herramientas de analítica propias, y la web no lleva rastreadores. En la app móvil, los planes con anuncios usan Google AdMob (ver sección 7).</p>",
         },
         {
           title: "9. Correos",
@@ -197,7 +197,7 @@ export const lingovidaApp: App = {
         {
           title: "10. Lo que no hacemos",
           content:
-            "<ul><li>No vendemos ni alquilamos sus datos.</li><li>No usamos inteligencia artificial con sus datos.</li><li>No accedemos a su ubicación, su micrófono, sus contactos ni sus fotos.</li></ul>",
+            "<ul><li>No vendemos ni alquilamos sus datos.</li><li>No usamos inteligencia artificial con sus datos.</li><li>No accedemos a la ubicación de su teléfono, su micrófono, sus contactos ni sus fotos; lo único que sabemos es el país aproximado del registro (sección 2).</li></ul>",
         },
         {
           title: "11. Dónde se guardan y con quién se comparten",
@@ -237,7 +237,7 @@ export const lingovidaApp: App = {
       ],
     },
     en: {
-      lastUpdated: "November 28, 2026",
+      lastUpdated: "December 11, 2026",
       sections: [
         {
           title: "1. Introduction and data controller",
@@ -263,7 +263,7 @@ export const lingovidaApp: App = {
         {
           title: "5. Audio and reminders",
           content:
-            "<p>English pronunciation is produced by your own phone's or browser's voice: we do not send text or audio to any server. LingoVida <strong>does not use the microphone</strong> or your location.</p><p>The daily reminder is a local notification scheduled by your own phone, and only if you turn it on. We do not use push notifications or store device identifiers to send them.</p>",
+            "<p>English pronunciation is produced by your own phone's or browser's voice: we do not send text or audio to any server. LingoVida <strong>does not use the microphone</strong> and does not access your phone's location; the only thing we know about where you are is the approximate country of sign-up (section 2).</p><p>The daily reminder is a local notification scheduled by your own phone, and only if you turn it on. We do not use push notifications or store device identifiers to send them.</p>",
         },
         {
           title: "6. Purchases (RevenueCat, App Store and Google Play)",
@@ -278,7 +278,7 @@ export const lingovidaApp: App = {
         {
           title: "8. Errors and technical statistics",
           content:
-            "<p>To detect and fix bugs we use <strong>Sentry</strong>, in the app and on the server. Error reports carry technical data (which screen or request failed, the error type and the device) and <strong>do not include your name, email or IP address</strong>.</p><p>Our server records anonymous metrics for each request in <strong>PostHog</strong> (which feature was used, whether it succeeded and how long it took, and whether it came from iOS, Android or the web), without the content you send and without your IP. The app and the website carry no analytics tools or trackers.</p>",
+            "<p>To detect and fix bugs we use <strong>Sentry</strong>, in the app and on the server. Error reports carry technical data (which screen or request failed, the error type and the device) and <strong>do not include your name, email or IP address</strong>.</p><p>Our server records anonymous metrics for each request in <strong>PostHog</strong> (which feature was used, whether it succeeded and how long it took, and whether it came from iOS, Android or the web), without the content you send and without your IP. We do not use our own analytics tools, and the website carries no trackers. In the mobile app, plans with ads use Google AdMob (see section 7).</p>",
         },
         {
           title: "9. Emails",
@@ -288,7 +288,7 @@ export const lingovidaApp: App = {
         {
           title: "10. What we don't do",
           content:
-            "<ul><li>We do not sell or rent your data.</li><li>We do not use artificial intelligence on your data.</li><li>We do not access your location, microphone, contacts or photos.</li></ul>",
+            "<ul><li>We do not sell or rent your data.</li><li>We do not use artificial intelligence on your data.</li><li>We do not access your phone's location, microphone, contacts or photos; the only thing we know is the approximate country of sign-up (section 2).</li></ul>",
         },
         {
           title: "11. Where it is stored and who we share it with",

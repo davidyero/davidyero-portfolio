@@ -1,3 +1,4 @@
+import { normalizeLang } from '../../shared/language';
 import React, { useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -59,7 +60,7 @@ export const Header: React.FC<HeaderProps> = () => {
     setMenuOpen(false);
   };
 
-  const currentLang = i18n.language?.startsWith('es') ? 'es' : 'en';
+  const currentLang = normalizeLang(i18n.language);
   // Un solo control para dos idiomas: pulsarlo lleva al otro. Dos botones
   // ocupaban el doble para la misma decision binaria.
   const toggleLang = () => {
