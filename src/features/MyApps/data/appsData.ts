@@ -3,7 +3,6 @@ import { gazellaApp } from "./apps/gazella";
 import { youtimeApp } from "./apps/youtime";
 import { festivosDelMundoApp } from "./apps/festivos-del-mundo";
 import { taskmasterApp } from "./apps/taskmaster";
-import { pronostigolApp } from "./apps/pronostigol";
 import { superlineupApp } from "./apps/superlineup";
 import { footballCupSimulatorApp } from "./apps/football-cup-simulator";
 import { encuentraTuMascotaApp } from "./apps/encuentra-tu-mascota";
@@ -29,7 +28,6 @@ export const appsData: App[] = [
   youtimeApp,
   festivosDelMundoApp,
   taskmasterApp,
-  pronostigolApp,
   superlineupApp,
   footballCupSimulatorApp,
   encuentraTuMascotaApp,

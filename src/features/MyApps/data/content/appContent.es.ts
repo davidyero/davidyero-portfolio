@@ -171,52 +171,6 @@ export const appContentEs: AppContentMap = {
       },
     ],
   },
-  pronostigol: {
-    tagline: 'Pronósticos de fútbol para competir con amigos.',
-    description:
-      'Pronostigol te permite crear y participar en quinielas de fútbol de manera fácil y divertida. Compite con amigos, colegas o únete a ligas públicas. Sistema de puntos, rankings en tiempo real y premios virtuales te esperan.',
-    features: [
-      'Crea quinielas personalizadas para cualquier torneo',
-      'Participa en ligas públicas y privadas',
-      'Sistema de puntuación personalizable',
-      'Rankings y estadísticas detalladas',
-      'Notificaciones de partidos próximos',
-      'Chat integrado con otros participantes',
-    ],
-    changelog: [
-      {
-        version: '2.8.0',
-        date: '28 de noviembre de 2023',
-        type: 'new',
-        changes: [
-          'Soporte para la Copa América 2024',
-          'Nueva función de predicciones especiales (goleador, tarjetas, etc.)',
-          'Modo competitivo con premios virtuales',
-          'Integración con estadísticas en vivo',
-        ],
-      },
-      {
-        version: '2.5.0',
-        date: '15 de septiembre de 2023',
-        type: 'improvement',
-        changes: [
-          'Mejoras en el sistema de notificaciones',
-          'Optimización de la velocidad de carga',
-          'Corrección de errores en el cálculo de puntos',
-        ],
-      },
-      {
-        version: '2.0.0',
-        date: '1 de junio de 2023',
-        type: 'new',
-        changes: [
-          'Rediseño completo de la interfaz',
-          'Sistema de chat entre participantes',
-          'Nuevos modos de juego',
-        ],
-      },
-    ],
-  },
   superlineup: {
     tagline: 'Arma tu once ideal y compártelo.',
     description:

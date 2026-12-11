@@ -171,52 +171,6 @@ export const appContentEn: AppContentMap = {
       },
     ],
   },
-  pronostigol: {
-    tagline: 'Football predictions to compete with friends.',
-    description:
-      'Pronostigol lets you create and join football pools in an easy and fun way. Compete with friends, colleagues or join public leagues. A points system, real-time rankings and virtual prizes await you.',
-    features: [
-      'Create custom pools for any tournament',
-      'Join public and private leagues',
-      'Customizable scoring system',
-      'Rankings and detailed statistics',
-      'Notifications for upcoming matches',
-      'Built-in chat with other participants',
-    ],
-    changelog: [
-      {
-        version: '2.8.0',
-        date: 'November 28, 2023',
-        type: 'new',
-        changes: [
-          'Support for Copa América 2024',
-          'New special predictions feature (top scorer, cards, etc.)',
-          'Competitive mode with virtual prizes',
-          'Integration with live statistics',
-        ],
-      },
-      {
-        version: '2.5.0',
-        date: 'September 15, 2023',
-        type: 'improvement',
-        changes: [
-          'Improvements to the notification system',
-          'Loading speed optimization',
-          'Fixed bugs in points calculation',
-        ],
-      },
-      {
-        version: '2.0.0',
-        date: 'June 1, 2023',
-        type: 'new',
-        changes: [
-          'Complete UI redesign',
-          'Chat system between participants',
-          'New game modes',
-        ],
-      },
-    ],
-  },
   superlineup: {
     tagline: 'Build your ideal lineup and share it.',
     description:

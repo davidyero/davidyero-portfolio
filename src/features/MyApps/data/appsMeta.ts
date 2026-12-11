@@ -34,13 +34,6 @@ export const appsMeta: Record<string, AppMeta> = {
     tech: ['React Native', 'Expo', 'TypeScript', 'Node'],
     version: '3.5.0',
   },
-  pronostigol: {
-    platforms: ['ios', 'android'],
-    status: 'offline',
-    category: 'sports',
-    tech: ['React Native', 'TypeScript', 'Node'],
-    version: '1.0.0',
-  },
   superlineup: {
     platforms: ['android', 'ios'],
     status: 'live',
