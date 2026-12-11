@@ -10,7 +10,7 @@ export const habitflowApp: App = {
     "Rastreador de hábitos minimalista con rachas estilo grilla de contribuciones. Local-first, con sincronización opcional en la nube para Lite y Pro.",
   logo: appIcon("habitflow"),
   appStoreUrl: "",
-  playStoreUrl: "",
+  playStoreUrl: "https://play.google.com/store/apps/details?id=com.davidyero.habitflow",
   termsAndConditions: {
     es: {
       lastUpdated: "19 de julio de 2026",

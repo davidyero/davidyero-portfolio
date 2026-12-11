@@ -17,6 +17,15 @@ export const appContentEn: AppContentMap = {
     ],
     changelog: [
       {
+        version: '2.4.1',
+        date: 'November 19, 2026',
+        type: 'new',
+        changes: [
+          'The new mobile app arrives on the App Store and Google Play.',
+          'The same races, filters, favorites, Going, invitations, specialists and AI Coach (Pro) as the website.',
+        ],
+      },
+      {
         version: '2.0.0',
         date: 'November 7, 2026',
         type: 'new',
@@ -36,16 +45,32 @@ export const appContentEn: AppContentMap = {
     ],
   },
   youtime: {
-    tagline: 'Share YouTube videos from the exact second.',
+    tagline: 'Save and share the exact moments of your YouTube videos.',
     description:
-      'Youtime lets you share a YouTube video starting exactly at the second you choose. Forget saying “skip to 2:15”: paste the link, pick the time and share a clean link with a precise start.',
+      'YouTime saves the moments that matter to you in a YouTube video and shares them from the exact second. Mark several moments per video with a title and a note, organize them in folders and tags, and share them with a link or an image card.',
     features: [
-      'Share videos from a specific timestamp',
-      'Simple and intuitive interface',
-      'Generate clean, short links',
-      'No ads or distractions',
+      'Several moments per video, with title and note',
+      'Frame strip and ±1 s and ±5 s adjustment',
+      'From–to clips and chapters (Pro)',
+      'Library with colored folders, icons, tags and search',
+      'Folders you can share by link (Pro)',
+      'Two columns on tablets and foldables',
+      'Light and dark mode · English & Spanish',
     ],
     changelog: [
+      {
+        version: '1.6.0',
+        date: 'December 4, 2026',
+        type: 'new',
+        changes: [
+          'Full redesign, with light and dark mode (dark is now free).',
+          'Several moments per video with title and note, frame strip and ±1 s and ±5 s adjustment.',
+          'From–to clips, chapters and folders you can share by link (Pro).',
+          'Library with folders, tags and search.',
+          'Foldables and tablets in two columns; the video keeps playing when you fold or rotate.',
+          'The player recovers by itself if it freezes, and unsaved moments are not lost.',
+        ],
+      },
       {
         version: '1.2.0',
         date: 'September 20, 2023',
@@ -76,6 +101,18 @@ export const appContentEn: AppContentMap = {
       'Syncable calendar',
     ],
     changelog: [
+      {
+        version: '3.1.3',
+        date: 'December 11, 2026',
+        type: 'improvement',
+        changes: [
+          'Holiday reminders arrive on time without asking for exact alarm permission.',
+          'Plurals and dates fixed in the day detail.',
+          'Android: changing the font size or language keeps you on the tab you were on.',
+          'No light stripe on the tab bar in light mode.',
+          'Ready for iOS 27.',
+        ],
+      },
       {
         version: '1.5.0',
         date: 'November 10, 2023',
@@ -278,17 +315,34 @@ export const appContentEn: AppContentMap = {
       'A clear balance of who owes whom',
       'Unsettled debt carried over to the next month',
       'Per-group categories with emoji and color',
-      'Light and dark mode · English & Spanish',
+      'Settle just the month or the whole debt, choosing who you pay',
+      'Undo a settlement from the group history',
+      'Recurring expenses that create themselves every month',
+      'People without an account inside the group',
+      'Web, iPhone and Android · Light and dark mode · English & Spanish',
     ],
-    changelog: [],
+    changelog: [
+      {
+        version: '2.1.4',
+        date: 'December 9, 2026',
+        type: 'new',
+        changes: [
+          'When settling you choose the scope ("This month only" or "Everything") and, in groups of 3 or more, the person.',
+          'Balance card with one line per person.',
+          '"Undo" settlements from the group history.',
+          'New bottom bar: Month, Year, History, Groups and Group settings.',
+        ],
+      },
+    ],
   },
   'mis-pagos': {
     tagline: 'All your payment methods, in a single link.',
     description:
-      'Mis Pagos is a "linktree" specialized in Colombian digital payment methods: it gathers Nequi, Daviplata, Bancolombia, PayPal, ePayco and your social networks on a public page you share with a single link (mispagos.co/your-username). It is not a payment gateway: it never processes money, it just shows your payment details so people can pay you without you spelling them out every time.',
+      'Mis Pagos is a "linktree" specialized in digital payment methods from Colombia, the United States and the rest of the Americas: it gathers the ones from your country (in Colombia, Nequi, Daviplata or Bancolombia), PayPal and your social networks on a public page you share with a single link (mispagos.co/your-username). It is not a payment gateway: it never processes money, it just shows your payment details so people can pay you without you spelling them out every time.',
     features: [
       'Your own public page at mispagos.co/your-username',
       'Centralize your payment methods and social links',
+      'Payment methods from Colombia, the United States and the rest of the Americas',
       'Two visual styles (vibrant and minimal) in light and dark',
       'Visit and click analytics on the Pro plan',
       'Collaborators with roles to manage the page as a team',
@@ -308,6 +362,18 @@ export const appContentEn: AppContentMap = {
       'Export, import, or delete all your data anytime',
     ],
     changelog: [
+      {
+        version: '1.2.0',
+        date: 'December 6, 2026',
+        type: 'new',
+        changes: [
+          'New icon.',
+          'Monthly, yearly and lifetime plans, with store prices.',
+          'Links to Terms and Privacy on the plans screen.',
+          'More contrast, larger text and clearer copy.',
+          '40-character limit on each habit name.',
+        ],
+      },
       {
         version: '1.0.0',
         date: 'July 8, 2026',

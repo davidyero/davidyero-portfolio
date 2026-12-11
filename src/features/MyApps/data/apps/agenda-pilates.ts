@@ -9,6 +9,7 @@ export const agendaPilatesApp: App = {
   description:
     "Los estudios de pilates gestionan sus clases y planes, y sus miembros reservan desde la web o el móvil.",
   logo: appIcon("agenda-pilates"),
+  playStoreUrl: "https://play.google.com/store/apps/details?id=com.davidyero.agendapilates",
   termsAndConditions: {
     es: {
       lastUpdated: "23 de octubre de 2026",
