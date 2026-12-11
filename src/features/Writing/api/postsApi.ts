@@ -1,3 +1,4 @@
+import { normalizeLang } from '../../../shared/language';
 import { API_BASE_URL } from '../../../shared/api';
 
 // Contenido editorial servido por el dominio `portfolio` del backend. El idioma
@@ -28,8 +29,6 @@ interface ListResponse {
   items: PostSummary[];
   nextCursor: string | null;
 }
-
-const normalizeLang = (lang?: string): PostLanguage => (lang?.startsWith('es') ? 'es' : 'en');
 
 const request = async <T>(path: string): Promise<T> => {
   const res = await fetch(`${API_BASE_URL}${path}`);

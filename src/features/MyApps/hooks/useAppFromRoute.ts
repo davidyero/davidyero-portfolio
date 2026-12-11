@@ -1,3 +1,4 @@
+import { normalizeLang } from '../../../shared/language';
 import { useNavigate, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { getAppBySlug } from '../data/registry';
@@ -14,7 +15,7 @@ export const useAppFromRoute = () => {
   const { t, i18n } = useTranslation();
 
   const app = getAppBySlug(slug);
-  const isEs = i18n.language?.startsWith('es');
+  const isEs = normalizeLang(i18n.language) === 'es';
   const appStoreImg = isEs ? appStoreES : appStoreEN;
   const googlePlayImg = isEs ? googlePlayES : googlePlayEN;
 

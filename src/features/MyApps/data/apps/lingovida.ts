@@ -187,7 +187,7 @@ export const lingovidaApp: App = {
         {
           title: "8. Errores y estadísticas técnicas",
           content:
-            "<p>Para detectar y corregir fallos usamos <strong>Sentry</strong>, en la app y en el servidor. Los informes de error llevan datos técnicos (qué pantalla o petición falló, el tipo de error y el dispositivo) y <strong>no incluyen su nombre, su correo ni su dirección IP</strong>.</p><p>Nuestro servidor registra en <strong>PostHog</strong> métricas anónimas de cada petición (qué función se usó, si respondió bien y cuánto tardó, y si venía de iOS, Android o la web), sin el contenido de lo que envía y sin su IP. La app y la web no llevan herramientas de analítica ni rastreadores.</p>",
+            "<p>Para detectar y corregir fallos usamos <strong>Sentry</strong>, en la app y en el servidor. Los informes de error llevan datos técnicos (qué pantalla o petición falló, el tipo de error y el dispositivo) y <strong>no incluyen su nombre, su correo ni su dirección IP</strong>.</p><p>Nuestro servidor registra en <strong>PostHog</strong> métricas anónimas de cada petición (qué función se usó, si respondió bien y cuánto tardó, y si venía de iOS, Android o la web), sin el contenido de lo que envía y sin su IP. No usamos herramientas de analítica propias, y la web no lleva rastreadores. En la app móvil, los planes con anuncios usan Google AdMob (ver sección 7).</p>",
         },
         {
           title: "9. Correos",
@@ -278,7 +278,7 @@ export const lingovidaApp: App = {
         {
           title: "8. Errors and technical statistics",
           content:
-            "<p>To detect and fix bugs we use <strong>Sentry</strong>, in the app and on the server. Error reports carry technical data (which screen or request failed, the error type and the device) and <strong>do not include your name, email or IP address</strong>.</p><p>Our server records anonymous metrics for each request in <strong>PostHog</strong> (which feature was used, whether it succeeded and how long it took, and whether it came from iOS, Android or the web), without the content you send and without your IP. The app and the website carry no analytics tools or trackers.</p>",
+            "<p>To detect and fix bugs we use <strong>Sentry</strong>, in the app and on the server. Error reports carry technical data (which screen or request failed, the error type and the device) and <strong>do not include your name, email or IP address</strong>.</p><p>Our server records anonymous metrics for each request in <strong>PostHog</strong> (which feature was used, whether it succeeded and how long it took, and whether it came from iOS, Android or the web), without the content you send and without your IP. We do not use our own analytics tools, and the website carries no trackers. In the mobile app, plans with ads use Google AdMob (see section 7).</p>",
         },
         {
           title: "9. Emails",

@@ -7,6 +7,7 @@ import {
   type AppStatus,
   type EnrichedApp,
 } from '../Screens/MyAppsScreen/MyAppsScreen.types';
+import { normalizeLang } from '../../../shared/language';
 import { type BadgeTone } from '../../../components/Badge/Badge.types';
 import { appsData } from './appsData';
 import { appsMeta } from './appsMeta';
@@ -42,9 +43,6 @@ export const getAppBySlug = (slug?: string): EnrichedApp | undefined => {
   const canonical = slugAliases[slug] ?? slug;
   return appsRegistry.find((a) => a.slug === canonical);
 };
-
-const normalizeLang = (lang?: string): 'en' | 'es' =>
-  lang && lang.startsWith('es') ? 'es' : 'en';
 
 // Localized human-facing content (tagline, description, features, changelog)
 // for the current language, with a graceful fallback so nothing renders blank.

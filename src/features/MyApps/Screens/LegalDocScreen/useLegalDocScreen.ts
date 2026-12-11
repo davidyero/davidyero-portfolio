@@ -1,3 +1,4 @@
+import { normalizeLang } from '../../../../shared/language';
 import { useAppFromRoute } from '../../hooks/useAppFromRoute';
 import { paths } from '../../../../shared/paths';
 import { type LegalDocKind } from './LegalDocScreen.types';
@@ -19,7 +20,7 @@ const I18N_KEYS = {
 
 export const useLegalDocScreen = (kind: LegalDocKind) => {
   const { app, navigate, t, i18n } = useAppFromRoute();
-  const lang = i18n.language?.startsWith('es') ? 'es' : 'en';
+  const lang = normalizeLang(i18n.language);
   const doc = app?.[DOC_FIELD[kind]];
 
   return {
