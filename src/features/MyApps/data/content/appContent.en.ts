@@ -85,7 +85,7 @@ export const appContentEn: AppContentMap = {
         version: '1.0.0',
         date: 'March 5, 2023',
         type: 'new',
-        changes: ['Initial release of Youtime with basic timestamp functionality.'],
+        changes: ['Initial release of YouTime with basic timestamp functionality.'],
       },
     ],
   },
@@ -396,6 +396,16 @@ export const appContentEn: AppContentMap = {
     ],
     changelog: [
       {
+        version: '1.0.1',
+        date: 'July 27, 2026',
+        type: 'fix',
+        changes: [
+          'Android: the ad no longer sits behind the navigation bar.',
+          'No gap between the tab bar and the ad.',
+          'Import instructions in 3 steps, in the real order.',
+        ],
+      },
+      {
         version: '1.0.0',
         date: 'July 19, 2026',
         type: 'new',
@@ -417,6 +427,16 @@ export const appContentEn: AppContentMap = {
       'Dark and light theme · Spanish and English',
     ],
     changelog: [
+      {
+        version: '1.1.0',
+        date: 'November 16, 2026',
+        type: 'improvement',
+        changes: [
+          'Refreshed icon and splash screen.',
+          'Android: the tab bar and the ad no longer sit behind the system bar.',
+          'No tracking: the unused tracking permission was removed.',
+        ],
+      },
       {
         version: '0.1.0',
         date: 'July 20, 2026',
