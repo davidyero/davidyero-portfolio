@@ -79,13 +79,11 @@ export interface HomeScreenProps {
 **HomeScreen.tsx**
 ```typescript
 import React from 'react';
-import { useResponsive } from '../../../../shared/useResponsive';
 import { useTheme } from '../../../../shared/useTheme';
 import { HomeScreenProps } from './HomeScreen.types';
 import './HomeScreen.scss';
 
 export const HomeScreen: React.FC<HomeScreenProps> = () => {
-  const { isMobile, isTablet } = useResponsive();
   const { theme, toggleTheme } = useTheme();
 
   return (
@@ -113,15 +111,6 @@ export const HomeScreen: React.FC<HomeScreenProps> = () => {
 ---
 
 ## Hooks Disponibles
-
-### useResponsive()
-```typescript
-const { deviceType, isMobile, isTablet, isDesktop, isWide, width } = useResponsive();
-
-// deviceType: 'mobile' | 'tablet' | 'desktop' | 'wide'
-// isMobile, isTablet, isDesktop, isWide: boolean
-// width: número del ancho actual
-```
 
 ### useTheme()
 ```typescript
@@ -177,26 +166,7 @@ import { SuperButton } from './components/SuperButton/SuperButton';
 
 ## Navegación
 
-Las rutas se organizan en la carpeta `Routes` dentro de cada feature:
-
-```
-src/features/Home/Routes/HomeRoutes.tsx
-```
-
-**Ejemplo de Routes:**
-```typescript
-import React from 'react';
-import { Routes, Route } from 'react-router-dom';
-import { HomeScreen } from '../Screens/HomeScreen/HomeScreen';
-
-export const HomeRoutes: React.FC = () => {
-  return (
-    <Routes>
-      <Route path="/" element={<HomeScreen />} />
-    </Routes>
-  );
-};
-```
+Las rutas se declaran en `src/App.tsx` con los paths de `src/shared/paths.ts`.
 
 ---
 

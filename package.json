@@ -1,6 +1,6 @@
 {
   "name": "davidyero",
-  "version": "0.38.9",
+  "version": "0.38.10",
   "private": true,
   "dependencies": {
     "i18next": "^27.0.1",
