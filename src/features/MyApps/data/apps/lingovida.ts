@@ -212,7 +212,7 @@ export const lingovidaApp: App = {
         {
           title: "13. Cuánto tiempo los guardamos",
           content:
-            "<p>Guardamos sus datos mientras su cuenta esté activa. Las sesiones abiertas caducan a los 30 días y los códigos de verificación a los 15 minutos. Para frenar abusos, el servidor usa su dirección IP de forma temporal (unos minutos) y no la guarda en su cuenta.</p><p>Cuando elimina su cuenta, la borramos de inmediato junto con su progreso, sus preferencias y sus sugerencias. Solo conservamos los avisos de compra de RevenueCat, que no llevan su nombre ni su correo, por obligaciones contables. La copia que haya en su teléfono se borra al cerrar sesión o al desinstalar la app.</p>",
+            "<p>Guardamos sus datos mientras su cuenta esté activa. Las sesiones abiertas caducan a los 30 días y los códigos de verificación a los 15 minutos. Para frenar abusos, el servidor usa su dirección IP de forma temporal (unos minutos) y no la guarda en su cuenta.</p><p>Cuando elimina su cuenta, la borramos de inmediato junto con su progreso, sus preferencias y sus sugerencias. Solo conservamos los avisos de compra de RevenueCat, que no llevan su nombre ni su correo, por obligaciones contables. Los avisos internos de Telegram (con el texto de la sugerencia y el identificador interno, sin su nombre ni su correo) <strong>no se borran</strong> al eliminar la cuenta. Las copias de seguridad cifradas de la base de datos se sobrescriben en un máximo de <strong>30 días</strong>. La copia que haya en su teléfono se borra al cerrar sesión o al desinstalar la app.</p>",
         },
         {
           title: "14. Sus derechos y cómo eliminar su cuenta",
@@ -303,7 +303,7 @@ export const lingovidaApp: App = {
         {
           title: "13. How long we keep it",
           content:
-            "<p>We keep your data while your account is active. Open sessions expire after 30 days and verification codes after 15 minutes. To stop abuse, the server uses your IP address temporarily (a few minutes) and does not store it in your account.</p><p>When you delete your account, we erase it immediately together with your progress, preferences and suggestions. We only keep RevenueCat's purchase notices, which carry neither your name nor your email, for accounting obligations. The copy on your phone is removed when you sign out or uninstall the app.</p>",
+            "<p>We keep your data while your account is active. Open sessions expire after 30 days and verification codes after 15 minutes. To stop abuse, the server uses your IP address temporarily (a few minutes) and does not store it in your account.</p><p>When you delete your account, we erase it immediately together with your progress, preferences and suggestions. We only keep RevenueCat's purchase notices, which carry neither your name nor your email, for accounting obligations. The internal Telegram notices (with the suggestion text and the internal identifier, without your name or email) <strong>are not erased</strong> when you delete your account. Encrypted database backups are overwritten within <strong>30 days</strong> at most. The copy on your phone is removed when you sign out or uninstall the app.</p>",
         },
         {
           title: "14. Your rights and how to delete your account",
@@ -350,7 +350,7 @@ export const lingovidaApp: App = {
         {
           title: "4. Qué se borra y qué se conserva",
           content:
-            "<p>Se borran de inmediato su cuenta (nombre, usuario, correo, contraseña y accesos con Google o Apple), sus preferencias, su progreso, sus días de práctica y sus sugerencias. Solo se conservan los avisos de compra de RevenueCat, que no llevan su nombre ni su correo, por obligaciones contables.</p>",
+            "<p>Se borran de inmediato su cuenta (nombre, usuario, correo, contraseña y accesos con Google o Apple), sus preferencias, su progreso, sus días de práctica y sus sugerencias. Solo se conservan los avisos de compra de RevenueCat, que no llevan su nombre ni su correo, por obligaciones contables.</p><p>El aviso interno de Telegram de cada sugerencia (texto e identificador interno, sin su nombre ni su correo) <strong>no se borra</strong> al eliminar la cuenta. Las copias de seguridad cifradas de la base de datos pueden conservar una copia hasta <strong>30 días</strong>, tras los cuales se sobrescriben.</p>",
         },
         {
           title: "5. Su suscripción",
@@ -380,7 +380,7 @@ export const lingovidaApp: App = {
         {
           title: "4. What is erased and what is kept",
           content:
-            "<p>Your account (name, username, email, password and Google or Apple sign-ins), your preferences, your progress, your practice days and your suggestions are erased immediately. Only RevenueCat's purchase notices, which carry neither your name nor your email, are kept for accounting obligations.</p>",
+            "<p>Your account (name, username, email, password and Google or Apple sign-ins), your preferences, your progress, your practice days and your suggestions are erased immediately. Only RevenueCat's purchase notices, which carry neither your name nor your email, are kept for accounting obligations.</p><p>The internal Telegram notice of each suggestion (text and internal identifier, without your name or email) <strong>is not erased</strong> when you delete your account. Encrypted database backups may keep a copy for up to <strong>30 days</strong>, after which they are overwritten.</p>",
         },
         {
           title: "5. Your subscription",
