@@ -146,7 +146,7 @@ export const lingovidaApp: App = {
   },
   privacyPolicy: {
     es: {
-      lastUpdated: "11 de diciembre de 2026",
+      lastUpdated: "14 de diciembre de 2026",
       sections: [
         {
           title: "1. Introducción y responsable",
@@ -237,7 +237,7 @@ export const lingovidaApp: App = {
       ],
     },
     en: {
-      lastUpdated: "December 11, 2026",
+      lastUpdated: "December 14, 2026",
       sections: [
         {
           title: "1. Introduction and data controller",
@@ -330,7 +330,7 @@ export const lingovidaApp: App = {
   },
   accountDeletion: {
     es: {
-      lastUpdated: "28 de noviembre de 2026",
+      lastUpdated: "14 de diciembre de 2026",
       sections: [
         {
           title: "1. De qué aplicación hablamos",
@@ -360,7 +360,7 @@ export const lingovidaApp: App = {
       ],
     },
     en: {
-      lastUpdated: "November 28, 2026",
+      lastUpdated: "December 14, 2026",
       sections: [
         {
           title: "1. Which app this is about",
