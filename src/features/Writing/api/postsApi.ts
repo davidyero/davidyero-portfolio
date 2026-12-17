@@ -30,8 +30,12 @@ interface ListResponse {
   nextCursor: string | null;
 }
 
+const REQUEST_TIMEOUT_MS = 15000;
+
 const request = async <T>(path: string): Promise<T> => {
-  const res = await fetch(`${API_BASE_URL}${path}`);
+  const res = await fetch(`${API_BASE_URL}${path}`, {
+    signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+  });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return (await res.json()) as T;
 };
@@ -56,6 +60,7 @@ export const subscribe = async (
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ email, language: normalizeLang(lang), website }),
+    signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
 };
