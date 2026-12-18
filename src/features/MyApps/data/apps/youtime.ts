@@ -13,7 +13,7 @@ export const youtimeApp: App = {
   playStoreUrl: "https://play.google.com/store/apps/details?id=com.youtime",
   termsAndConditions: {
     es: {
-      lastUpdated: "23 de octubre de 2026",
+      lastUpdated: "18 de diciembre de 2026",
       sections: [
         {
           title: "1. Aceptación de los Términos",
@@ -28,7 +28,12 @@ export const youtimeApp: App = {
         {
           title: "3. Privacidad",
           content:
-            "<p>YouTime no recopila ni almacena información personal de los usuarios. Los enlaces que generas son procesados localmente en tu dispositivo.</p>",
+            "<p>YouTime no recopila ni almacena información personal de los usuarios. Los enlaces que generas son procesados localmente en tu dispositivo. Más detalles en la Política de Privacidad.</p>",
+        },
+        {
+          title: "3 bis. YouTime Pro",
+          content:
+            "<p>YouTime ofrece funciones opcionales de pago (YouTime Pro), como clips y capítulos o compartir carpetas por enlace. Pro es una suscripción mensual o anual cuyo precio y moneda se muestran en la tienda antes de comprar. La compra la cobra Apple App Store o Google Play y se renueva automáticamente salvo que la canceles al menos 24 horas antes de que termine el periodo en curso, desde los ajustes de suscripciones de tu cuenta de la tienda. Los reembolsos los gestiona la tienda según sus políticas. Puedes restaurar tus compras desde Ajustes.</p>",
         },
         {
           title: "4. Propiedad Intelectual",
@@ -48,7 +53,7 @@ export const youtimeApp: App = {
       ],
     },
     en: {
-      lastUpdated: "October 23, 2026",
+      lastUpdated: "December 18, 2026",
       sections: [
         {
           title: "1. Acceptance of Terms",
@@ -63,7 +68,12 @@ export const youtimeApp: App = {
         {
           title: "3. Privacy",
           content:
-            "<p>YouTime does not collect or store personal user information. The links you generate are processed locally on your device.</p>",
+            "<p>YouTime does not collect or store personal user information. The links you generate are processed locally on your device. See the Privacy Policy for details.</p>",
+        },
+        {
+          title: "3 bis. YouTime Pro",
+          content:
+            "<p>YouTime offers optional paid features (YouTime Pro), such as clips and chapters or sharing folders by link. Pro is a monthly or yearly subscription whose price and currency are shown in the store before you buy. Payment is charged by the Apple App Store or Google Play and renews automatically unless you cancel at least 24 hours before the end of the current period, from your store account's subscription settings. Refunds are handled by the store under its policies. You can restore purchases from Settings.</p>",
         },
         {
           title: "4. Intellectual Property",
@@ -85,7 +95,7 @@ export const youtimeApp: App = {
   },
   privacyPolicy: {
     es: {
-      lastUpdated: "23 de octubre de 2026",
+      lastUpdated: "18 de diciembre de 2026",
       sections: [
         {
           title: "1. Introducción",
@@ -100,7 +110,17 @@ export const youtimeApp: App = {
         {
           title: "3. Procesamiento Local",
           content:
-            "<p>Los enlaces de YouTube y los timestamps que introduces se procesan localmente en tu dispositivo para generar la URL final. Esta información no se transmite a nuestros servidores.</p>",
+            "<p>Los enlaces de YouTube y los timestamps que introduces se procesan localmente en tu dispositivo para generar la URL final. Esta información no se transmite a nuestros servidores. Si compartes una carpeta por enlace, su contenido (nombre, videos, momentos y, si lo eliges, notas) viaja dentro del propio enlace, sin subirse a ningún servidor nuestro; lo verá quien reciba ese enlace, así que compártelo solo con quien quieras.</p>",
+        },
+        {
+          title: "3 bis. Compras de YouTime Pro",
+          content:
+            "<p>Las suscripciones Pro se compran a través de Apple App Store o Google Play y se gestionan con RevenueCat, que recibe un identificador anónimo de la app y el estado de tus compras para activar Pro y restaurarlo. No vemos tus datos de pago: los procesa la tienda. Consulta las políticas de privacidad de Apple, Google y RevenueCat.</p>",
+        },
+        {
+          title: "3 ter. Anuncios",
+          content:
+            "<p>En el plan gratuito la Aplicación muestra anuncios de Google AdMob, que puede usar identificadores de publicidad según tus ajustes y el consentimiento que indiques (puedes cambiarlo en los ajustes de tu dispositivo). Pro elimina los anuncios.</p>",
         },
         {
           title: "4. Datos del Dispositivo y Permisos",
@@ -125,7 +145,7 @@ export const youtimeApp: App = {
       ],
     },
     en: {
-      lastUpdated: "October 23, 2026",
+      lastUpdated: "December 18, 2026",
       sections: [
         {
           title: "1. Introduction",
@@ -140,7 +160,17 @@ export const youtimeApp: App = {
         {
           title: "3. Local Processing",
           content:
-            "<p>The YouTube links and timestamps you enter are processed locally on your device to generate the final URL. This information is not transmitted to our servers.</p>",
+            "<p>The YouTube links and timestamps you enter are processed locally on your device to generate the final URL. This information is not transmitted to our servers. If you share a folder by link, its contents (name, videos, moments and, if you choose, notes) travel inside the link itself and are not uploaded to any server of ours; whoever receives the link can see them, so share it only with people you trust.</p>",
+        },
+        {
+          title: "3 bis. YouTime Pro Purchases",
+          content:
+            "<p>Pro subscriptions are bought through the Apple App Store or Google Play and managed with RevenueCat, which receives an anonymous app identifier and your purchase status to unlock and restore Pro. We do not see your payment details: the store processes them. See the privacy policies of Apple, Google and RevenueCat.</p>",
+        },
+        {
+          title: "3 ter. Ads",
+          content:
+            "<p>On the free plan the Application shows Google AdMob ads, which may use advertising identifiers according to your settings and the consent you give (you can change it in your device settings). Pro removes ads.</p>",
         },
         {
           title: "4. Device Data and Permissions",
