@@ -28,7 +28,7 @@ export const youtimeApp: App = {
         {
           title: "3. Privacidad",
           content:
-            "<p>YouTime no recopila ni almacena información personal de los usuarios. Los enlaces que generas son procesados localmente en tu dispositivo. Más detalles en la Política de Privacidad.</p>",
+            "<p>YouTime no recopila datos de cuenta ni de contacto. Los identificadores de publicidad y de compra los tratan AdMob y RevenueCat (ver secciones 3 bis y 3 ter de la Política de Privacidad). Los enlaces que generas son procesados localmente en tu dispositivo. Más detalles en la Política de Privacidad.</p>",
         },
         {
           title: "3 bis. YouTime Pro",
@@ -68,7 +68,7 @@ export const youtimeApp: App = {
         {
           title: "3. Privacy",
           content:
-            "<p>YouTime does not collect or store personal user information. The links you generate are processed locally on your device. See the Privacy Policy for details.</p>",
+            "<p>YouTime does not collect account or contact data. Advertising and purchase identifiers are processed by AdMob and RevenueCat (see sections 3 bis and 3 ter of the Privacy Policy). The links you generate are processed locally on your device. See the Privacy Policy for details.</p>",
         },
         {
           title: "3 bis. YouTime Pro",
@@ -105,7 +105,7 @@ export const youtimeApp: App = {
         {
           title: "2. Información que NO Recopilamos",
           content:
-            "<p>YouTime no requiere registro ni cuenta. No recopilamos ni almacenamos información personal identificable como nombre, correo electrónico, dirección o ubicación.</p>",
+            "<p>YouTime no requiere registro ni cuenta. No recopilamos ni almacenamos datos de cuenta ni de contacto como nombre, correo electrónico, dirección o ubicación. Los identificadores de publicidad y de compra los tratan AdMob y RevenueCat, según se explica en las secciones 3 bis y 3 ter.</p>",
         },
         {
           title: "3. Procesamiento Local",
@@ -155,7 +155,7 @@ export const youtimeApp: App = {
         {
           title: "2. Information We Do NOT Collect",
           content:
-            "<p>YouTime does not require registration or an account. We do not collect or store personally identifiable information such as name, email, address, or location.</p>",
+            "<p>YouTime does not require registration or an account. We do not collect or store account or contact data such as name, email, address, or location. Advertising and purchase identifiers are processed by AdMob and RevenueCat, as explained in sections 3 bis and 3 ter.</p>",
         },
         {
           title: "3. Local Processing",
