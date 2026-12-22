@@ -1,3 +1,5 @@
+@use 'sass:color';
+
 // ============================================================
 //  Design tokens · DavidyeroDev (kit verde militar)
 //  Non-color scales live here as SCSS vars; semantic colors are
@@ -18,8 +20,8 @@ $brand-orange-deep: #c2410c; // sobre hueso: 4.6:1 (el claro se queda en 2.8)
 // Tints derived from the two brand greens. They exist so gradient *text*
 // stays legible on both grounds: on ink only greens lighter than
 // $brand-olive-lite clear 4.5:1, and on bone only greens darker than it do.
-$brand-olive-glow: lighten($brand-olive-lite, 14%); // 2nd gradient stop, dark theme
-$brand-olive-mid:  darken($brand-olive-lite, 13%);  // 2nd gradient stop, light theme
+$brand-olive-glow: color.adjust($brand-olive-lite, $lightness: 14%); // 2nd gradient stop, dark theme
+$brand-olive-mid:  color.adjust($brand-olive-lite, $lightness: -13%);  // 2nd gradient stop, light theme
 
 // ---- Dark theme ramp (grounded on tinta) ----
 $dark-base:     $brand-ink;
