@@ -1,3 +1,5 @@
+@use 'sass:color';
+
 // ---- Responsive mixins (mobile-first: min-width) ----
 // Tiers: mobile (<481) · sm phones/tablets · md tablets · fold (Z Fold 7 open,
 // ~820–1100, near-square) · lg desktop · xl wide.
@@ -112,7 +114,7 @@
 
     --accent:    #{$light-accent};
     --highlight: #{$light-highlight};
-    --accent-hover: #{darken($light-accent, 6%)};
+    --accent-hover: #{color.adjust($light-accent, $lightness: -6%)};
     --field:     #{$brand-white};
     --scanline:  #{rgba(32, 30, 29, 0.05)};
     --gradient:  linear-gradient(135deg, #{$light-accent} 0%, #{$brand-olive-mid} 100%);
