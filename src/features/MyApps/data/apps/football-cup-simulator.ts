@@ -219,7 +219,7 @@ export const footballCupSimulatorApp: App = {
   },
   privacyPolicy: {
     es: {
-      lastUpdated: "29 de noviembre de 2026",
+      lastUpdated: "24 de diciembre de 2026",
       sections: [
         {
           title: "1. Introduccion",
@@ -229,7 +229,7 @@ export const footballCupSimulatorApp: App = {
         {
           title: "2. Datos que Recopilamos",
           content:
-            "<p>Podemos tratar los siguientes datos:</p><ul><li><strong>Cuenta (opcional):</strong> tu nombre, tu nombre de usuario y tu correo electronico, junto con una version cifrada de tu contrasena. Si cambias de correo, guardamos el nuevo de forma temporal hasta que confirmes el codigo que te enviamos.</li><li><strong>Tus predicciones y torneos:</strong> se copian a nuestros servidores unicamente si tienes cuenta, para que no se pierdan al cambiar de telefono.</li><li><strong>Tu podio:</strong> las tres posiciones que eliges en una competencia, para poder mostrar las estadisticas agregadas de lo que elige la gente.</li><li><strong>Peticiones que nos envias:</strong> el contenido del formulario cuando nos pides que anadamos una competencia.</li><li><strong>Historial de compras:</strong> gestionado a traves de RevenueCat, para reconocer tu plan.</li><li><strong>Identificador de instalacion y token de notificaciones:</strong> necesarios para poder enviarte avisos. Se guardan junto a la plataforma, el idioma de la aplicacion y tu plan.</li><li><strong>Identificador de publicidad:</strong> lo recoge Google AdMob para servir anuncios.</li><li><strong>Uso de la aplicacion:</strong> Google Firebase Analytics registra por que pantallas pasas, de forma agregada.</li></ul><p>La aplicacion no pide acceso a la ubicacion de tu telefono, tus contactos, tus fotos, tu microfono ni tu agenda, ni solicita ninguno de esos permisos. Lo unico que sabemos de donde estas es el pais aproximado de registro, explicado mas abajo.</p>",
+            "<p>Podemos tratar los siguientes datos:</p><ul><li><strong>Cuenta (opcional):</strong> tu nombre, tu nombre de usuario y tu correo electronico, junto con una version cifrada de tu contrasena. Si cambias de correo, guardamos el nuevo de forma temporal hasta que confirmes el codigo que te enviamos.</li><li><strong>Tus predicciones y torneos:</strong> se copian a nuestros servidores unicamente si tienes cuenta, para que no se pierdan al cambiar de telefono.</li><li><strong>Tu podio:</strong> las tres posiciones que eliges en una competencia, para poder mostrar las estadisticas agregadas de lo que elige la gente.</li><li><strong>Peticiones que nos envias:</strong> el contenido del formulario cuando nos pides que anadamos una competencia.</li><li><strong>Historial de compras:</strong> gestionado a través de RevenueCat, para reconocer tu plan. Google Firebase Analytics registra también las compras hechas en la aplicación (producto y precio), para medir su uso.</li><li><strong>Identificador de instalacion y token de notificaciones:</strong> necesarios para poder enviarte avisos. Se guardan junto a la plataforma, el idioma de la aplicacion y tu plan.</li><li><strong>Identificadores del dispositivo:</strong> el identificador de publicidad y otros identificadores del dispositivo o de la instalación, que recogen Google AdMob (publicidad, analítica y prevención del fraude) y Google Firebase Analytics (analítica).</li><li><strong>Uso de la aplicación:</strong> Google Firebase Analytics registra por qué pantallas pasas y tus sesiones; Google AdMob registra interacciones como abrir la aplicación, tocar un anuncio o ver un vídeo, y qué anuncios has visto.</li><li><strong>Ubicación aproximada:</strong> Google AdMob y Google Firebase Analytics la estiman a partir de la dirección IP de tu conexión. No es tu posición exacta.</li><li><strong>Diagnóstico y rendimiento:</strong> Google AdMob recoge registros de fallos y datos técnicos, como el tiempo de arranque, los bloqueos o el consumo de energía.</li></ul><p>La aplicacion no pide acceso a la ubicacion de tu telefono, tus contactos, tus fotos, tu microfono ni tu agenda, ni solicita ninguno de esos permisos. Sobre dónde estás, nosotros solo guardamos el país aproximado de registro, explicado más abajo. Aparte, Google AdMob y Google Firebase Analytics estiman una ubicación aproximada por la dirección IP, como se indica arriba.</p>",
         },
         {
           title: "3. Como Usamos tus Datos",
@@ -239,7 +239,7 @@ export const footballCupSimulatorApp: App = {
         {
           title: "4. La Cuenta es Opcional, y que Cambia si la Creas",
           content:
-            "<p><strong>Sin cuenta:</strong> tus torneos y predicciones se guardan solo en tu telefono y nunca llegan a nuestros servidores. Lo unico que sale del dispositivo es el token de notificaciones, si has aceptado los avisos, y el identificador de publicidad si ves anuncios.</p><p><strong>Con cuenta:</strong> tus predicciones, torneos y podios se copian a nuestros servidores para que puedas recuperarlos, y quedan asociados a tu cuenta.</p>" +
+            "<p><strong>Sin cuenta:</strong> tus torneos y predicciones se guardan solo en tu telefono y nunca llegan a nuestros servidores. Del dispositivo salen el identificador de instalación y el token de notificaciones, si has aceptado los avisos, y los datos que recogen Google AdMob, Google Firebase y RevenueCat, descritos en el apartado 2.</p><p><strong>Con cuenta:</strong> tus predicciones, torneos y podios se copian a nuestros servidores para que puedas recuperarlos, y quedan asociados a tu cuenta.</p>" +
             SIGNUP_COUNTRY.es,
         },
         {
@@ -250,7 +250,7 @@ export const footballCupSimulatorApp: App = {
         {
           title: "6. Publicidad y Consentimiento (Google AdMob)",
           content:
-            "<p>En el plan gratuito mostramos anuncios de <strong>Google AdMob</strong>, que para servirlos trata identificadores del dispositivo, incluido el identificador de publicidad.</p><p>Donde se aplica el RGPD (Espacio Economico Europeo y Reino Unido) mostramos el <strong>formulario de consentimiento de Google</strong> antes de pedir el primer anuncio, y respetamos lo que elijas: si rechazas la personalizacion, los anuncios que se piden son <strong>no personalizados</strong>. Puedes revisar y cambiar tu eleccion en cualquier momento desde <em>Ajustes &gt; Privacidad</em> dentro de la aplicacion.</p><p>Con un plan de pago no se muestra publicidad y no se pide ningun anuncio.</p>",
+            "<p>En el plan gratuito mostramos anuncios de <strong>Google AdMob</strong>, que recoge y comparte de forma automática la dirección IP (con la que estima tu ubicación aproximada), tus interacciones con la aplicación y con los anuncios, datos de diagnóstico y rendimiento, e identificadores del dispositivo, incluido el de publicidad. Los usa para publicidad, analítica y prevención del fraude.</p><p>Donde se aplica el RGPD (Espacio Economico Europeo y Reino Unido) mostramos el <strong>formulario de consentimiento de Google</strong> antes de pedir el primer anuncio, y respetamos lo que elijas: si rechazas la personalizacion, los anuncios que se piden son <strong>no personalizados</strong>. Puedes revisar y cambiar tu eleccion en cualquier momento desde <em>Ajustes &gt; Privacidad</em> dentro de la aplicacion.</p><p>Con un plan de pago no se muestra publicidad y no se pide ningun anuncio.</p>",
         },
         {
           title: "7. Proveedores que Tratan tus Datos",
@@ -260,7 +260,7 @@ export const footballCupSimulatorApp: App = {
         {
           title: "8. No Vendemos tus Datos",
           content:
-            "<p><strong>No vendemos tus datos personales.</strong> Solo se comparten con los proveedores enumerados arriba, y unicamente para lo que hace falta que hagan. El unico dato que se transfiere a un tercero con fines publicitarios es el identificador de publicidad, para servir anuncios.</p>",
+            "<p><strong>No vendemos tus datos personales.</strong> Solo se comparten con los proveedores enumerados arriba, y unicamente para lo que hace falta que hagan. Con fines publicitarios solo interviene Google AdMob, que trata los datos indicados en el apartado 6: ubicación aproximada, interacciones, diagnóstico e identificadores del dispositivo.</p>",
         },
         {
           title: "9. Menores",
@@ -285,7 +285,7 @@ export const footballCupSimulatorApp: App = {
       ],
     },
     en: {
-      lastUpdated: "November 29, 2026",
+      lastUpdated: "December 24, 2026",
       sections: [
         {
           title: "1. Introduction",
@@ -295,7 +295,7 @@ export const footballCupSimulatorApp: App = {
         {
           title: "2. Data We Collect",
           content:
-            "<p>We may handle the following data:</p><ul><li><strong>Account (optional):</strong> your name, your username and your email address, along with an encrypted version of your password. If you change your email, we store the new one temporarily until you confirm the code we send you.</li><li><strong>Your predictions and tournaments:</strong> copied to our servers only if you have an account, so they are not lost when you change phone.</li><li><strong>Your podium:</strong> the top three you pick for a competition, so we can show aggregated stats of what people choose.</li><li><strong>Requests you send us:</strong> the content of the form when you ask us to add a competition.</li><li><strong>Purchase history:</strong> handled through RevenueCat, to recognise your plan.</li><li><strong>Installation identifier and notification token:</strong> needed to send you alerts. Stored together with the platform, the app language and your plan.</li><li><strong>Advertising identifier:</strong> collected by Google AdMob to serve ads.</li><li><strong>App usage:</strong> Google Firebase Analytics records which screens you visit, in aggregate.</li></ul><p>The app does not ask for access to your phone's location, contacts, photos, microphone or calendar, and requests none of those permissions. The only thing we know about where you are is the approximate sign-up country, explained below.</p>",
+            "<p>We may handle the following data:</p><ul><li><strong>Account (optional):</strong> your name, your username and your email address, along with an encrypted version of your password. If you change your email, we store the new one temporarily until you confirm the code we send you.</li><li><strong>Your predictions and tournaments:</strong> copied to our servers only if you have an account, so they are not lost when you change phone.</li><li><strong>Your podium:</strong> the top three you pick for a competition, so we can show aggregated stats of what people choose.</li><li><strong>Requests you send us:</strong> the content of the form when you ask us to add a competition.</li><li><strong>Purchase history:</strong> handled through RevenueCat, to recognise your plan. Google Firebase Analytics also records purchases made in the app (product and price), to measure usage.</li><li><strong>Installation identifier and notification token:</strong> needed to send you alerts. Stored together with the platform, the app language and your plan.</li><li><strong>Device identifiers:</strong> the advertising identifier and other device or installation identifiers, collected by Google AdMob (advertising, analytics and fraud prevention) and Google Firebase Analytics (analytics).</li><li><strong>App usage:</strong> Google Firebase Analytics records which screens you visit and your sessions; Google AdMob records interactions such as opening the app, tapping an ad or watching a video, and which ads you have seen.</li><li><strong>Approximate location:</strong> Google AdMob and Google Firebase Analytics estimate it from the IP address of your connection. It is not your exact position.</li><li><strong>Diagnostics and performance:</strong> Google AdMob collects crash logs and technical data such as launch time, hangs or energy usage.</li></ul><p>The app does not ask for access to your phone's location, contacts, photos, microphone or calendar, and requests none of those permissions. As for where you are, we only store the approximate sign-up country, explained below. Separately, Google AdMob and Google Firebase Analytics estimate an approximate location from the IP address, as stated above.</p>",
         },
         {
           title: "3. How We Use Your Data",
@@ -306,7 +306,7 @@ export const footballCupSimulatorApp: App = {
           title:
             "4. The Account is Optional, and What Changes if You Create One",
           content:
-            "<p><strong>Without an account:</strong> your tournaments and predictions are stored only on your phone and never reach our servers. The only things that leave the device are the notification token, if you accepted alerts, and the advertising identifier if you see ads.</p><p><strong>With an account:</strong> your predictions, tournaments and podiums are copied to our servers so you can recover them, and they are associated with your account.</p>" +
+            "<p><strong>Without an account:</strong> your tournaments and predictions are stored only on your phone and never reach our servers. What leaves the device is the installation identifier and the notification token, if you accepted alerts, and the data collected by Google AdMob, Google Firebase and RevenueCat, described in section 2.</p><p><strong>With an account:</strong> your predictions, tournaments and podiums are copied to our servers so you can recover them, and they are associated with your account.</p>" +
             SIGNUP_COUNTRY.en,
         },
         {
@@ -317,7 +317,7 @@ export const footballCupSimulatorApp: App = {
         {
           title: "6. Advertising and Consent (Google AdMob)",
           content:
-            "<p>On the free plan we show <strong>Google AdMob</strong> ads, which handle device identifiers, including the advertising identifier, in order to serve them.</p><p>Where the GDPR applies (European Economic Area and United Kingdom) we show the <strong>Google consent form</strong> before requesting the first ad, and we respect your choice: if you decline personalisation, the ads requested are <strong>non-personalised</strong>. You can review and change your choice at any time from <em>Settings &gt; Privacy</em> inside the app.</p><p>On a paid plan no advertising is shown and no ad is requested at all.</p>",
+            "<p>On the free plan we show <strong>Google AdMob</strong> ads. AdMob automatically collects and shares the IP address (used to estimate your approximate location), your interactions with the app and the ads, diagnostic and performance data, and device identifiers, including the advertising identifier. It uses them for advertising, analytics and fraud prevention.</p><p>Where the GDPR applies (European Economic Area and United Kingdom) we show the <strong>Google consent form</strong> before requesting the first ad, and we respect your choice: if you decline personalisation, the ads requested are <strong>non-personalised</strong>. You can review and change your choice at any time from <em>Settings &gt; Privacy</em> inside the app.</p><p>On a paid plan no advertising is shown and no ad is requested at all.</p>",
         },
         {
           title: "7. Providers That Handle Your Data",
@@ -327,7 +327,7 @@ export const footballCupSimulatorApp: App = {
         {
           title: "8. We Do Not Sell Your Data",
           content:
-            "<p><strong>We do not sell your personal data.</strong> It is shared only with the providers listed above, and only for what they need to do. The only data transferred to a third party for advertising purposes is the advertising identifier, in order to serve ads.</p>",
+            "<p><strong>We do not sell your personal data.</strong> It is shared only with the providers listed above, and only for what they need to do. Only Google AdMob is involved for advertising purposes, and it handles the data listed in section 6: approximate location, interactions, diagnostics and device identifiers.</p>",
         },
         {
           title: "9. Children",
