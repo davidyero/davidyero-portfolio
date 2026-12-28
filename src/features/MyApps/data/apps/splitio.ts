@@ -1,6 +1,5 @@
 import { type App } from "../../Screens/MyAppsScreen/MyAppsScreen.types";
 import { appIcon } from "./appIcon";
-import { SIGNUP_COUNTRY } from "./signupCountry";
 
 export const splitioApp: App = {
   id: "12",
@@ -13,7 +12,7 @@ export const splitioApp: App = {
   playStoreUrl: "https://play.google.com/store/apps/details?id=com.davidyero.splitio",
   accountDeletion: {
     es: {
-      lastUpdated: "11 de diciembre de 2026",
+      lastUpdated: "28 de diciembre de 2026",
       sections: [
         {
           title: "1. De qué aplicación hablamos",
@@ -21,19 +20,19 @@ export const splitioApp: App = {
             "<p>Esta página explica cómo eliminar tu cuenta de <strong>Splitio</strong>, desarrollada por David Yepes (@Davidyero), disponible en <strong>www.splitio.net</strong> y en Google Play con el identificador <code>com.davidyero.splitio</code>.</p>",
         },
         {
-          title: "2. Cómo pedir la eliminación",
+          title: "2. Cómo eliminar tu cuenta",
           content:
-            "<p>Escríbenos a <strong>support@davidyero.com</strong> <em>desde la misma dirección de correo con la que te registraste</em>, con el asunto <strong>Eliminar cuenta - Splitio</strong>.</p><p>Usamos esa dirección para comprobar que la cuenta es tuya. Procesamos la solicitud en un plazo máximo de <strong>30 días</strong> y te confirmamos por correo cuando esté hecha. No necesitas tener la aplicación instalada.</p>",
+            "<p><strong>Tú mismo, al momento:</strong> en la aplicación móvil, en Perfil → Eliminar cuenta; en www.splitio.net, en Configuración → Eliminar cuenta.</p><p><strong>Por correo, sin entrar en la app:</strong> escríbenos a <strong>support@davidyero.com</strong> <em>desde la misma dirección de correo con la que te registraste</em>, con el asunto <strong>Eliminar cuenta - Splitio</strong>.</p><p>Usamos esa dirección para comprobar que la cuenta es tuya. Procesamos la solicitud en un plazo máximo de <strong>30 días</strong> y te confirmamos por correo cuando esté hecha. No necesitas tener la aplicación instalada.</p><p><strong>Si tienes el plan Pro,</strong> cancela antes la suscripción en App Store o Google Play: borrar la cuenta no la cancela.</p>",
         },
         {
           title: "3. Qué datos se eliminan",
           content:
-            "<p>Se borran de forma permanente de nuestros servidores:</p><ul><li>Los datos de tu cuenta: correo electrónico, nombre, color de avatar y la versión cifrada de tu contraseña.</li><li>Los grupos en los que eras la única persona, con todos sus ingresos, gastos, categorías y pagos.</li><li>Las invitaciones que hayas enviado y que sigan pendientes.</li><li>Las solicitudes que nos hayas escrito desde la sección Solicitudes.</li><li>El identificador de notificaciones de tus dispositivos, con el que te enviamos los avisos de la app.</li></ul>",
+            "<p>Se borran de forma permanente de nuestros servidores:</p><ul><li>Los datos de tu cuenta: correo electrónico, nombre, color de avatar y la versión cifrada de tu contraseña.</li><li>Los grupos en los que eras la única persona, con todos sus ingresos, gastos, categorías y pagos.</li><li>Las invitaciones que hayas enviado y que sigan pendientes.</li><li>Tu nombre y tu correo en las solicitudes que nos hayas escrito: el mensaje queda sin autor.</li><li>La conexión con el bot de Telegram, si la tenías.</li><li>El identificador de notificaciones de tus dispositivos, con el que te enviamos los avisos de la app.</li></ul>",
         },
         {
           title: "4. Qué se conserva y por qué",
           content:
-            "<p><strong>Los gastos e ingresos que registraste en grupos compartidos permanecen en esos grupos</strong>, porque forman parte de las cuentas de las demás personas: borrarlos les cambiaría el saldo sin que ellas puedan evitarlo.</p><p>En esos grupos tu usuario deja de tener datos personales y aparece como <strong>Usuario eliminado</strong>: ni tu nombre ni tu correo siguen asociados a esos registros.</p><p><strong>Copias de seguridad.</strong> Nuestras copias cifradas de la base de datos pueden conservar una copia hasta <strong>30 días</strong> desde el borrado, tras los cuales se sobrescriben.</p><p><strong>Informes de errores y analítica.</strong> Los informes de errores (Sentry y Crashlytics) y los datos de Google Analytics no llevan tu nombre ni tu correo y no están ligados a tu cuenta, así que no podemos borrarlos individualmente: los conservan esos servicios durante sus plazos de retención habituales.</p>",
+            "<p><strong>Los gastos e ingresos que registraste en grupos compartidos permanecen en esos grupos</strong>, porque forman parte de las cuentas de las demás personas: borrarlos les cambiaría el saldo sin que ellas puedan evitarlo.</p><p>En esos grupos tu usuario deja de tener datos personales y aparece como <strong>Usuario eliminado</strong>: tu correo ya no está en esos registros. Tu nombre sí puede seguir escrito en el historial de cambios y en los pagos ya registrados de esos grupos, para que las demás personas entiendan sus cuentas; puedes pedirnos por correo que lo quitemos.</p><p><strong>Copias de seguridad.</strong> Nuestras copias cifradas de la base de datos pueden conservar una copia hasta <strong>30 días</strong> desde el borrado, tras los cuales se sobrescriben.</p><p><strong>Informes de errores y analítica.</strong> Los informes de errores (Sentry y Crashlytics) y los datos de Google Analytics no llevan tu nombre ni tu correo y no están ligados a tu cuenta, así que no podemos borrarlos individualmente: los conservan esos servicios durante sus plazos de retención habituales. Los datos de uso del servidor en PostHog llevan solo el identificador interno de la cuenta.</p>",
         },
         {
           title: "5. Si prefieres borrar solo una parte",
@@ -48,7 +47,7 @@ export const splitioApp: App = {
       ],
     },
     en: {
-      lastUpdated: "December 11, 2026",
+      lastUpdated: "December 28, 2026",
       sections: [
         {
           title: "1. Which app this is about",
@@ -56,19 +55,19 @@ export const splitioApp: App = {
             "<p>This page explains how to delete your <strong>Splitio</strong> account. Splitio is developed by David Yepes (@Davidyero) and is available at <strong>www.splitio.net</strong> and on Google Play under the identifier <code>com.davidyero.splitio</code>.</p>",
         },
         {
-          title: "2. How to request deletion",
+          title: "2. How to delete your account",
           content:
-            "<p>Write to <strong>support@davidyero.com</strong> <em>from the same email address you registered with</em>, using the subject <strong>Delete account - Splitio</strong>.</p><p>We use that address to verify the account is yours. We process the request within <strong>30 days</strong> at most and confirm by email once it is done. You do not need to have the app installed.</p>",
+            "<p><strong>Yourself, right away:</strong> in the mobile app, under Profile → Delete account; at www.splitio.net, under Settings → Delete account.</p><p><strong>By email, without opening the app:</strong> write to <strong>support@davidyero.com</strong> <em>from the same email address you registered with</em>, using the subject <strong>Delete account - Splitio</strong>.</p><p>We use that address to verify the account is yours. We process the request within <strong>30 days</strong> at most and confirm by email once it is done. You do not need to have the app installed.</p><p><strong>If you have the Pro plan,</strong> cancel the subscription in the App Store or Google Play first: deleting the account does not cancel it.</p>",
         },
         {
           title: "3. What gets deleted",
           content:
-            "<p>The following is permanently removed from our servers:</p><ul><li>Your account details: email address, name, avatar colour and the encrypted version of your password.</li><li>Groups where you were the only member, including every income, expense, category and payment in them.</li><li>Invitations you sent that are still pending.</li><li>Requests you sent us from the Requests section.</li><li>The notification identifier of your devices, used to send you the app's alerts.</li></ul>",
+            "<p>The following is permanently removed from our servers:</p><ul><li>Your account details: email address, name, avatar colour and the encrypted version of your password.</li><li>Groups where you were the only member, including every income, expense, category and payment in them.</li><li>Invitations you sent that are still pending.</li><li>Your name and email on the requests you sent us: the message is kept without an author.</li><li>The connection with the Telegram bot, if you had one.</li><li>The notification identifier of your devices, used to send you the app's alerts.</li></ul>",
         },
         {
           title: "4. What is kept and why",
           content:
-            "<p><strong>Expenses and incomes you recorded in shared groups stay in those groups</strong>, because they are part of other people's accounts: deleting them would change their balances with no say from them.</p><p>In those groups your user no longer holds personal data and shows as <strong>Deleted user</strong>: neither your name nor your email remains attached to those records.</p><p><strong>Backups.</strong> Our encrypted database backups may keep a copy for up to <strong>30 days</strong> after deletion, after which they are overwritten.</p><p><strong>Error reports and analytics.</strong> Error reports (Sentry and Crashlytics) and Google Analytics data do not carry your name or email and are not linked to your account, so we cannot delete them individually: those services keep them for their usual retention periods.</p>",
+            "<p><strong>Expenses and incomes you recorded in shared groups stay in those groups</strong>, because they are part of other people's accounts: deleting them would change their balances with no say from them.</p><p>In those groups your user no longer holds personal data and shows as <strong>Deleted user</strong>: your email is no longer in those records. Your name may still appear in the change history and in the payments already recorded in those groups, so the other people can make sense of their accounts; you can ask us by email to remove it.</p><p><strong>Backups.</strong> Our encrypted database backups may keep a copy for up to <strong>30 days</strong> after deletion, after which they are overwritten.</p><p><strong>Error reports and analytics.</strong> Error reports (Sentry and Crashlytics) and Google Analytics data do not carry your name or email and are not linked to your account, so we cannot delete them individually: those services keep them for their usual retention periods. The server usage data in PostHog only carries the internal account identifier.</p>",
         },
         {
           title: "5. If you only want part of it gone",
@@ -187,38 +186,37 @@ export const splitioApp: App = {
   },
   privacyPolicy: {
     es: {
-      lastUpdated: "29 de noviembre de 2026",
+      lastUpdated: "28 de diciembre de 2026",
       sections: [
         {
           title: "1. Responsable",
           content:
-            "<p>Splitio es una aplicación para repartir gastos entre personas de un mismo grupo. El responsable es David Yepes (@Davidyero). Para cualquier asunto de privacidad: support@davidyero.com.</p>",
+            "<p>Splitio es una aplicación para repartir gastos entre personas de un mismo grupo. Esta política explica qué datos guardamos, para qué los usamos y con quién se comparten. El responsable es David Yepes (@Davidyero); puedes escribir a support@davidyero.com para cualquier asunto de privacidad.</p>",
         },
         {
           title: "2. Qué datos guardamos",
           content:
-            "<p>De tu cuenta: nombre, correo electrónico, color de avatar y tu contraseña cifrada (nunca se guarda tal cual la escribes).</p><ul><li>De lo que registras: grupos (nombre, icono, color y moneda), miembros, ingresos del mes, gastos (descripción, monto, fecha, categoría, quién pagó y entre quiénes se reparte), pagos de deuda e invitaciones enviadas</li><li>De tus solicitudes: el tipo y el mensaje que envías desde la sección Solicitudes</li><li>Técnicos: registros del servidor con la fecha y el tipo de petición</li><li>Informes de errores: cuando algo falla enviamos qué falló, la versión y el tipo de dispositivo o navegador, sin tu nombre ni tu correo (Sentry en la web, Firebase Crashlytics en la app móvil)</li><li>Uso de la app: Google Analytics registra las pantallas que visitas, el tipo de dispositivo o navegador y el país aproximado; en la web solo si aceptas el aviso de analítica, y en la app móvil sin identificadores publicitarios. Nunca le enviamos tu nombre, tu correo ni tu identificador de cuenta</li><li>Notificaciones: si las activas en la app, el identificador de notificaciones de tu dispositivo</li></ul>" +
-            SIGNUP_COUNTRY.es,
+            "<p>De tu cuenta: nombre, correo electrónico, color de avatar y, si usas una, tu contraseña cifrada (nunca se guarda tal cual la escribes). Si entras con Google o Apple, recibimos de ese proveedor tu correo (con Apple puede ser uno privado de reenvío), tu nombre si lo comparte y el identificador de esa cuenta, que guardamos para reconocerte la próxima vez; nunca recibimos tu contraseña de Google o Apple. Al crear la cuenta deducimos también el país aproximado desde el que te registras a partir de la IP de esa conexión, con una base de datos de nuestro propio servidor (sin consultar a terceros): solo guardamos el país, no la dirección IP. Es orientativo, para estadísticas internas, y nunca se usa para decidir precios ni permisos.</p><p>De lo que registras: grupos (nombre, icono, color y moneda), miembros, ingresos del mes, gastos (descripción, monto, fecha, categoría, quién pagó y entre quiénes se reparte), pagos de deuda e invitaciones enviadas.</p><p>De tus solicitudes: el tipo y el mensaje que envías desde la sección Solicitudes, para poder responderte.</p><p>Técnicos: registros del servidor con la fecha y el tipo de petición, necesarios para operar y detectar abusos. Cuando algo falla enviamos un informe del error (qué falló, la versión y el tipo de dispositivo o navegador, sin tu nombre ni tu correo) a Sentry desde la web y a Firebase Crashlytics desde la app móvil. Para saber qué partes se usan, Google Analytics registra las pantallas que visitas, el tipo de dispositivo o navegador y el país aproximado: tanto en la web como en la app móvil, solo si aceptas el aviso de analítica, y en la app sin identificadores publicitarios. Nunca le enviamos tu nombre, tu correo ni tu identificador de cuenta. Aparte, nuestro servidor registra en PostHog qué funciones del servicio usa cada cuenta (tipo de petición, resultado, duración y si viene de la web, de iPhone o de Android) con el identificador interno de la cuenta, sin tu nombre, tu correo, tu dirección IP ni el contenido de lo que registras. Si activas las notificaciones en la app, guardamos el identificador de notificaciones de tu dispositivo para poder enviártelas.</p>",
         },
         {
           title: "3. Para qué los usamos",
           content:
-            "<p>Para prestar el servicio: crear tu cuenta, calcular los saldos del grupo, enviar las invitaciones, las notificaciones y los correos de recuperación de contraseña, y atender tus solicitudes. Además, para mejorarlo: estadísticas internas y agregadas (por ejemplo, cuántas cuentas se crean en cada país o qué pantallas se usan) y la corrección de errores. No vendemos tus datos ni los usamos para perfilarte.</p>",
+            "<p>Para prestar el servicio: crear tu cuenta, calcular los saldos del grupo, enviar las invitaciones, las notificaciones y los correos de recuperación de contraseña, y atender tus solicitudes. Además, para mejorarlo: estadísticas internas (por ejemplo, cuántas cuentas se crean en cada país o qué pantallas se usan) y la corrección de errores. No vendemos tus datos ni los usamos para perfilarte.</p>",
         },
         {
           title: "4. Quién ve tu información",
           content:
-            "<p><strong>Los miembros de un grupo ven tu nombre, tu avatar y todo lo que registras en ese grupo</strong>: tus ingresos del mes, los gastos que pagas y los saldos. Comparte un grupo solo con personas de confianza.</p><p>Proveedores que hacen funcionar el servicio: Render (servidores y base de datos), AWS Amplify (alojamiento de la web), Resend (envío de correos), Sentry (informes de errores de la web) y Google, con Firebase Crashlytics (informes de errores de la app), Firebase Cloud Messaging (notificaciones) y Google Analytics (uso agregado). Cada uno trata los datos solo para esa función.</p>",
+            "<p>Los miembros de un grupo ven tu nombre, tu avatar y todo lo que registras en ese grupo: tus ingresos del mes, los gastos que pagas y los saldos. Comparte un grupo solo con personas de confianza.</p><p>Proveedores que hacen funcionar el servicio: Render (servidores y base de datos), AWS Amplify (alojamiento de la web), Resend (envío de correos), PostHog (uso del servicio, con servidores en Estados Unidos), Iconify (iconos de la interfaz: al cargar la web recibe tu dirección IP y los nombres de los iconos que se muestran), Sentry (informes de errores de la web), Apple (inicio de sesión, si entras con tu cuenta de Apple) y Google, con el inicio de sesión (si entras con tu cuenta de Google), Firebase Crashlytics (informes de errores de la app), Firebase Cloud Messaging (notificaciones) y Google Analytics (uso agregado, si lo aceptas). Las compras de la app las cobran App Store y Google Play, y RevenueCat gestiona las suscripciones: recibe el identificador de tu cuenta, datos técnicos del dispositivo y las compras que hagas, nunca los de tu tarjeta. Si conectas el bot de Telegram, guardamos tu identificador de Telegram y Telegram procesa los mensajes que le envías al bot; puedes desconectarlo cuando quieras. Cada uno trata los datos solo para esa función.</p>",
         },
         {
           title: "5. Publicidad en la aplicación móvil",
           content:
-            "<p>La web no tiene publicidad. La aplicación móvil muestra anuncios de Google AdMob en su plan gratuito. Antes de activarlos te pedimos tu consentimiento cuando la ley lo exige; si no lo das, verás anuncios no personalizados. Google puede usar identificadores de tu dispositivo según su propia política de privacidad.</p>",
+            "<p>La web no tiene publicidad. La aplicación móvil muestra anuncios de Google AdMob en su plan gratuito. Los que pedimos son siempre no personalizados: no se eligen según tu actividad. Antes de activarlos te pedimos tu consentimiento cuando la ley lo exige. Google recibe tu dirección IP y datos e identificadores de tu dispositivo para mostrarlos, limitar cuántas veces se repiten y evitar fraudes, según su propia política de privacidad.</p>",
         },
         {
           title: "6. Datos guardados en tu dispositivo",
           content:
-            "<p>Guardamos en tu navegador o teléfono tu sesión, el idioma, el tema claro u oscuro, el grupo activo y tu respuesta al aviso de analítica. Son datos propios y necesarios para que la app funcione. En la web no hay publicidad; Google Analytics solo se carga, y solo deja sus cookies, si aceptas el aviso, y puedes rechazarlo.</p>",
+            "<p>Guardamos en tu navegador o teléfono tu sesión, el idioma, el tema claro u oscuro, el grupo activo y tu respuesta al aviso de analítica. Son datos propios y necesarios para que la app funcione. En la web no hay publicidad. Google Analytics solo recoge datos, y en la web solo deja sus cookies, si aceptas el aviso; puedes rechazarlo o retirar tu permiso cuando quieras, en Configuración → Analítica de uso o con el interruptor al final de la política de privacidad dentro de Splitio.</p>",
         },
         {
           title: "7. Cuánto tiempo los conservamos",
@@ -228,7 +226,7 @@ export const splitioApp: App = {
         {
           title: "8. Tus derechos y cómo borrar tu cuenta",
           content:
-            "<p>Puedes pedir acceso, corrección o eliminación de tus datos escribiendo a support@davidyero.com desde el correo de tu cuenta. Todavía no hay un botón para borrar la cuenta dentro de la app: la eliminamos manualmente y te confirmamos cuando esté hecha.</p>",
+            "<p>Puedes borrar tu cuenta tú mismo en la app móvil (Perfil → Eliminar cuenta) o en la web (Configuración → Eliminar cuenta): se borran tus datos personales y sales de tus grupos; lo que compartiste en un grupo (gastos y pagos) queda para los demás miembros a nombre de &quot;Usuario eliminado&quot;. También puedes pedir acceso, corrección o eliminación de tus datos escribiendo a support@davidyero.com desde el correo de tu cuenta, y te confirmamos cuando esté hecho.</p>",
         },
         {
           title: "9. Menores de edad",
@@ -243,48 +241,47 @@ export const splitioApp: App = {
       ],
     },
     en: {
-      lastUpdated: "November 29, 2026",
+      lastUpdated: "December 28, 2026",
       sections: [
         {
           title: "1. Controller",
           content:
-            "<p>Splitio is an app for splitting expenses among the people in a group. The controller is David Yepes (@Davidyero). For anything privacy related: support@davidyero.com.</p>",
+            "<p>Splitio is an app for splitting expenses among the people in a group. This policy explains what data we store, what we use it for and who it is shared with. The controller is David Yepes (@Davidyero); write to support@davidyero.com for anything privacy related.</p>",
         },
         {
           title: "2. What we store",
           content:
-            "<p>About your account: name, email address, avatar colour and your encrypted password (it is never stored as you typed it).</p><ul><li>About what you record: groups (name, icon, colour and currency), members, monthly incomes, expenses (description, amount, date, category, who paid and how it is split), debt payments and invitations sent</li><li>About your requests: the type and message you send from the Requests section</li><li>Technical data: server logs with the date and type of request</li><li>Error reports: when something fails we send what failed, the version and the device or browser type, without your name or email (Sentry on the website, Firebase Crashlytics in the mobile app)</li><li>App usage: Google Analytics records the screens you visit, the device or browser type and the approximate country; on the website only if you accept the analytics notice, and in the mobile app without advertising identifiers. We never send it your name, email or account identifier</li><li>Notifications: if you turn them on in the app, your device's notification identifier</li></ul>" +
-            SIGNUP_COUNTRY.en,
+            "<p>About your account: name, email address, avatar colour and, if you use one, your encrypted password (it is never stored as you typed it). If you sign in with Google or Apple, we receive from that provider your email address (with Apple it may be a private relay address), your name if it is shared and the identifier of that account, which we store to recognise you next time; we never receive your Google or Apple password. When you create your account we also infer the approximate country you sign up from using the IP address of that connection, with a database on our own server (no third party is queried): we only store the country, not the IP address. It is approximate, used for internal statistics, and never to decide prices or permissions.</p><p>About what you record: groups (name, icon, colour and currency), members, monthly incomes, expenses (description, amount, date, category, who paid and how it is split), debt payments and invitations sent.</p><p>About your requests: the type and message you send from the Requests section, so we can reply.</p><p>Technical data: server logs with the date and type of request, needed to run the service and detect abuse. When something fails we send an error report (what failed, the version and the device or browser type, without your name or email) to Sentry from the website and to Firebase Crashlytics from the mobile app. To learn which parts are used, Google Analytics records the screens you visit, the device or browser type and the approximate country: on both the website and the mobile app, only if you accept the analytics notice, and in the app without advertising identifiers. We never send it your name, email or account identifier. Separately, our server records in PostHog which service features each account uses (type of request, result, duration and whether it comes from the web, iPhone or Android) with the account’s internal identifier, without your name, your email, your IP address or the content of what you record. If you turn on notifications in the app, we store your device’s notification identifier so we can send them.</p>",
         },
         {
           title: "3. What we use it for",
           content:
-            "<p>To run the service: create your account, calculate group balances, send invitations, notifications and password-reset emails, and answer your requests. Also to improve it: internal, aggregated statistics (for example, how many accounts are created in each country or which screens are used) and fixing errors. We do not sell your data and we do not profile you.</p>",
+            "<p>To run the service: create your account, calculate group balances, send invitations, notifications and password-reset emails, and answer your requests. Also to improve it: internal statistics (for example, how many accounts are created in each country or which screens are used) and fixing errors. We do not sell your data and we do not profile you.</p>",
         },
         {
           title: "4. Who sees your information",
           content:
-            "<p><strong>The members of a group see your name, your avatar and everything you record in that group</strong>: your monthly income, the expenses you pay and the balances. Only share a group with people you trust.</p><p>Providers that keep the service running: Render (servers and database), AWS Amplify (web hosting), Resend (email delivery), Sentry (website error reports) and Google, with Firebase Crashlytics (app error reports), Firebase Cloud Messaging (notifications) and Google Analytics (aggregated usage). Each one handles the data only for that purpose.</p>",
+            "<p>The members of a group see your name, your avatar and everything you record in that group: your monthly income, the expenses you pay and the balances. Only share a group with people you trust.</p><p>Providers that keep the service running: Render (servers and database), AWS Amplify (web hosting), Resend (email delivery), PostHog (service usage, with servers in the United States), Iconify (interface icons: when the website loads it receives your IP address and the names of the icons shown), Sentry (website error reports), Apple (sign-in, if you use your Apple account) and Google, with sign-in (if you use your Google account), Firebase Crashlytics (app error reports), Firebase Cloud Messaging (notifications) and Google Analytics (aggregated usage, if you accept it). Purchases in the app are charged by the App Store and Google Play, and RevenueCat manages the subscriptions: it receives your account identifier, technical device data and the purchases you make, never your card details. If you connect the Telegram bot, we store your Telegram identifier and Telegram processes the messages you send to the bot; you can disconnect it at any time. Each one handles the data only for that purpose.</p>",
         },
         {
           title: "5. Advertising in the mobile app",
           content:
-            "<p>The website has no advertising. The mobile app shows Google AdMob ads on its free plan. We ask for your consent before enabling them where the law requires it; if you decline, you will see non-personalised ads. Google may use your device identifiers under its own privacy policy.</p>",
+            "<p>The website has no advertising. The mobile app shows Google AdMob ads on its free plan. The ads we request are always non-personalised: they are not chosen from your activity. We ask for your consent before enabling them where the law requires it. Google receives your IP address and device data and identifiers to show them, limit how often they repeat and prevent fraud, under its own privacy policy.</p>",
         },
         {
           title: "6. Data stored on your device",
           content:
-            "<p>We store your session, language, light or dark theme, active group and your answer to the analytics notice in your browser or phone. They are our own data and necessary for the app to work. The website has no advertising; Google Analytics only loads, and only sets its cookies, if you accept the notice, and you can decline it.</p>",
+            "<p>We store your session, language, light or dark theme, active group and your answer to the analytics notice in your browser or phone. They are our own data and necessary for the app to work. The website has no advertising. Google Analytics only collects data, and on the website only sets its cookies, if you accept the notice; you can decline it or withdraw your permission at any time in Settings → Usage analytics or with the switch at the bottom of the privacy policy inside Splitio.</p>",
         },
         {
           title: "7. How long we keep it",
           content:
-            "<p>For as long as your account is active. If you leave a group, the expenses you recorded stay there, because they are part of other people's accounts.</p>",
+            "<p>For as long as your account is active. If you leave a group, the expenses you recorded stay there, because they are part of other people’s accounts.</p>",
         },
         {
           title: "8. Your rights and how to delete your account",
           content:
-            "<p>You can request access, correction or deletion of your data by writing to support@davidyero.com from your account's email address. There is no in-app delete button yet: we delete the account manually and confirm once it is done.</p>",
+            "<p>You can delete your account yourself in the mobile app (Profile → Delete account) or on the web (Settings → Delete account): your personal data is erased and you leave your groups; what you shared in a group (expenses and payments) stays for the other members under &quot;Deleted user&quot;. You can also request access, correction or deletion of your data by writing to support@davidyero.com from your account’s email address, and we confirm once it is done.</p>",
         },
         {
           title: "9. Minors",
