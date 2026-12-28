@@ -85,7 +85,7 @@ export const splitioApp: App = {
   },
   termsAndConditions: {
     es: {
-      lastUpdated: "17 de Septiembre, 2026",
+      lastUpdated: "28 de diciembre de 2026",
       sections: [
         {
           title: "1. Qué es y qué no es Splitio",
@@ -115,7 +115,7 @@ export const splitioApp: App = {
         {
           title: "6. Planes y publicidad",
           content:
-            "<p>El plan gratuito permite crear hasta 3 grupos propios y, en la aplicación móvil, muestra anuncios. Los planes ampliados quitan ese límite y la publicidad. Si en el futuro se cobran, se avisará antes y ningún cambio se aplicará a lo ya pagado.</p>",
+            "<p>El plan gratuito permite 3 grupos en total (creados o a los que te unes), 2 monedas por grupo contando la principal y 5 gastos nuevos al día, sumando la web, la app y Telegram. En la aplicación móvil muestra anuncios y permite ver un anuncio con recompensa para registrar un gasto más (hasta 5 al día). Los planes ampliados quitan esos límites y la publicidad. Si en el futuro se cobran, se avisará antes y ningún cambio se aplicará a lo ya pagado.</p>",
         },
         {
           title: "7. Disponibilidad y responsabilidad",
@@ -135,7 +135,7 @@ export const splitioApp: App = {
       ],
     },
     en: {
-      lastUpdated: "September 17, 2026",
+      lastUpdated: "December 28, 2026",
       sections: [
         {
           title: "1. What Splitio is and is not",
@@ -165,7 +165,7 @@ export const splitioApp: App = {
         {
           title: "6. Plans and advertising",
           content:
-            "<p>The free plan allows up to 3 owned groups and shows ads in the mobile app. Paid plans remove that limit and the advertising. If they ever start being charged, you will be told beforehand and no change will apply to what you already paid.</p>",
+            "<p>The free plan allows 3 groups in total (created or joined), 2 currencies per group including the main one, and 5 new expenses a day, counting the web, the app and Telegram. In the mobile app it shows ads and lets you watch a rewarded ad to log one more expense (up to 5 a day). Paid plans remove those limits and the advertising. If they ever start being charged, you will be told beforehand and no change will apply to what you already paid.</p>",
         },
         {
           title: "7. Availability and liability",
