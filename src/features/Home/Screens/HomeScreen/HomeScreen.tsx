@@ -62,7 +62,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = () => {
             />
             <SuperRow
               icon={<UserRound size={16} />}
-              title="sobre-mí/"
+              title={t('home.index.aboutTitle')}
               subtitle={t('home.index.about')}
               onClick={() => navigate(paths.aboutMe)}
             />

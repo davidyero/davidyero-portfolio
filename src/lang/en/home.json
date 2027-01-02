@@ -4,6 +4,7 @@
   "home.featured.eyebrow": "// featured",
   "home.index.eyebrow": "// go to",
   "home.index.apps": "All {{count}} apps",
+  "home.index.aboutTitle": "about-me/",
   "home.index.about": "2017 → today · three stages",
   "home.hero.counts.total": "{{count}} products of my own",
   "home.hero.counts.live": "{{count}} in production",

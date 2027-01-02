@@ -106,7 +106,7 @@ export const Header: React.FC<HeaderProps> = () => {
             <button
               className="header__theme"
               onClick={toggleTheme}
-              aria-label={isDark ? 'Switch to light theme' : 'Switch to dark theme'}
+              aria-label={t(isDark ? 'header.theme.toLight' : 'header.theme.toDark')}
             >
               {/* Se muestra el estado actual, no el destino: el aria-label ya
                   dice a donde lleva pulsarlo. */}
@@ -118,7 +118,7 @@ export const Header: React.FC<HeaderProps> = () => {
         <button
           className="header__burger"
           onClick={() => setMenuOpen((o) => !o)}
-          aria-label="Menu"
+          aria-label={t('header.menu')}
           aria-expanded={menuOpen}
         >
           {menuOpen ? '×' : '≡'}
