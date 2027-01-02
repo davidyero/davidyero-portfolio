@@ -33,22 +33,27 @@ export const AppCtas: React.FC<AppCtasProps> = ({ app, align = 'start' }) => {
               <img src={googlePlayImg} alt={t('apps.detail.googlePlay')} />
             </a>
           )}
-          {cta.showWeb && (
-            <a
+          {cta.showWeb && app.webUrl && (
+            <SuperButton
               href={app.webUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="app-ctas__link app-ctas__web super-button super-button--primary"
+              className="app-ctas__link app-ctas__web"
             >
               {t('apps.detail.goToWeb')}
-            </a>
+            </SuperButton>
           )}
         </div>
       )}
-      {cta.showRepo && (
-        <a href={app.repoUrl} target="_blank" rel="noopener noreferrer">
-          <SuperButton variant="outline">{t('apps.detail.viewRepo')}</SuperButton>
-        </a>
+      {cta.showRepo && app.repoUrl && (
+        <SuperButton
+          href={app.repoUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          variant="outline"
+        >
+          {t('apps.detail.viewRepo')}
+        </SuperButton>
       )}
     </>
   );

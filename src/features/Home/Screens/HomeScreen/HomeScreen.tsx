@@ -10,7 +10,7 @@ import { SuperTagList } from '../../../../components/SuperTagList/SuperTagList';
 import { SuperTypography } from '../../../../components/SuperTypography/SuperTypography';
 import { SuperSocialRow } from '../../../../components/SuperSocialRow/SuperSocialRow';
 import { BrandGlyph } from '../../../../components/SuperSocialRow/BrandGlyph';
-import { SOCIAL_LINKS } from '../../../../shared/contact';
+import { CONTACT_DETAILS, SOCIAL_LINKS } from '../../../../shared/contact';
 import { withEmphasis } from '../../../../shared/emphasis';
 import { paths } from '../../../../shared/paths';
 import { useHomeScreen } from './useHomeScreen';
@@ -62,7 +62,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = () => {
             />
             <SuperRow
               icon={<UserRound size={16} />}
-              title="sobre-mí/"
+              title={t('home.index.aboutTitle')}
               subtitle={t('home.index.about')}
               onClick={() => navigate(paths.aboutMe)}
             />
@@ -75,7 +75,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = () => {
             <SuperRow
               icon={<BrandGlyph network="linkedin" size={16} />}
               title="LinkedIn"
-              subtitle="in/davidyero"
+              subtitle={CONTACT_DETAILS.linkedinDisplay}
               href={SOCIAL_LINKS.linkedin}
             />
           </div>

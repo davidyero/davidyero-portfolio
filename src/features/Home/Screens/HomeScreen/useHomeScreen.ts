@@ -1,24 +1,9 @@
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { appCounts, featuredApps, getAppContent, platformLabels } from '../../../MyApps/data/registry';
-import { useTypewriterCycle } from '../../../../shared/useTypewriterCycle';
 import { heroCountsLine, indexCountsLine } from '../../../../shared/countLines';
 import { type EnrichedApp } from '../../../MyApps/Screens/MyAppsScreen/MyAppsScreen.types';
 import { subscribe } from '../../../Writing/api/postsApi';
-
-// Trayectoria: cada paso es un cargo y la empresa donde se ejerció. Las
-// empresas son nombres propios y no pasan por i18n; el cargo sí, por eso viaja
-// como clave. El puesto actual no está: la empresa es confidencial.
-const CAREER: ReadonlyArray<{ roleKey: string; company: string }> = [
-  { roleKey: 'home.meta.role.lead', company: 'Scotiabank Colpatria' },
-  { roleKey: 'home.meta.role.lead', company: 'Mercado Libre' },
-  { roleKey: 'home.meta.role.lead', company: 'Conekta' },
-  { roleKey: 'home.meta.role.lead', company: 'VASS' },
-  { roleKey: 'home.meta.role.fullstack', company: 'Integra IT' },
-  { roleKey: 'home.meta.role.frontend', company: 'Ceiba' },
-  { roleKey: 'home.meta.role.frontend', company: 'Qik - Banco República Dominicana' },
-  { roleKey: 'home.meta.role.frontend', company: 'Cencosud' },
-];
 
 // Tira de tecnologias de la home. Son nombres propios: no pasan por i18n
 // porque se escriben igual en los dos idiomas.
@@ -71,14 +56,6 @@ export const useHomeScreen = () => {
     [i18n.language, t]
   );
 
-  // Cargo y empresa se escriben a la vez: son una sola frase partida en dos
-  // filas, y verlas aparecer por separado las desconectaria.
-  const career = useMemo(
-    () => CAREER.map(({ roleKey, company }) => [t(roleKey), company]),
-    [t]
-  );
-  const { lines: careerLines, isStill } = useTypewriterCycle(career);
-
   // Las cifras salen del registro, no escritas a mano: si mañana hay 18 apps,
   // la home no se queda mintiendo.
   const countsLine = heroCountsLine(appCounts, t);
@@ -117,9 +94,6 @@ export const useHomeScreen = () => {
   return {
     t,
     stack: STACK,
-    role: careerLines[0] ?? '',
-    company: careerLines[1] ?? '',
-    isStill,
     featured,
     countsLine,
     appsRowLine,
