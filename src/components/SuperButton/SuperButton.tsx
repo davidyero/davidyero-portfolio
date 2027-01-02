@@ -23,6 +23,14 @@ export const SuperButton: React.FC<SuperButtonProps> = ({
     .filter(Boolean)
     .join(' ');
 
+  if (rest.href !== undefined) {
+    return (
+      <a className={buttonClasses} {...rest}>
+        <span className="super-button__content">{children}</span>
+      </a>
+    );
+  }
+
   return (
     <button
       className={buttonClasses}

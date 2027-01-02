@@ -31,6 +31,18 @@ test('Gazella enlaza a su web', () => {
   expect(container.querySelector('a[href="https://gazella.run"]')).not.toBeNull();
 });
 
+test('«Ver repo» es un enlace, sin un botón dentro', async () => {
+  await i18n.changeLanguage('es');
+  const repoUrl = 'https://github.com/davidyero/ejemplo';
+  const { container } = render(<AppCtas app={{ ...find('gazella'), repoUrl }} />);
+
+  expect(screen.getByRole('link', { name: i18n.t('apps.detail.viewRepo') })).toHaveAttribute(
+    'href',
+    repoUrl
+  );
+  expect(container.querySelector('button')).toBeNull();
+});
+
 test('una app fuera de servicio no ofrece descarga', () => {
   const { container } = render(<AppCtas app={find('pronostigol')} />);
   expect(container.querySelector('a')).toBeNull();
