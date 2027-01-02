@@ -9,6 +9,7 @@ import { SuperTypography } from '../../../../components/SuperTypography/SuperTyp
 import { Badge } from '../../../../components/Badge/Badge';
 import { SuperStatusBadge } from '../../../../components/SuperStatusBadge/SuperStatusBadge';
 import { AppIcon } from '../../Components/AppIcon/AppIcon';
+import { AppCtas } from '../../Components/AppCtas/AppCtas';
 import { AppLegalRows } from '../../Components/AppLegalRows/AppLegalRows';
 import { useAppFromRoute } from '../../hooks/useAppFromRoute';
 import {
@@ -27,7 +28,7 @@ import './AppLandingScreen.scss';
 // Ficha de app leida como el manifest de un paquete: identidad arriba,
 // metadatos en filas clave:valor, descarga, y luego el contenido largo.
 export const AppLandingScreen: React.FC<AppLandingScreenProps> = () => {
-  const { app, navigate, t, i18n, appStoreImg, googlePlayImg } = useAppFromRoute();
+  const { app, navigate, t, i18n } = useAppFromRoute();
 
   if (!app) {
     return (
@@ -97,45 +98,7 @@ export const AppLandingScreen: React.FC<AppLandingScreenProps> = () => {
         )}
 
         <div className="detail__ctas">
-          {(cta.showAppStore || cta.showGooglePlay) && (
-            <div className="detail__stores">
-              {cta.showAppStore && (
-                <a
-                  href={app.appStoreUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="store-badge"
-                >
-                  <img src={appStoreImg} alt={t('apps.detail.appStore')} />
-                </a>
-              )}
-              {cta.showGooglePlay && (
-                <a
-                  href={app.playStoreUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="store-badge store-badge--play"
-                >
-                  <img src={googlePlayImg} alt={t('apps.detail.googlePlay')} />
-                </a>
-              )}
-            </div>
-          )}
-
-          {(cta.showWeb || cta.showRepo) && (
-            <div className="detail__web-ctas">
-              {cta.showWeb && (
-                <a href={app.webUrl} target="_blank" rel="noopener noreferrer">
-                  <SuperButton variant="primary">{t('apps.detail.openApp')}</SuperButton>
-                </a>
-              )}
-              {cta.showRepo && (
-                <a href={app.repoUrl} target="_blank" rel="noopener noreferrer">
-                  <SuperButton variant="outline">{t('apps.detail.viewRepo')}</SuperButton>
-                </a>
-              )}
-            </div>
-          )}
+          <AppCtas app={app} />
 
           {app.status === 'offline' ? (
             <SuperTypography variant="small" className="detail__notice">

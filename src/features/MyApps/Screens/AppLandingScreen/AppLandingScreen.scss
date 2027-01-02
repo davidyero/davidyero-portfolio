@@ -50,18 +50,6 @@
     gap: $space-4;
   }
 
-  &__stores {
-    display: flex;
-    flex-wrap: wrap;
-    gap: $space-3;
-  }
-
-  &__web-ctas {
-    display: flex;
-    flex-wrap: wrap;
-    gap: $space-3;
-  }
-
   // Aviso de app sin servicio. El tamano lo pone SuperTypography; aqui solo el
   // fondo y el color, con los tokens del badge offline para que contraste en
   // claro y en oscuro.

@@ -10,7 +10,7 @@ export const festivosDelMundoApp: App = {
   logo: appIcon("festivos-del-mundo"),
   iconBgColor: "#bfdbfe",
   appStoreUrl:
-    "https://apps.apple.com/us/app/festivos-del-mundo/id6475969475",
+    "https://apps.apple.com/us/app/world-holidays-calendar/id6475969475",
   playStoreUrl:
     "https://play.google.com/store/apps/details?id=com.holidayslatamapp",
   termsAndConditions: {
