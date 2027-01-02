@@ -323,6 +323,16 @@ export const appContentEn: AppContentMap = {
     ],
     changelog: [
       {
+        version: '2.1.5',
+        date: 'December 21, 2026',
+        type: 'improvement',
+        changes: [
+          'Before settling, you see exactly what will happen.',
+          'Up to 5 new expenses a day (previously 3).',
+          'Language and theme are now in the menu.',
+        ],
+      },
+      {
         version: '2.1.4',
         date: 'December 9, 2026',
         type: 'new',

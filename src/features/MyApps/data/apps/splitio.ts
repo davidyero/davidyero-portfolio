@@ -8,7 +8,7 @@ export const splitioApp: App = {
   description:
     "Gastos compartidos por grupo: reparte cada gasto y calcula quién debe cuánto a quién, mes a mes.",
   logo: appIcon("splitio"),
-  appStoreUrl: "https://apps.apple.com/us/app/splitio-gastos-compartidos/id6834093433",
+  appStoreUrl: "https://apps.apple.com/us/app/splitio-shared-expenses/id6834093433",
   playStoreUrl: "https://play.google.com/store/apps/details?id=com.davidyero.splitio",
   accountDeletion: {
     es: {

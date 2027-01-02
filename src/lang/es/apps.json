@@ -19,7 +19,7 @@
   "apps.showcase.featuresTitle": "// todo lo que hace",
   "apps.showcase.screenshotsTitle": "// capturas",
   "apps.showcase.legal": "// legales",
-  "apps.detail.openApp": "AbrirApp",
+  "apps.detail.goToWeb": "Ir a web",
   "apps.detail.viewRepo": "VerRepo",
   "apps.detail.changelog": "Changelog",
   "apps.detail.terms": "Términos",

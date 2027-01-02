@@ -9,7 +9,7 @@ export const youtimeApp: App = {
     'YouTime te permite compartir un video de YouTube comenzando exactamente en el segundo que tú eliges. Olvídate de decir "avanza al 2:15": pega el enlace, selecciona el tiempo y comparte un enlace limpio con inicio preciso.',
   logo: appIcon("youtime"),
   iconBgColor: "#a5b4fc",
-  appStoreUrl: "https://apps.apple.com/us/app/youtime-app/id6754182171",
+  appStoreUrl: "https://apps.apple.com/us/app/youtime-video-moments/id6754182171",
   playStoreUrl: "https://play.google.com/store/apps/details?id=com.youtime",
   termsAndConditions: {
     es: {
