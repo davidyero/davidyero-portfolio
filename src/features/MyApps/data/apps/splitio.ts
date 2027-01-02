@@ -216,7 +216,7 @@ export const splitioApp: App = {
         {
           title: "6. Datos guardados en tu dispositivo",
           content:
-            "<p>Guardamos en tu navegador o teléfono tu sesión, el idioma, el tema claro u oscuro, el último grupo que abriste, tu respuesta al aviso de analítica y, en la web, una copia de lo último que viste de tus grupos (saldos, gastos e ingresos) para enseñártelo sin conexión, que se borra al cerrar sesión. Son datos propios y necesarios para que la app funcione. En la web no hay publicidad. Google Analytics solo recoge datos, y en la web solo deja sus cookies, si aceptas el aviso; puedes rechazarlo o retirar tu permiso cuando quieras, en Tú → Analítica de uso o con el interruptor al final de la política de privacidad dentro de Splitio.</p>",
+            "<p>Guardamos en tu navegador o teléfono tu sesión, el idioma, el tema claro u oscuro, el último grupo que abriste, tu respuesta al aviso de analítica y una copia de lo último que viste de tus grupos (saldos, gastos, pagos e ingresos, con el nombre y el correo de sus miembros) para enseñártelo sin conexión, que se borra al cerrar sesión. Son datos propios y necesarios para que la app funcione. En la web no hay publicidad. Google Analytics solo recoge datos, y en la web solo deja sus cookies, si aceptas el aviso; puedes rechazarlo o retirar tu permiso cuando quieras, en Tú → Analítica de uso o con el interruptor al final de la política de privacidad dentro de Splitio.</p>",
         },
         {
           title: "7. Cuánto tiempo los conservamos",
@@ -271,7 +271,7 @@ export const splitioApp: App = {
         {
           title: "6. Data stored on your device",
           content:
-            "<p>We store your session, language, light or dark theme, the last group you opened, your answer to the analytics notice and, on the web, a copy of what you last saw of your groups (balances, expenses and income) so we can show it offline, which is erased when you sign out, in your browser or phone. They are our own data and necessary for the app to work. The website has no advertising. Google Analytics only collects data, and on the website only sets its cookies, if you accept the notice; you can decline it or withdraw your permission at any time in You → Usage analytics or with the switch at the bottom of the privacy policy inside Splitio.</p>",
+            "<p>In your browser or phone we store your session, language, light or dark theme, the last group you opened, your answer to the analytics notice and a copy of what you last saw of your groups (balances, expenses, payments and income, with the name and email of their members) so we can show it offline, which is erased when you sign out. They are our own data and necessary for the app to work. The website has no advertising. Google Analytics only collects data, and on the website only sets its cookies, if you accept the notice; you can decline it or withdraw your permission at any time in You → Usage analytics or with the switch at the bottom of the privacy policy inside Splitio.</p>",
         },
         {
           title: "7. How long we keep it",
