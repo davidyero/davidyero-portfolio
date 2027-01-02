@@ -139,35 +139,10 @@ export const appContentEs: AppContentMap = {
     ],
     changelog: [
       {
-        version: '3.5.0',
-        date: '5 de diciembre de 2023',
-        type: 'new',
-        changes: [
-          'Nuevo modo de vista Kanban para proyectos',
-          'Integración con herramientas de comunicación (Slack, Teams)',
-          'Plantillas predefinidas para diferentes tipos de proyectos',
-          'Widget mejorado para la pantalla de inicio',
-        ],
-      },
-      {
-        version: '3.0.0',
-        date: '20 de agosto de 2023',
-        type: 'new',
-        changes: [
-          'Rediseño completo de la interfaz',
-          'Colaboración en tiempo real',
-          'Modo oscuro mejorado',
-        ],
-      },
-      {
-        version: '2.8.0',
-        date: '10 de mayo de 2023',
+        version: '1.0.2',
+        date: '10 de febrero de 2025',
         type: 'improvement',
-        changes: [
-          'Optimización del rendimiento en dispositivos de gama baja',
-          'Corrección de errores en la sincronización',
-          'Mejoras en la búsqueda de tareas',
-        ],
+        changes: ['Se muestra publicidad en la app.'],
       },
     ],
   },
@@ -185,35 +160,10 @@ export const appContentEs: AppContentMap = {
     ],
     changelog: [
       {
-        version: '2.8.0',
-        date: '28 de noviembre de 2023',
-        type: 'new',
-        changes: [
-          'Soporte para la Copa América 2024',
-          'Nueva función de predicciones especiales (goleador, tarjetas, etc.)',
-          'Modo competitivo con premios virtuales',
-          'Integración con estadísticas en vivo',
-        ],
-      },
-      {
-        version: '2.5.0',
-        date: '15 de septiembre de 2023',
-        type: 'improvement',
-        changes: [
-          'Mejoras en el sistema de notificaciones',
-          'Optimización de la velocidad de carga',
-          'Corrección de errores en el cálculo de puntos',
-        ],
-      },
-      {
-        version: '2.0.0',
-        date: '1 de junio de 2023',
-        type: 'new',
-        changes: [
-          'Rediseño completo de la interfaz',
-          'Sistema de chat entre participantes',
-          'Nuevos modos de juego',
-        ],
+        version: '1.0.6',
+        date: '19 de agosto de 2024',
+        type: 'fix',
+        changes: ['Corrección de errores.'],
       },
     ],
   },

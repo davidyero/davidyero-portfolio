@@ -41,8 +41,11 @@ test('las apps retiradas no están en el catálogo', () => {
   expect(slugs).not.toMatch(/golazzo|got-?tasks/);
 });
 
-test('el changelog de Splitio empieza por la versión publicada', () => {
-  const { version } = find('splitio');
-  expect(getAppContent('splitio', 'es')?.changelog[0].version).toBe(version);
-  expect(getAppContent('splitio', 'en')?.changelog[0].version).toBe(version);
-});
+test.each(['splitio', 'taskmaster', 'pronostigol'])(
+  'el changelog de %s empieza por la versión publicada',
+  (slug) => {
+    const { version } = find(slug);
+    expect(getAppContent(slug, 'es')?.changelog[0].version).toBe(version);
+    expect(getAppContent(slug, 'en')?.changelog[0].version).toBe(version);
+  }
+);

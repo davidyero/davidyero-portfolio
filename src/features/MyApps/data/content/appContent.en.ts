@@ -139,35 +139,10 @@ export const appContentEn: AppContentMap = {
     ],
     changelog: [
       {
-        version: '3.5.0',
-        date: 'December 5, 2023',
-        type: 'new',
-        changes: [
-          'New Kanban view mode for projects',
-          'Integration with communication tools (Slack, Teams)',
-          'Predefined templates for different project types',
-          'Improved home screen widget',
-        ],
-      },
-      {
-        version: '3.0.0',
-        date: 'August 20, 2023',
-        type: 'new',
-        changes: [
-          'Complete UI redesign',
-          'Real-time collaboration',
-          'Improved dark mode',
-        ],
-      },
-      {
-        version: '2.8.0',
-        date: 'May 10, 2023',
+        version: '1.0.2',
+        date: 'February 10, 2025',
         type: 'improvement',
-        changes: [
-          'Performance optimization on low-end devices',
-          'Fixed sync bugs',
-          'Improvements to task search',
-        ],
+        changes: ['The app now shows ads.'],
       },
     ],
   },
@@ -185,35 +160,10 @@ export const appContentEn: AppContentMap = {
     ],
     changelog: [
       {
-        version: '2.8.0',
-        date: 'November 28, 2023',
-        type: 'new',
-        changes: [
-          'Support for Copa América 2024',
-          'New special predictions feature (top scorer, cards, etc.)',
-          'Competitive mode with virtual prizes',
-          'Integration with live statistics',
-        ],
-      },
-      {
-        version: '2.5.0',
-        date: 'September 15, 2023',
-        type: 'improvement',
-        changes: [
-          'Improvements to the notification system',
-          'Loading speed optimization',
-          'Fixed bugs in points calculation',
-        ],
-      },
-      {
-        version: '2.0.0',
-        date: 'June 1, 2023',
-        type: 'new',
-        changes: [
-          'Complete UI redesign',
-          'Chat system between participants',
-          'New game modes',
-        ],
+        version: '1.0.6',
+        date: 'August 19, 2024',
+        type: 'fix',
+        changes: ['Bug fixes.'],
       },
     ],
   },
