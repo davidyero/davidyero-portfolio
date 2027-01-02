@@ -17,7 +17,7 @@ export const appsMeta: Record<string, AppMeta> = {
     status: 'live',
     category: 'utility',
     tech: ['React Native', 'TypeScript'],
-    // Play 1.6.0; App Store aún en 1.4.2 (la 1.6.0 está en revisión).
+    // La misma en Google Play y App Store (desde el 2026-12-23).
     version: '1.6.0',
   },
   'festivos-del-mundo': {
@@ -32,20 +32,23 @@ export const appsMeta: Record<string, AppMeta> = {
     status: 'live',
     category: 'productivity',
     tech: ['React Native', 'Expo', 'TypeScript', 'Node'],
-    version: '3.5.0',
+    // Google Play 1.0.2; App Store 1.0.1.
+    version: '1.0.2',
   },
   pronostigol: {
     platforms: ['ios', 'android'],
     status: 'offline',
     category: 'sports',
     tech: ['React Native', 'TypeScript', 'Node'],
-    version: '1.0.0',
+    version: '1.0.6',
   },
   superlineup: {
     platforms: ['android', 'ios'],
     status: 'live',
     category: 'sports',
     tech: ['React Native', 'TypeScript'],
+    // Google Play 1.0.1; App Store 1.0.0.
+    version: '1.0.1',
   },
   'football-cup-simulator': {
     platforms: ['android', 'ios'],
@@ -64,7 +67,7 @@ export const appsMeta: Record<string, AppMeta> = {
     status: 'live',
     category: 'utility',
     tech: ['React', 'TypeScript', 'Vite', 'Node'],
-    version: '0.7.0',
+    version: '0.9.0',
     webUrl: 'https://www.encuentra-tu-mascota.com/',
     featured: true,
   },
@@ -73,15 +76,16 @@ export const appsMeta: Record<string, AppMeta> = {
     status: 'live',
     category: 'productivity',
     tech: ['React', 'TypeScript'],
+    version: '2.21.0',
     webUrl: 'https://www.my-link-hub.com',
   },
   splitio: {
-    // Versión de la app móvil (Play 2.1.4; App Store 2.0.0). La web va aparte (0.37.x).
+    // Versión de la app móvil (2.1.5 en Google Play y App Store). La web va aparte (0.44.x).
     platforms: ['web', 'ios', 'android'],
     status: 'live',
     category: 'utility',
     tech: ['React', 'React Native', 'TypeScript', 'Vite', 'Node'],
-    version: '2.1.4',
+    version: '2.1.5',
     webUrl: 'https://www.splitio.net/',
   },
   'mis-pagos': {
@@ -123,12 +127,12 @@ export const appsMeta: Record<string, AppMeta> = {
     version: '1.0.0',
   },
   'agenda-pilates': {
-    // Web + app de miembros en Google Play.
+    // Web + app de miembros en Google Play (2.0.0). La versión es la de la web.
     platforms: ['web', 'android'],
     status: 'live',
     category: 'productivity',
     tech: ['React', 'TypeScript', 'Vite', 'React Native', 'Node'],
-    version: '0.99.35',
+    version: '0.141.0',
     webUrl: 'https://www.agendapilates.com/landing',
   },
   'presidente-simulator': {

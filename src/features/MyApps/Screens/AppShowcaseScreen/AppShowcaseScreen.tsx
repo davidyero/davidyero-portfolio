@@ -5,6 +5,7 @@ import { SuperTypography } from '../../../../components/SuperTypography/SuperTyp
 import { Badge } from '../../../../components/Badge/Badge';
 import { SuperStatusBadge } from '../../../../components/SuperStatusBadge/SuperStatusBadge';
 import { AppIcon } from '../../Components/AppIcon/AppIcon';
+import { AppCtas } from '../../Components/AppCtas/AppCtas';
 import { AppLegalRows } from '../../Components/AppLegalRows/AppLegalRows';
 import { useAppFromRoute } from '../../hooks/useAppFromRoute';
 import {
@@ -22,7 +23,7 @@ import './AppShowcaseScreen.scss';
 // maqueta de telefono ni ventana de navegador falsa — el sistema las prohibe:
 // no aportan un dato y envejecen peor que la propia app.
 export const AppShowcaseScreen: React.FC<AppShowcaseScreenProps> = () => {
-  const { app, navigate, t, i18n, appStoreImg, googlePlayImg } = useAppFromRoute();
+  const { app, navigate, t, i18n } = useAppFromRoute();
 
   if (!app) {
     return (
@@ -68,31 +69,7 @@ export const AppShowcaseScreen: React.FC<AppShowcaseScreenProps> = () => {
           </div>
 
           <div className="showcase__cta">
-            {cta.showAppStore && (
-              <a
-                href={app.appStoreUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="store-badge"
-              >
-                <img src={appStoreImg} alt={t('apps.detail.appStore')} />
-              </a>
-            )}
-            {cta.showGooglePlay && (
-              <a
-                href={app.playStoreUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="store-badge store-badge--play"
-              >
-                <img src={googlePlayImg} alt={t('apps.detail.googlePlay')} />
-              </a>
-            )}
-            {cta.showWeb && (
-              <a href={app.webUrl} target="_blank" rel="noopener noreferrer">
-                <SuperButton variant="primary">{t('apps.detail.openApp')}</SuperButton>
-              </a>
-            )}
+            <AppCtas app={app} align="center" />
             {!cta.hasAny && (
               <SuperTypography as="span" variant="small" color="muted">
                 {t('apps.detail.comingSoon')}

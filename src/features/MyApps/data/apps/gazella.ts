@@ -10,7 +10,7 @@ export const gazellaApp: App = {
     "Encuentra tu próxima línea de salida: competencias de running, trail, ciclismo, patinaje, triatlón y aguas abiertas.",
   logo: appIcon("gazella"),
   iconBgColor: "#ff6f4a",
-  appStoreUrl: "https://apps.apple.com/us/app/gazella-sports/id6479961490",
+  appStoreUrl: "https://apps.apple.com/us/app/gazella-races-training/id6479961490",
   playStoreUrl:
     "https://play.google.com/store/apps/details?id=com.gazellaSports",
   accountDeletion: {

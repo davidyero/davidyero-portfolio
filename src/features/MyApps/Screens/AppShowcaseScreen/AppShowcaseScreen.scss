@@ -26,13 +26,14 @@
   }
 
 
-  &__badges,
-  &__cta {
+  &__badges {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: $space-3;
   }
+
+  &__cta { align-self: stretch; }
 
 
 
